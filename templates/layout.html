@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title | RPCS3 SysTracker</title>
+<meta name="description" content="Tracks which PS3 LV2 syscalls and firmware library functions are implemented in RPCS3.">
+<link rel="stylesheet" href="${root}style.css">
+<script src="${root}search.js" defer></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <a class="logo" href="${root}index.html"><span>RPCS3</span> SysTracker</a>
+    <div class="who">
+      <b>RPCS3 <a href="$commit_url">$commit_short</a> | $commit_date</b>
+      <nav><span>Firmware $firmware</span><a href="https://github.com/RPCS3/rpcs3">RPCS3 on GitHub</a></nav>
+    </div>
+  </div>
+</header>
+<div class="wrap">
+  <nav class="tabs">
+$tabs
+    <form class="find" role="search" hidden data-root="${root}">
+      <input type="search" placeholder="Search syscalls, functions, NIDs" aria-label="Search" autocomplete="off" spellcheck="false">
+      <div class="results" hidden></div>
+    </form>
+  </nav>
+  <section class="banner">
+    <h1>$heading</h1>
+    <p>$subheading</p>
+  </section>
+  <main>
+$content
+  </main>
+  <footer class="legal">
+    Generated $generated from RPCS3 commit <a href="$commit_url">$commit_short</a> and firmware $firmware exports.
+    Status is derived from the source code: <b>stub</b> means the function only logs a TODO,
+    <b>partial</b> means it is marked TODO but contains logic, <b>missing</b> means the firmware exports it but RPCS3 does not register it.
+    Not affiliated with Sony Interactive Entertainment. "PlayStation" is a registered trademark of Sony Interactive Entertainment Inc.
+  </footer>
+</div>
+</body>
+</html>

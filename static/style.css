@@ -133,7 +133,9 @@ body:has(#show-implemented:not(:checked)) .s-implemented,
 body:has(#show-partial:not(:checked)) .s-partial,
 body:has(#show-stub:not(:checked)) .s-stub,
 body:has(#show-missing:not(:checked)) .s-missing,
-body:has(#show-unused:not(:checked)) .s-unused { display: none; }
+body:has(#show-unused:not(:checked)) .s-unused,
+body:has(#show-removed:not(:checked)) .s-removed,
+body:has(#show-stable:not(:checked)) .h-stable { display: none; }
 
 .head, .row { display: grid; align-items: center; gap: 10px; padding: 0 12px; }
 .head { min-height: 29px; background: linear-gradient(#222, #111); border-bottom: 1px solid #000; font-size: 11px; font-weight: 700; color: var(--dim); }
@@ -153,7 +155,38 @@ a.row:hover b { color: #fff; }
 .libs { line-height: 1.7; }
 .cols-lib { grid-template-columns: minmax(0, 1fr) 78px repeat(5, 44px) 170px; }
 .cols-sys { grid-template-columns: 40px 52px minmax(0, 1fr) 100px 120px 230px; }
-.cols-func { grid-template-columns: 96px minmax(0, 1fr) 100px 130px 250px; }
+.cols-func { grid-template-columns: 96px minmax(0, 1fr) 100px 110px 120px 220px; }
+.cols-fw { grid-template-columns: 90px 50px 80px 96px 36px 50px 84px 66px minmax(0, 1fr); }
+.cols-hist { grid-template-columns: 90px 210px minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+.cols-nid { grid-template-columns: 96px 170px minmax(0, 1fr) 100px 150px 110px; }
+.hist-cell { align-self: start; padding-top: 2px; }
+.hist summary { cursor: pointer; color: var(--blue-hi); list-style: none; }
+.hist summary::-webkit-details-marker { display: none; }
+.hist summary::after { content: " +"; color: var(--faint); }
+.hist[open] summary::after { content: " -"; }
+.hist a { display: block; font-size: 11px; color: var(--dim); white-space: nowrap; }
+.hist a:hover { color: #fff; }
+.hist b { display: inline; font-size: 11px; }
+.hist b.ev-added { color: #7fcf8a; }
+.hist b.ev-removed { color: #e08a8c; }
+.dot:not([class*="d-"]) { background: #444; }
+a.mono:hover { color: var(--blue-hi); text-decoration: underline; }
+.cols-rev { grid-template-columns: 110px 70px minmax(0, 1fr); }
+.cols-diff { grid-template-columns: 230px minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+.cols-fwprx { grid-template-columns: minmax(0, 1fr) 200px 140px 44px 50px; }
+.cols-file { grid-template-columns: minmax(0, 1fr) 80px 50px 290px; }
+.cols-pkg { grid-template-columns: minmax(0, 1fr) 76px 70px 140px 290px; }
+.cols-mod { grid-template-columns: minmax(0, 1fr) 70px 140px 130px 290px; }
+.hash { display: block; font-family: "DejaVu Sans Mono", Consolas, monospace; font-size: 11px; color: #a8a8a8; overflow-wrap: anywhere; }
+.kv .hash { text-align: right; }
+.c-add { color: #7fcf8a; font-weight: 700; }
+.c-del { color: #e08a8c; font-weight: 700; }
+.flag.chg-new { color: #9be0a5; }
+.flag.chg-removed { color: #f0a3a5; }
+.flag.chg-changed { color: #f0d58a; }
+.panel > details > summary { padding: 8px 2px 7px; font-size: 13.5px; font-weight: 700; color: #cfcfcf; cursor: pointer; }
+.panel > details > summary small { font-weight: 400; color: var(--dim); font-size: 12px; margin-left: 6px; }
+.panel > details > summary:hover { color: #fff; }
 .cols-prx { grid-template-columns: minmax(0, 1fr) 78px minmax(0, 1fr); }
 
 .legal { padding: 16px 2px 22px; font-size: 11px; color: var(--faint); }
@@ -176,7 +209,19 @@ a.row:hover b { color: #fff; }
   .cols-sys > :nth-child(5), .cols-sys > :nth-child(6) { grid-column: 2 / -1; }
   .cols-func { grid-template-columns: minmax(0, 1fr) 100px; }
   .cols-func > :nth-child(1) { grid-column: 1 / -1; }
-  .cols-func > :nth-child(4), .cols-func > :nth-child(5) { grid-column: 1 / -1; }
+  .cols-func > :nth-child(n+4) { grid-column: 1 / -1; }
+  .cols-fw { grid-template-columns: 90px 86px minmax(0, 1fr); }
+  .cols-fw > :nth-child(2), .cols-fw > :nth-child(n+4):nth-child(-n+9) { display: none; }
+  .cols-hist { grid-template-columns: 90px minmax(0, 1fr); }
+  .cols-hist > :nth-child(n+3) { grid-column: 1 / -1; }
+  .cols-nid { grid-template-columns: 96px minmax(0, 1fr) 100px; }
+  .cols-nid > :nth-child(2) { display: none; }
+  .cols-nid > :nth-child(n+5) { grid-column: 1 / -1; }
+  .cols-diff, .cols-rev { grid-template-columns: 1fr; }
+  .cols-fwprx { grid-template-columns: minmax(0, 1fr) 120px; }
+  .cols-fwprx > :nth-child(n+3) { display: none; }
+  .cols-file, .cols-pkg, .cols-mod { grid-template-columns: minmax(0, 1fr) 80px; }
+  .cols-file > :nth-child(n+3), .cols-pkg > :nth-child(n+3), .cols-mod > :nth-child(n+3) { grid-column: 1 / -1; }
   .cols-prx { grid-template-columns: minmax(0, 1fr) 78px; }
   .cols-prx > .libs { grid-column: 1 / -1; }
 }

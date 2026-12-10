@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 import argparse
 import hashlib
+import io
 import json
 import re
 import shutil
 import subprocess
 import sys
+import tarfile
+import tempfile
 from collections import Counter
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
@@ -223,9 +226,9 @@ def scan_known_nids(root: Path) -> dict[str, str]:
             for nid, name in re.findall(r'case 0x([0-9A-Fa-f]+):\s*return\s*"([^"]+)"', text)}
 
 
-def git_revision(root: Path) -> tuple[str, str]:
+def git_revision(root: Path, ref: str = "HEAD") -> tuple[str, str]:
     try:
-        out = subprocess.run(["git", "-C", str(root), "log", "-1", "--format=%H %cs"],
+        out = subprocess.run(["git", "-C", str(root), "log", "-1", "--format=%H %cs", ref, "--"],
                              capture_output=True, text=True, check=True).stdout.split()
         return out[0], out[1]
     except (OSError, subprocess.CalledProcessError, IndexError):
@@ -242,9 +245,24 @@ class Rpcs3Source:
     known_nids: dict[str, str]
 
 
-def scan(root: Path) -> Rpcs3Source:
+def export_ref(root: Path, ref: str, target: Path) -> None:
+    archive = subprocess.run(["git", "-C", str(root), "archive", "--format=tar", ref, CELL.as_posix()],
+                             capture_output=True, check=True).stdout
+    with tarfile.open(fileobj=io.BytesIO(archive)) as tar:
+        tar.extractall(target, filter="data")
+
+
+def scan(root: Path, ref: str | None = None) -> Rpcs3Source:
+    commit, date = git_revision(root, ref or "HEAD")
+    if ref:
+        with tempfile.TemporaryDirectory() as tmp:
+            export_ref(root, ref, Path(tmp))
+            return scan_tree(Path(tmp), commit, date)
+    return scan_tree(root, commit, date)
+
+
+def scan_tree(root: Path, commit: str, date: str) -> Rpcs3Source:
     index = index_definitions(root, [CELL / "Modules", CELL / "lv2"])
-    commit, date = git_revision(root)
     return Rpcs3Source(
         commit=commit,
         date=date,
@@ -279,7 +297,147 @@ TABS = [
     ("syscalls.html", "LV2 Syscalls"),
     ("libraries.html", "Libraries"),
     ("prx.html", "Firmware PRX"),
+    ("nids.html", "NIDs"),
+    ("firmware.html", "Firmware"),
 ]
+
+FW_TYPE_NOTES = {
+    "CEX": "retail consoles",
+    "DEX": "debug consoles (development and test kits)",
+    "DECR": "reference tool (DECR-1000)",
+    "SEX": "shop demo units (target shop, \"Promotion\" builds)",
+    "GEX": "arcade boards (target arcade)",
+    "AVTOOL": "AV test tool (target qabdp)",
+}
+FW_TYPE_ORDER = ["CEX", "DEX", "DECR", "SEX", "GEX", "AVTOOL"]
+
+
+def version_key(text: str) -> tuple:
+    return tuple(int(x) for x in re.findall(r"\d+", text))
+
+
+class Firmware:
+    def __init__(self, data: dict):
+        self.data = data
+        self.id = data["id"]
+        self.type = data["type"]
+        self.label = data["label"]
+        self.version_txt = data.get("version") or self.label
+        self.version = (re.match(r"\d+\.\d+", self.version_txt) or [self.label])[0]
+        self.slug = re.sub(r"[^\w.-]", "_", self.id)
+        self.prev: Firmware | None = None
+        self.next: Firmware | None = None
+        upl = data.get("upl", {})
+        version_txt = data.get("dev_flash", {}).get("version_txt", {})
+        match = re.match(r"(\d+)(?:,(\d{8}))?", version_txt.get("build", ""))
+        self.build = match[1] if match else str(upl.get("build", ""))
+        if match and match[2]:
+            self.build_date = f"{match[2][:4]}-{match[2][4:6]}-{match[2][6:]}"
+        else:
+            upl_pkg = next((p for p in data.get("packages", []) if p["name"].startswith("UPL")), {})
+            self.build_date = upl.get("build_date") or upl_pkg.get("timestamp", "")[:10]
+        self.product = version_txt.get("target", "").partition(":")[2] or upl.get("product", "")
+
+    @property
+    def key(self) -> tuple:
+        return version_key(self.label), self.label
+
+    def exports(self) -> dict[str, tuple[set[str], set[str]]]:
+        result: dict[str, tuple[set[str], set[str]]] = {}
+        for prx in self.data.get("prx", {}).values():
+            for lib, nids in prx["libraries"].items():
+                funcs, variables = result.setdefault(lib, (set(), set()))
+                funcs.update(nids["functions"])
+                variables.update(nids["variables"])
+        return result
+
+    @property
+    def function_count(self) -> int:
+        return sum(len(f) for f, _ in self.exports().values())
+
+
+def load_catalog(folder: Path) -> dict[str, list[Firmware]]:
+    catalog: dict[str, list[Firmware]] = {}
+    for path in sorted(folder.glob("*/*.json")) if folder.is_dir() else []:
+        fw = Firmware(json.loads(path.read_text(encoding="utf-8")))
+        catalog.setdefault(fw.type, []).append(fw)
+    for firmwares in catalog.values():
+        firmwares.sort(key=lambda f: f.key)
+        for prev, cur in zip(firmwares, firmwares[1:]):
+            cur.prev, prev.next = prev, cur
+    order = {t: i for i, t in enumerate(FW_TYPE_ORDER)}
+    return dict(sorted(catalog.items(), key=lambda item: (order.get(item[0], len(order)), item[0])))
+
+
+def slugify(name: str) -> str:
+    return re.sub(r"[^\w.-]", "_", name)
+
+
+def index_runs(indices: list[int]) -> list[tuple[int, int]]:
+    runs = []
+    for i in indices:
+        if runs and runs[-1][1] == i - 1:
+            runs[-1] = (runs[-1][0], i)
+        else:
+            runs.append((i, i))
+    return runs
+
+
+class ExportHistory:
+    def __init__(self, fw_type: str, firmwares: list[Firmware]):
+        self.type = fw_type
+        self.firmwares = firmwares
+        self.nids: dict[str, dict[str, list[int]]] = {}
+        self.prx: dict[str, dict[int, str]] = {}
+        for index, fw in enumerate(firmwares):
+            for prx_name, prx in fw.data.get("prx", {}).items():
+                for lib, exports in prx["libraries"].items():
+                    per_lib = self.nids.setdefault(lib, {})
+                    for nid in exports["functions"] + exports["variables"]:
+                        if not per_lib.get(nid) or per_lib[nid][-1] != index:
+                            per_lib.setdefault(nid, []).append(index)
+                    self.prx.setdefault(lib, {})[index] = f"{prx_name} v{prx['version']}"
+
+    def indices(self, lib: str, nid: str | None = None) -> list[int]:
+        if nid is None:
+            return sorted(self.prx.get(lib, {}))
+        return self.nids.get(lib, {}).get(nid, [])
+
+    def ranges(self, lib: str, nid: str | None = None) -> str:
+        last = len(self.firmwares) - 1
+        parts = []
+        for a, b in index_runs(self.indices(lib, nid)):
+            if a == 0 and b == last:
+                parts.append("all")
+            elif b == last:
+                parts.append(f"{self.firmwares[a].label}+")
+            elif a == b:
+                parts.append(self.firmwares[a].label)
+            else:
+                parts.append(f"{self.firmwares[a].label} - {self.firmwares[b].label}")
+        return ", ".join(parts)
+
+    def events(self, lib: str, nid: str | None = None) -> list[tuple[str, int]]:
+        result = []
+        for a, b in index_runs(self.indices(lib, nid)):
+            result.append(("first" if a == 0 else "added", a))
+            if b != len(self.firmwares) - 1:
+                result.append(("removed", b + 1))
+        return result
+
+    def timeline(self, lib: str) -> list[tuple[int, set[str], set[str], str, str]]:
+        present: dict[int, set[str]] = {}
+        for nid, indices in self.nids.get(lib, {}).items():
+            for i in indices:
+                present.setdefault(i, set()).add(nid)
+        prx = self.prx.get(lib, {})
+        rows = []
+        for i in range(len(self.firmwares)):
+            before, now = present.get(i - 1, set()), present.get(i, set())
+            prx_before, prx_now = prx.get(i - 1, ""), prx.get(i, "")
+            if now - before or before - now or (i and prx_before and prx_now and prx_before != prx_now):
+                rows.append((i, now - before, before - now, prx_before, prx_now))
+        return rows
 
 
 @dataclass
@@ -321,7 +479,7 @@ class Library:
 
     @property
     def slug(self) -> str:
-        return re.sub(r"[^\w.-]", "_", self.name)
+        return slugify(self.name)
 
 
 def load_ghidra(path: Path | None) -> tuple[dict[str, str], dict[int, str]]:
@@ -578,7 +736,7 @@ def page_libraries(site: Site, libraries) -> None:
                "\n".join(sections), "libraries.html")
 
 
-def page_library(site: Site, lib: Library) -> None:
+def page_library(site: Site, lib: Library, history: ExportHistory, names: dict[str, str]) -> None:
     counts = lib.counts
     total = sum(counts[s] for s in TRACKED)
     funcs = sorted((f for f in lib.functions.values() if not f.is_variable), key=lambda f: (f.name or "~" + f.nid).lower())
@@ -600,8 +758,9 @@ def page_library(site: Site, lib: Library) -> None:
             else:
                 src = ""
             name = f"<b>{escape(f.name)}</b>" if f.name else '<b class="faint">unknown name</b>'
+            seen = history_cell(history, lib.name, f.nid, "../") if lib.name in history.nids else ""
             out.append(f"""<div class="row cols-func s-{f.status}" id="fn-{f.nid}">
-  <div class="mono">0x{f.nid}</div><div>{name}</div><div>{badge(f.status)}</div><div>{" ".join(notes)}</div><div>{src}</div>
+  <div class="mono">0x{f.nid}</div><div>{name}</div><div>{badge(f.status)}</div><div class="mono hist-cell">{seen}</div><div>{" ".join(notes)}</div><div>{src}</div>
 </div>""")
         return "\n".join(out)
 
@@ -610,7 +769,8 @@ def page_library(site: Site, lib: Library) -> None:
                     f"{stacked_bar(counts, total)}{tally(counts, TRACKED)}")
     else:
         coverage = f'<p class="sub">This library exports only variables ({len(variables)}), see below.</p>'
-    head = '<div class="head cols-func"><div>NID</div><div>Name</div><div>Status</div><div>Notes</div><div>Source</div></div>'
+    head = ('<div class="head cols-func"><div>NID</div><div>Name</div><div>Status</div>'
+            f'<div title="{history.type} firmware versions that export this NID">{history.type} FW</div><div>Notes</div><div>Source</div></div>')
     prx_list = ", ".join(escape(p) for p in lib.prx) or "none"
     info = f"""<div class="boxes two">
 <div class="box">
@@ -620,6 +780,7 @@ def page_library(site: Site, lib: Library) -> None:
     <div class="kv"><span>Default mode</span><b>{mode_badge(lib.mode)}</b></div>
     <div class="kv"><span>Functions</span><b>{total}</b></div>
     <div class="kv"><span>Variables</span><b>{len(variables)}</b></div>
+    <div class="kv"><span>In {history.type} firmware</span><b>{f'<a class="blue" href="#history">{escape(history.ranges(lib.name))}</a>' if lib.name in history.prx else "never"}</b></div>
     <p class="foot">{MODE_NOTES[lib.mode]}</p>
   </div>
 </div>
@@ -648,7 +809,8 @@ def page_library(site: Site, lib: Library) -> None:
 {rows(funcs)}
   </div>
 </section>
-{var_section}"""
+{var_section}
+{history_panel(history, lib, names)}"""
     site.write(f"lib/{lib.slug}.html", lib.name, escape(lib.name),
                f"HLE coverage: {escape(coverage_text(lib))} | default mode {mode_badge(lib.mode)}",
                content, "libraries.html")
@@ -685,6 +847,421 @@ def page_prx(site: Site, firmware: dict, libraries) -> None:
                content, "prx.html")
 
 
+def size_text(size: int) -> str:
+    if size >= 1 << 20:
+        return f"{size / (1 << 20):.1f} MB"
+    if size >= 1 << 10:
+        return f"{size / (1 << 10):.1f} KB"
+    return f"{size} B"
+
+
+def kv(label: str, value: str) -> str:
+    return f'<div class="kv"><span>{label}</span><b>{value}</b></div>'
+
+
+def hash_html(value: str) -> str:
+    return f'<span class="hash" title="{escape(value)}">{escape(value)}</span>'
+
+
+def short_svn(value: str) -> tuple[str, str]:
+    revision, _, path = value.partition("@")
+    return revision, re.sub(r"^svn\+ssh://[^/]+/ps3/svn/", "", path)
+
+
+def change_flag(kind: str) -> str:
+    return f'<span class="flag chg-{kind}">{kind}</span>'
+
+
+def nid_list(nids, lib: "Library | None", names: dict[str, str], href: str) -> str:
+    out = []
+    for nid in sorted(nids):
+        func = lib.functions.get(nid) if lib else None
+        name = (func.name if func else "") or names.get(nid, "")
+        dot = f'<i class="dot d-{func.status}" title="RPCS3: {STATUS_LABELS[func.status]}"></i>' if func else '<i class="dot"></i>'
+        nid_html = f'<a class="mono" href="{href}#fn-{nid}">0x{nid}</a>' if func else f'<span class="mono">0x{nid}</span>'
+        out.append(f"<small>{nid_html} {dot}{escape(name)}</small>")
+    return "".join(out)
+
+
+def history_cell(history: "ExportHistory", lib: str, nid: str, root: str) -> str:
+    text = history.ranges(lib, nid)
+    if not text:
+        return f'<span class="faint">not in {history.type}</span>'
+    if text == "all":
+        return "all"
+    items = []
+    for kind, i in history.events(lib, nid):
+        fw = history.firmwares[i]
+        if kind == "first":
+            items.append(f'<a href="{root}fw/{fw.slug}.html"><b class="ev-added">+ {escape(fw.label)}</b> first scanned</a>')
+            continue
+        prev = history.firmwares[i - 1]
+        sign, note = ("+", "after") if kind == "added" else ("-", "last")
+        items.append(f'<a href="{root}fw/{fw.slug}.html#lib-{slugify(lib)}" title="{history.type} {fw.label}: {kind}">'
+                     f'<b class="ev-{kind}">{sign} {escape(fw.label)}</b> {note} {escape(prev.label)}</a>')
+    return f'<details class="hist"><summary>{escape(text)}</summary>{"".join(items)}</details>'
+
+
+def history_panel(history: "ExportHistory", lib: "Library", names: dict[str, str]) -> str:
+    rows = []
+    for i, added, removed, prx_before, prx_now in reversed(history.timeline(lib.name)):
+        fw = history.firmwares[i]
+        if prx_before and prx_now and prx_before != prx_now:
+            prx = f"{escape(prx_before)} -> {escape(prx_now)}"
+        else:
+            prx = escape(prx_now or prx_before)
+        anchor = f"#lib-{lib.slug}" if i else ""
+        if i == 0:
+            added_html = f'<small>{len(added)} exports in the first scanned firmware</small>'
+        else:
+            added_html = (f'<span class="c-add">+{len(added)}</span>' if added else "") + nid_list(added, lib, names, "")
+        removed_html = (f'<span class="c-del">-{len(removed)}</span>' if removed else "") + nid_list(removed, lib, names, "")
+        rows.append(f"""<div class="row cols-hist">
+  <div><a class="blue" href="../fw/{fw.slug}.html{anchor}">{escape(fw.label)}</a><small>{escape(fw.build_date)}</small></div>
+  <div class="mono">{prx}</div>
+  <div>{added_html}</div>
+  <div>{removed_html}</div>
+</div>""")
+    if not rows:
+        return ""
+    return f"""<section class="panel" id="history">
+  <h2>{escape(history.type)} firmware history <small>{len(rows)} firmwares changed this library | {escape(history.ranges(lib.name))}</small></h2>
+  <div class="well">
+<div class="head cols-hist"><div>Firmware</div><div>PRX</div><div>Added</div><div>Removed</div></div>
+{chr(10).join(rows)}
+  </div>
+</section>"""
+
+
+def fw_link(fw: "Firmware", root: str = "") -> str:
+    return f'<a class="blue" href="{root}fw/{fw.slug}.html">{escape(fw.type)} {escape(fw.label)}</a>'
+
+
+def export_delta(fw: Firmware) -> str:
+    if not fw.prev:
+        return ""
+    old, new = fw.prev.exports(), fw.exports()
+    added = removed = 0
+    for lib in old.keys() | new.keys():
+        o = set().union(*old.get(lib, (set(), set())))
+        n = set().union(*new.get(lib, (set(), set())))
+        added += len(n - o)
+        removed += len(o - n)
+    if not added and not removed:
+        return '<span class="faint">none</span>'
+    return f'<span class="c-add">+{added}</span> <span class="c-del">-{removed}</span>'
+
+
+def page_firmware_list(site: Site, catalog: dict[str, list[Firmware]], current: Firmware | None) -> None:
+    sections = []
+    for fw_type, firmwares in catalog.items():
+        rows = []
+        for fw in reversed(firmwares):
+            on = ' <span class="flag">site</span>' if fw is current else ""
+            rows.append(f"""<a class="row cols-fw" href="fw/{fw.slug}.html">
+  <div><b>{escape(fw.label)}{on}</b></div>
+  <div class="num">{escape(fw.build)}</div>
+  <div class="mono">{escape(fw.build_date)}</div>
+  <div>{escape(fw.product)}</div>
+  <div class="num">{len(fw.data.get("prx", {}))}</div>
+  <div class="num">{fw.function_count}</div>
+  <div class="mono">{export_delta(fw)}</div>
+  <div class="mono">{size_text(fw.data["pup"]["size"])}{'<small title="the file is padded past the end of the PUP">padded</small>' if fw.data["pup"].get("file") else ""}</div>
+  <div>{hash_html(fw.data["pup"]["sha1"])}</div>
+</a>""")
+        note = FW_TYPE_NOTES.get(fw_type, "")
+        sections.append(f"""<section class="panel" id="{escape(fw_type)}">
+  <h2>{escape(fw_type)} <small>{len(firmwares)} firmwares{" | " + escape(note) if note else ""}</small></h2>
+  <div class="well">
+<div class="head cols-fw"><div>Version</div><div class="num">Build</div><div>Build date</div><div>Target</div>
+<div class="num" title="PRX modules games can import from">PRX</div><div class="num" title="Exported functions">Exports</div><div title="Exported NIDs added and removed since the previous firmware">Changes</div><div>PUP size</div><div>PUP SHA-1</div></div>
+{chr(10).join(rows)}
+  </div>
+</section>""")
+    total = sum(len(f) for f in catalog.values())
+    jump = " | ".join(f'<a class="blue" href="#{escape(t)}">{escape(t)}</a>' for t in catalog)
+    content = f"""<p class="hint" style="padding:0 4px 12px">Jump to: {jump}</p>
+{chr(10).join(sections)}"""
+    site.write("firmware.html", "Firmware", "Firmware Catalogue",
+               f"{total} firmwares",
+               content, "firmware.html")
+
+
+def firmware_changes(fw: Firmware) -> dict:
+    prev = fw.prev
+    if not prev:
+        return {}
+    old_prx, new_prx = prev.data.get("prx", {}), fw.data.get("prx", {})
+    old_exp, new_exp = prev.exports(), fw.exports()
+    libs = {}
+    for lib in sorted(old_exp.keys() | new_exp.keys(), key=str.lower):
+        old_f, old_v = old_exp.get(lib, (set(), set()))
+        new_f, new_v = new_exp.get(lib, (set(), set()))
+        added, removed = (new_f | new_v) - (old_f | old_v), (old_f | old_v) - (new_f | new_v)
+        if added or removed:
+            state = "new" if lib not in old_exp else "removed" if lib not in new_exp else "changed"
+            libs[lib] = (state, added, removed)
+    prx = {}
+    for name in sorted(old_prx.keys() | new_prx.keys()):
+        if name not in old_prx:
+            prx[name] = "new"
+        elif name not in new_prx:
+            prx[name] = "removed"
+        elif old_prx[name]["libraries"] != new_prx[name]["libraries"] or old_prx[name]["version"] != new_prx[name]["version"]:
+            prx[name] = "changed"
+    old_mod = {m["path"] for m in prev.data.get("modules", [])}
+    new_mod = {m["path"] for m in fw.data.get("modules", [])}
+    return {"libs": libs, "prx": prx, "modules_added": sorted(new_mod - old_mod), "modules_removed": sorted(old_mod - new_mod)}
+
+
+def page_firmware(site: Site, fw: Firmware, names: dict[str, str], libraries: dict[str, Library]) -> None:
+    data, pup = fw.data, fw.data["pup"]
+    upl, core_os, dev_flash = data.get("upl", {}), data.get("core_os", {}), data.get("dev_flash", {})
+    version_txt = dev_flash.get("version_txt", {})
+    changes = firmware_changes(fw)
+    hmac_ok = pup["header_hmac_ok"] and all(e["hmac_ok"] for e in pup["entries"])
+
+    file_box = f"""<div class="box">
+  <h3>Update file</h3>
+  <div class="well">
+    {kv("File", escape(data["source"]))}
+    {kv("Size", f'{size_text(pup["size"])} ({pup["size"]:,} B)')}
+    {kv("File size", f'<span class="c-stub">{pup["file"]["size"]:,} B, padded with {escape(pup["file"]["padding"])}</span>') if pup.get("file") else ""}
+    {kv("MD5", hash_html(pup["md5"]))}
+    {kv("SHA-1", hash_html(pup["sha1"]))}
+    {kv("SHA-256", hash_html(pup["sha256"]))}
+    {kv("Image version", str(pup["image_version"]))}
+    {kv("HMAC", "valid" if hmac_ok else '<span class="c-missing">mismatch</span>')}
+  </div>
+</div>"""
+
+    build_lines = [kv("version.txt", escape(fw.version_txt.replace(chr(10), " "))),
+                   kv("Release", escape(version_txt.get("release", upl.get("version", "")))),
+                   kv("Build", escape(fw.build)),
+                   kv("Build date", escape(fw.build_date)),
+                   kv("Target", escape(fw.product))]
+    if upl:
+        build_lines.append(kv("UPL product | region", f'{escape(upl.get("product", ""))} | {escape(upl.get("region", ""))}'))
+    if core_os.get("sdk_version"):
+        build_lines.append(kv("CORE_OS sdk_version", escape(core_os["sdk_version"])))
+    if dev_flash.get("files"):
+        build_lines.append(kv("dev_flash", f'{dev_flash["files"]} files | {size_text(dev_flash["bytes"])}'))
+        build_lines.append(kv("Newest dev_flash file", escape(dev_flash.get("newest_file", ""))))
+    build_box = f"""<div class="box">
+  <h3>Build</h3>
+  <div class="well">
+    {"".join(build_lines)}
+  </div>
+</div>"""
+
+    nav = []
+    if fw.prev:
+        nav.append(f"Previous: {fw_link(fw.prev, '../')}")
+    if fw.next:
+        nav.append(f"Next: {fw_link(fw.next, '../')}")
+    if changes:
+        libs = changes["libs"].values()
+        added_fn = sum(len(a) for _, a, _ in libs)
+        removed_fn = sum(len(r) for _, _, r in libs)
+        prx_states = Counter(changes["prx"].values())
+        change_lines = (
+            kv("PRX added | removed | changed", f'{prx_states["new"]} | {prx_states["removed"]} | {prx_states["changed"]}')
+            + kv("Libraries added | removed", f'{sum(1 for s, _, _ in libs if s == "new")} | {sum(1 for s, _, _ in libs if s == "removed")}')
+            + kv("Exports added | removed", f'{added_fn} | {removed_fn}')
+            + kv("dev_flash modules added | removed", f'{len(changes["modules_added"])} | {len(changes["modules_removed"])}'))
+        changes_title = f"Changes since {escape(fw.prev.label)}"
+    else:
+        change_lines = f'<p class="sub">First {escape(fw.type)} firmware in the catalogue.</p>'
+        changes_title = "Changes"
+    changes_box = f"""<div class="box">
+  <h3>{changes_title}</h3>
+  <div class="well">
+    {change_lines}
+    <p class="foot">{" | ".join(nav) or "&nbsp;"}</p>
+  </div>
+</div>"""
+
+    sections = [f'<div class="boxes">\n{file_box}\n{build_box}\n{changes_box}\n</div>']
+
+    components = [(key, *short_svn(value)) for key, value in version_txt.items()
+                  if key not in ("release", "build", "target", "auth", "patch") and value]
+    if components:
+        rows = "\n".join(
+            f'<div class="row cols-rev"><div><b>{escape(k)}</b></div><div class="mono">{escape(r)}</div><div class="mono">{escape(p)}</div></div>'
+            for k, r, p in components)
+        sections.append(f"""<section class="panel">
+  <h2>Component revisions</h2>
+  <div class="well">
+<div class="head cols-rev"><div>Component</div><div>Revision</div><div>Branch</div></div>
+{rows}
+  </div>
+</section>""")
+
+    if changes and changes["libs"]:
+        rows = []
+        for lib, (state, added, removed) in changes["libs"].items():
+            target = libraries.get(lib)
+            name = f'<a class="blue" href="../lib/{target.slug}.html">{escape(lib)}</a>' if target else escape(lib)
+            href = f"../lib/{target.slug}.html" if target else ""
+            rows.append(f"""<div class="row cols-diff" id="lib-{slugify(lib)}">
+  <div><b>{name}</b> {change_flag(state)}</div>
+  <div>{f'<span class="c-add">+{len(added)}</span>' if added else ""}{nid_list(added, target, names, href)}</div>
+  <div>{f'<span class="c-del">-{len(removed)}</span>' if removed else ""}{nid_list(removed, target, names, href)}</div>
+</div>""")
+        sections.append(f"""<section class="panel">
+  <h2>Export changes since {fw_link(fw.prev, "../")} <small>{len(rows)} libraries with added or removed NIDs</small></h2>
+  <div class="well">
+<div class="head cols-diff"><div>Library</div><div>Added</div><div>Removed</div></div>
+{chr(10).join(rows)}
+  </div>
+</section>""")
+
+    prx_rows = []
+    prx_changes = changes.get("prx", {}) if changes else {}
+    modules = {m["path"]: m for m in data.get("modules", [])}
+    for name, prx in data.get("prx", {}).items():
+        functions = sum(len(lib["functions"]) for lib in prx["libraries"].values())
+        built = modules.get(prx["path"], {}).get("built", "")
+        state = change_flag(prx_changes[name]) if name in prx_changes else ""
+        lib_names = ", ".join(escape(lib) for lib in prx["libraries"]) or "no exports"
+        prx_rows.append(f"""<div class="row cols-fwprx">
+  <div><b>{escape(name)} {state}</b><small>{lib_names}</small></div>
+  <div>{escape(prx["module"])}<small>v{escape(prx["version"])}</small></div>
+  <div class="mono">{escape(built)}</div>
+  <div class="num">{len(prx["libraries"])}</div>
+  <div class="num">{functions}</div>
+</div>""")
+    for name, state in prx_changes.items():
+        if state == "removed":
+            prx_rows.append(f'<div class="row cols-fwprx"><div><b class="faint">{escape(name)} {change_flag(state)}</b></div><div></div><div></div><div></div><div></div></div>')
+    if prx_rows:
+        sections.append(f"""<section class="panel">
+  <h2>Importable PRX modules <small>{len(data["prx"])} files in dev_flash/sys/external</small></h2>
+  <div class="well">
+<div class="head cols-fwprx"><div>File</div><div>Module</div><div>Built</div><div class="num">Libs</div><div class="num">Funcs</div></div>
+{chr(10).join(prx_rows)}
+  </div>
+</section>""")
+
+    def table(title: str, note: str, cls: str, head: list[str], rows: list[list[str]], open_: bool = False) -> str:
+        head_html = "".join(f"<div>{h}</div>" for h in head)
+        body = "\n".join(f'<div class="row {cls}">' + "".join(f"<div>{c}</div>" for c in row) + "</div>" for row in rows)
+        return f"""<section class="panel">
+  <details{" open" if open_ else ""}>
+  <summary>{title} <small>{note}</small></summary>
+  <div class="well">
+<div class="head {cls}">{head_html}</div>
+{body}
+  </div>
+  </details>
+</section>"""
+
+    sections.append(table(
+        "PUP entries", f"{len(pup['entries'])} entries", "cols-file", ["ID | name", "Size", "HMAC", "SHA-1"],
+        [[f'<span class="mono">{e["id"]}</span> {escape(e["name"])}', size_text(e["size"]),
+          "ok" if e["hmac_ok"] else '<span class="c-missing">bad</span>', hash_html(e["sha1"])] for e in pup["entries"]],
+        open_=True))
+    sections.append(table(
+        "Update packages", f"{len(data.get('packages', []))} files in update_files.tar", "cols-pkg",
+        ["File", "UPL type", "Size", "Timestamp", "SHA-1"],
+        [[escape(p["name"]), escape(p.get("upl_type", "")), size_text(p["size"]),
+          f'<span class="mono">{escape(p.get("timestamp") or p["packed"])}</span>', hash_html(p["sha1"])]
+         for p in data.get("packages", [])]))
+    if core_os.get("files"):
+        sections.append(table(
+            "CORE_OS_PACKAGE", f"{len(core_os['files'])} files", "cols-mod",
+            ["File", "Size", "Auth ID", "SCE version", "SHA-1"],
+            [[escape(f["name"]), size_text(f["size"]), f'<span class="mono">{escape(f.get("auth_id", ""))}</span>',
+              f'<span class="mono">{escape(f.get("sce_version", ""))}</span>', hash_html(f["sha1"])] for f in core_os["files"]]))
+    if modules:
+        added = set(changes.get("modules_added", [])) if changes else set()
+        sections.append(table(
+            "dev_flash modules", f"{len(modules)} SELF and SPRX files", "cols-mod",
+            ["Path", "Size", "Built", "SCE version", "SHA-1"],
+            [[escape(m["path"]) + (" " + change_flag("new") if m["path"] in added else ""), size_text(m["size"]),
+              f'<span class="mono">{escape(m["built"])}</span>', f'<span class="mono">{escape(m.get("sce_version", ""))}</span>',
+              hash_html(m["sha1"])] for m in modules.values()]))
+
+    site.write(f"fw/{fw.slug}.html", f"{fw.type} {fw.label}", f"{escape(fw.type)} {escape(fw.label)}",
+               f"Build {escape(fw.build)} | {escape(fw.build_date)} | {escape(FW_TYPE_NOTES.get(fw.type, fw.product))}",
+               "\n".join(sections), "firmware.html")
+
+
+def toggle(key: str, label: str, count: int) -> str:
+    return (f'<input class="toggle" type="checkbox" id="show-{key}" checked>'
+            f'<label class="pill" for="show-{key}">{label} <b>{count}</b></label>')
+
+
+def page_nids(site: Site, histories: dict[str, ExportHistory], libraries: dict[str, Library], names: dict[str, str]) -> None:
+    main_history = next(iter(histories.values()), ExportHistory("CEX", []))
+    keys: set[tuple[str, str]] = set()
+    for history in histories.values():
+        keys.update((lib, nid) for lib, nids in history.nids.items() for nid in nids)
+    for lib in libraries.values():
+        keys.update((lib.name, nid) for nid in lib.functions)
+
+    latest = len(main_history.firmwares) - 1
+    rows, counts, entries = [], Counter(), {}
+    stable = removed = 0
+    for lib_name, nid in sorted(keys, key=lambda k: (k[0].lower(), names.get(k[1], "~" + k[1]).lower())):
+        lib = libraries.get(lib_name)
+        func = lib.functions.get(nid) if lib else None
+        name = (func.name if func else "") or names.get(nid, "")
+        indices = main_history.indices(lib_name, nid)
+        classes = []
+        if func:
+            classes.append(f"s-{func.status}")
+            counts[func.status] += 1
+        else:
+            classes.append("s-removed")
+            removed += 1
+        ranges = main_history.ranges(lib_name, nid)
+        if ranges == "all":
+            classes.append("h-stable")
+            stable += 1
+        other = []
+        firmware = {}
+        for fw_type, history in histories.items():
+            text = history.ranges(lib_name, nid)
+            if text:
+                firmware[fw_type] = text
+                if history is not main_history:
+                    other.append(f'<span class="flag" title="{escape(fw_type)} {escape(text)}">{escape(fw_type)}</span>')
+        entries.setdefault(lib_name, {})[nid] = {
+            "name": name,
+            "status": func.status if func else None,
+            "variable": func.is_variable if func else None,
+            "firmware": firmware,
+        }
+        lib_html = f'<a class="blue" href="lib/{lib.slug}.html">{escape(lib_name)}</a>' if lib else escape(lib_name)
+        nid_html = f'<a href="lib/{lib.slug}.html#fn-{nid}">0x{nid}</a>' if func else f"0x{nid}"
+        status = badge(func.status) if func else '<span class="faint">not in RPCS3 or FW</span>'
+        rows.append(f"""<div class="row cols-nid {" ".join(classes)}" id="nid-{nid}-{slugify(lib_name)}">
+  <div class="mono">{nid_html}</div><div>{lib_html}</div><div><b>{escape(name) or '<span class="faint">unknown name</span>'}</b></div>
+  <div>{status}</div><div class="mono hist-cell">{history_cell(main_history, lib_name, nid, "") if indices or lib_name in main_history.nids else ""}</div><div>{" ".join(other)}</div>
+</div>""")
+
+    data = {
+        "firmwares": {t: [fw.label for fw in h.firmwares] for t, h in histories.items()},
+        "libraries": entries,
+    }
+    (site.output / "nids.json").write_text(json.dumps(data, separators=(",", ":"), sort_keys=True), encoding="utf-8")
+
+    pills = (filters(counts, TRACKED) .replace("</div>", "") + toggle("removed", "Gone", removed)
+             + toggle("stable", f"In every {escape(main_history.type)}", stable) + "</div>")
+    content = f"""<section class="panel">
+  <h2>All NIDs <small>{len(rows)} | <a class="blue" href="nids.json">nids.json</a></small></h2>
+  {pills}
+  <div class="well">
+<div class="head cols-nid"><div>NID</div><div>Library</div><div>Name</div><div>RPCS3</div><div>{escape(main_history.type)} FW</div><div>Other FW</div></div>
+{chr(10).join(rows)}
+  </div>
+</section>"""
+    site.write("nids.html", "NIDs", "All NIDs",
+               f"Every NID exported by a scanned firmware or registered by RPCS3 ({len(rows)})",
+               content, "nids.html")
+
+
 def write_search_index(site: Site, syscalls, ghidra_syscalls, libraries) -> None:
     libs = sorted(libraries.values(), key=lambda l: l.name.lower())
     statuses = list(STATUS_LABELS)
@@ -708,13 +1285,25 @@ def write_search_index(site: Site, syscalls, ghidra_syscalls, libraries) -> None
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--rpcs3", type=Path, required=True, help="root of an RPCS3 source checkout")
+    parser.add_argument("--ref", help="git ref of the RPCS3 checkout to scan instead of the working tree, e.g. upstream/master")
     parser.add_argument("--ghidra", type=Path, help="root of a Ps3GhidraScripts checkout (extra NID and syscall names)")
-    parser.add_argument("--firmware", type=Path, default=ROOT / "data" / "firmware.json", help="output of fw_extract.py")
+    parser.add_argument("--fw-data", type=Path, default=ROOT / "data" / "fw", help="firmware catalogue written by fw_scan.py")
+    parser.add_argument("--firmware", type=Path,
+                        help="firmware to compare against: a fw_scan.py or fw_extract.py JSON file (default: latest CEX in --fw-data)")
     parser.add_argument("--output", type=Path, default=ROOT / "site")
     args = parser.parse_args()
 
-    source = scan(args.rpcs3)
-    firmware = json.loads(args.firmware.read_text(encoding="utf-8"))
+    source = scan(args.rpcs3, args.ref)
+    catalog = load_catalog(args.fw_data)
+    current = None
+    if args.firmware:
+        firmware = json.loads(args.firmware.read_text(encoding="utf-8"))
+    elif catalog.get("CEX"):
+        current = catalog["CEX"][-1]
+        firmware = current.data
+    else:
+        parser.error(f"no CEX firmware in {args.fw_data}, run tools/fw_scan.py or pass --firmware")
+    firmware_version = firmware.get("firmware") or Firmware(firmware).version
     ghidra_nids, ghidra_syscalls = load_ghidra(args.ghidra)
     libraries = build_libraries(source, firmware, {**ghidra_nids, **source.known_nids})
 
@@ -725,16 +1314,26 @@ def main() -> int:
         shutil.copy(ROOT / "static" / asset, args.output / asset)
     (args.output / ".nojekyll").touch()
 
-    site = Site(args.output, source, firmware["firmware"])
+    site = Site(args.output, source, firmware_version)
     page_overview(site, source.syscalls, libraries)
     page_syscalls(site, source.syscalls, ghidra_syscalls)
     page_libraries(site, libraries)
     page_prx(site, firmware, libraries)
+    names = {**ghidra_nids, **source.known_nids}
+    names.update({nid: f.name for lib in libraries.values() for nid, f in lib.functions.items() if f.name})
+    histories = {fw_type: ExportHistory(fw_type, fws) for fw_type, fws in catalog.items()}
+    history = histories.get("CEX") or next(iter(histories.values()), ExportHistory("CEX", []))
     for lib in libraries.values():
-        page_library(site, lib)
+        page_library(site, lib, history, names)
+    page_nids(site, histories, libraries, names)
+
+    page_firmware_list(site, catalog, current)
+    firmwares = [fw for group in catalog.values() for fw in group]
+    for fw in firmwares:
+        page_firmware(site, fw, names, libraries)
     write_search_index(site, source.syscalls, ghidra_syscalls, libraries)
 
-    print(f"{len(libraries) + 4} pages written to {args.output}")
+    print(f"{len(libraries) + len(firmwares) + 6} pages written to {args.output}")
     return 0
 
 

@@ -1,0 +1,2160 @@
+{
+ "id": "GEX-3.70",
+ "type": "GEX",
+ "label": "3.70",
+ "version": "3.70",
+ "source": "GEX/3.70/PS3UPDAT.PUP",
+ "pup": {
+  "size": 150267048,
+  "md5": "82692cf85dfef6ac23297758d4e744f8",
+  "sha1": "b4a6aa97027c28309705d7d081d7e2220f94487c",
+  "sha256": "458667b20ab571e18b64a7b4e6194c467f3bd9af80741a67cb85ea19de0aa309",
+  "package_version": 1,
+  "image_version": 51971,
+  "header_hmac_ok": true,
+  "entries": [
+   {"id": "0x100", "name": "version.txt", "size": 5, "sha1": "a66dd7ac858e2f03816986c0ab83b81eee4ee884", "hmac_ok": true},
+   {"id": "0x101", "name": "license.xml", "size": 264283, "sha1": "844e3f6ffe503228a5664981ff5e1ba5fab061a2", "hmac_ok": true},
+   {"id": "0x103", "name": "update_flags.txt", "size": 5, "sha1": "8dabb93bb181db5332d08420ebcf977177f8caa9", "hmac_ok": true},
+   {"id": "0x200", "name": "ps3swu.self", "size": 6423768, "sha1": "d30df930bb493a87f1485f593f2b80239dc6d061", "hmac_ok": true},
+   {"id": "0x201", "name": "vsh.tar", "size": 10240, "sha1": "7d47a706ec0f5edc3e8251757b7689203d887335", "hmac_ok": true},
+   {"id": "0x202", "name": "dots.txt", "size": 3, "sha1": "6eae3a5b062c6d0d79f070c26e6d62486b40cb46", "hmac_ok": true},
+   {"id": "0x300", "name": "update_files.tar", "size": 137093120, "sha1": "ddac1103722d2fd4286808db72667a627565264d", "hmac_ok": true},
+   {"id": "0x501", "name": "spkg_hdr.tar", "size": 51200, "sha1": "5bc268d905dc3dd9d4e8180014d1f1c68b610680", "hmac_ok": true},
+   {"id": "0x601", "name": "ps3swu2.self", "size": 6423768, "sha1": "9a52b2d05ebde2e7aa0abe07e5780f6a85b3a565", "hmac_ok": true}
+  ],
+  "ps3swu": {"auth_id": "10700003FD000001", "vendor_id": "01000002", "program_type": 4, "sce_version": "0003007000000000", "key_revision": 1}
+ },
+ "upl": {"version": "03.7000", "product": "ARCADE", "region": "JAPAN", "format": "1.00", "build": 51971, "build_date": "2011-08-05"},
+ "core_os": {
+  "files": [
+   {"name": "creserved_0", "size": 262144, "sha1": "1e4903cd5f594c13dad2fd74666ba35c62550044"},
+   {"name": "sdk_version", "size": 8, "sha1": "47b1665b9fc08e07930c0384389d864ca939435c"},
+   {"name": "spu_pkg_rvk_verifier.self", "size": 64332, "sha1": "91c8a0243af54fb42f190af56e163df1cbfd7b78", "auth_id": "1070000022000001", "sce_version": "0003007000000000"},
+   {"name": "spu_token_processor.self", "size": 51504, "sha1": "579d1b167c18a4738f6089379b47ea9cd99a9544", "auth_id": "1070000023000001", "sce_version": "0003007000000000"},
+   {"name": "spu_utoken_processor.self", "size": 25552, "sha1": "c1acc789506eaa071c8bebdabcbde405aa454b2b", "auth_id": "107000004C000001", "sce_version": "0003007000000000"},
+   {"name": "sc_iso.self", "size": 119512, "sha1": "68e462904facfa127e34d989845b83213dd3fb30", "auth_id": "1070000020000001", "sce_version": "0003007000000000"},
+   {"name": "aim_spu_module.self", "size": 17048, "sha1": "4e5989eedf78738404edb1954928007c31102b85", "auth_id": "1070000025000001", "sce_version": "0003007000000000"},
+   {"name": "spp_verifier.self", "size": 55280, "sha1": "12c2e01be83ae1586caab517f7a41c1f3e215955", "auth_id": "1070000021000001", "sce_version": "0003007000000000"},
+   {"name": "mc_iso_spu_module.self", "size": 32908, "sha1": "1a3d39718572712623fcbb376781ae577912ed4b", "auth_id": "1070000037000001", "sce_version": "0003007000000000"},
+   {"name": "me_iso_spu_module.self", "size": 34960, "sha1": "b4a0898e8f4879bcb0c42446ce935d1e95645afd", "auth_id": "1070000043000001", "sce_version": "0003007000000000"},
+   {"name": "sv_iso_spu_module.self", "size": 49144, "sha1": "27bbe52a13ecdf9ef8fc39cda556af9674cb5874", "auth_id": "1070000024000001", "sce_version": "0003007000000000"},
+   {"name": "sb_iso_spu_module.self", "size": 24456, "sha1": "d5f72ee933334e1c055b4a6a69ae74a7110f927c", "auth_id": "107000001F000001", "sce_version": "0003007000000000"},
+   {"name": "me_iso_for_ps2emu.self", "size": 34960, "sha1": "71ac8e63181f8636285337eec673445acf2c25d9", "auth_id": "1070000058000001", "sce_version": "0003007000000000"},
+   {"name": "sv_iso_for_ps2emu.self", "size": 49144, "sha1": "d48d1840c649aaa69c3c19724b417a272346703c", "auth_id": "1070000059000001", "sce_version": "0003007000000000"},
+   {"name": "default.spp", "size": 10016, "sha1": "002dad78f21c9f684cfbefe4c64cb9b39b6eb26c"},
+   {"name": "lv1.self", "size": 1241952, "sha1": "740182dbae85d63aff5cd9a706b6cec472eaa2de", "auth_id": "1FF0000002000001", "sce_version": "0003007000000000"},
+   {"name": "lv0", "size": 946672, "sha1": "b901ac1f00f0d4c03bf045734cc1c4feee5d8dbe", "auth_id": "1FF0000001000001", "sce_version": "0003007000000000"},
+   {"name": "lv0.2", "size": 1280, "sha1": "6264ca972d9c932fee419c48d4c9132b53cc086a", "auth_id": "1FF0000001000001", "sce_version": "0003007000000000"},
+   {"name": "lv2_kernel.self", "size": 1601712, "sha1": "fe425a409ebefcc3bf079266726106c625bcdbdf", "auth_id": "1050000003000001", "sce_version": "0003007000000000"},
+   {"name": "eurus_fw.bin", "size": 462740, "sha1": "f7b44127177a9d877bc477895ab25008262c17d6"},
+   {"name": "emer_init.self", "size": 516424, "sha1": "2539e2650b96a4fa08dc04051543ddd212065423", "auth_id": "10700003FC000001", "sce_version": "0003007000000000"},
+   {"name": "hdd_copy.self", "size": 399352, "sha1": "1d5b5b2d40a390ac1ec66092b3bdcb94af03272e", "auth_id": "1070000501000001", "sce_version": "0003007000000000"},
+   {"name": "manu_info_spu_module.self", "size": 4776, "sha1": "022d372337e992f12f5694d963ea8c8013fc41a2", "auth_id": "1070000055000001", "sce_version": "0003007000000000"},
+   {"name": "prog.srvk", "size": 736, "sha1": "7071191c566d2b7f38f349ed5d748492faca280a"},
+   {"name": "pkg.srvk", "size": 576, "sha1": "f06b7255d3c8fa1c8f0c712aa886232de4bcbf22"}
+  ],
+  "sdk_version": "370.000"
+ },
+ "packages": [
+  {"name": "UPL.xml.pkg", "size": 1199, "sha1": "eba102105abd94dc1ea7f03ccd435ed7954724bc", "packed": "2011-08-05 01:03:08", "pkg_type": 4, "flags": "1B", "version": "2011080510002500", "content_size": 4384, "timestamp": "2011-08-05 10:00:25"},
+  {"name": "CORE_OS_PACKAGE.pkg", "size": 5729711, "sha1": "69d5bd55aeab03a456534340bdea99adb41ddfac", "packed": "2011-08-05 01:03:08", "pkg_type": 1, "flags": "FF", "version": "0003007000000000", "content_size": 7340000, "upl_type": "CoreOs"},
+  {"name": "RL_FOR_PACKAGE.img", "size": 576, "sha1": "4db7d4c08a7c0563f504e6f58bf5907d42989816", "packed": "2011-08-04 15:05:30"},
+  {"name": "RL_FOR_PROGRAM.img", "size": 736, "sha1": "2e5da4e43e43ef64154b9e9addc68638f3cb52bb", "packed": "2011-08-04 15:05:32"},
+  {"name": "dev_flash_000.tar.aa.2011_08_05_100025", "size": 1684, "sha1": "a728d6d0b2df83540145c0c81028dafd772023e1", "packed": "2011-08-05 01:03:08", "pkg_type": 3, "flags": "0", "version": "2011080510002500", "content_size": 30720, "timestamp": "2011-08-05 10:00:25", "upl_type": "VSH"},
+  {"name": "dev_flash_001.tar.aa.2011_08_05_100025", "size": 5616378, "sha1": "aad7533ae8e50f43ab760a1903b3b7caf27ae6cb", "packed": "2011-08-05 01:03:08", "pkg_type": 3, "flags": "FE00000000000001", "version": "2011080510002500", "content_size": 9185280, "timestamp": "2011-08-05 10:00:25", "upl_type": "VSH"},
+  {"name": "dev_flash_002.tar.aa.2011_08_05_100025", "size": 3357773, "sha1": "09222098b0e4fe953df50a16e480a4d8073c4778", "packed": "2011-08-05 01:03:08", "pkg_type": 3, "flags": "FE00000000000002", "version": "2011080510002500", "content_size": 6993920, "timestamp": "2011-08-05 10:00:25", "upl_type": "VSH"},
+  {"name": "dev_flash_003.tar.aa.2011_08_05_100025", "size": 5240119, "sha1": "212202d6a5fcfc1ba0df5dd93bc4fa965663a6f5", "packed": "2011-08-05 01:03:08", "pkg_type": 3, "flags": "FE00000000000003", "version": "2011080510002500", "content_size": 9072640, "timestamp": "2011-08-05 10:00:25", "upl_type": "VSH"},
+  {"name": "dev_flash_004.tar.aa.2011_08_05_100025", "size": 24942, "sha1": "0695b383a5ee6f82a1a5afe0f0b2a60061490e93", "packed": "2011-08-05 01:03:08", "pkg_type": 3, "flags": "FF00000000000004", "version": "2011080510002500", "content_size": 112640, "timestamp": "2011-08-05 10:00:25", "upl_type": "VSH"},
+  {"name": "dev_flash_005.tar.aa.2011_08_05_100025", "size": 9666605, "sha1": "9ad9a37b6e4ef7efcb9d942c4dd63c0906a7cf76", "packed": "2011-08-05 01:03:08", "pkg_type": 3, "flags": "5", "version": "2011080510002500", "content_size": 10301440, "timestamp": "2011-08-05 10:00:25", "upl_type": "VSH"},
+  {"name": "dev_flash_006.tar.aa.2011_08_05_100025", "size": 10262932, "sha1": "820370a0b072f72a7dda40fb8caef2a4860b37a0", "packed": "2011-08-05 01:03:08", "pkg_type": 3, "flags": "6", "version": "2011080510002500", "content_size": 10403840, "timestamp": "2011-08-05 10:00:25", "upl_type": "VSH"},
+  {"name": "dev_flash_007.tar.aa.2011_08_05_100025", "size": 8420534, "sha1": "ee884bdbc9ba1b413f4ae4e880da7ef28c9d2c37", "packed": "2011-08-05 01:03:08", "pkg_type": 3, "flags": "7", "version": "2011080510002500", "content_size": 10383360, "timestamp": "2011-08-05 10:00:25", "upl_type": "VSH"},
+  {"name": "dev_flash_008.tar.aa.2011_08_05_100025", "size": 8923043, "sha1": "7320319e963c1dd31980a24cad1127cae3581beb", "packed": "2011-08-05 01:03:08", "pkg_type": 3, "flags": "8", "version": "2011080510002500", "content_size": 8949760, "timestamp": "2011-08-05 10:00:25", "upl_type": "VSH"},
+  {"name": "dev_flash_009.tar.aa.2011_08_05_100025", "size": 9014366, "sha1": "119b0ee3c770c53ebfafe1c1447b0f81b283b307", "packed": "2011-08-05 01:03:08", "pkg_type": 3, "flags": "9", "version": "2011080510002500", "content_size": 9041920, "timestamp": "2011-08-05 10:00:25", "upl_type": "VSH"},
+  {"name": "dev_flash_010.tar.aa.2011_08_05_100025", "size": 10338981, "sha1": "80302589a8cd1a1eee2c75dc3cb8e16e5d579141", "packed": "2011-08-05 01:03:08", "pkg_type": 3, "flags": "A", "version": "2011080510002500", "content_size": 10424320, "timestamp": "2011-08-05 10:00:25", "upl_type": "VSH"},
+  {"name": "dev_flash_011.tar.aa.2011_08_05_100025", "size": 10282633, "sha1": "d7bbdf0b78f0e12cbcaf910385cf9814433538b4", "packed": "2011-08-05 01:03:09", "pkg_type": 3, "flags": "B", "version": "2011080510002500", "content_size": 10311680, "timestamp": "2011-08-05 10:00:25", "upl_type": "VSH"},
+  {"name": "dev_flash_012.tar.aa.2011_08_05_100025", "size": 9356061, "sha1": "8848be0a010ad553782e3e3e0f4bfabc2a391c8a", "packed": "2011-08-05 01:03:09", "pkg_type": 3, "flags": "C", "version": "2011080510002500", "content_size": 9379840, "timestamp": "2011-08-05 10:00:25", "upl_type": "VSH"},
+  {"name": "dev_flash_013.tar.aa.2011_08_05_100025", "size": 8749177, "sha1": "7583ce53cc6044f034824021d8a8a81db8bc363f", "packed": "2011-08-05 01:03:09", "pkg_type": 3, "flags": "D", "version": "2011080510002500", "content_size": 9728000, "timestamp": "2011-08-05 10:00:25", "upl_type": "VSH"},
+  {"name": "dev_flash_014.tar.aa.2011_08_05_100025", "size": 9139288, "sha1": "8cc7e3a597a2ad22f83506e16fa410c450f77b63", "packed": "2011-08-05 01:03:09", "pkg_type": 3, "flags": "E", "version": "2011080510002500", "content_size": 10424320, "timestamp": "2011-08-05 10:00:25", "upl_type": "VSH"},
+  {"name": "dev_flash_015.tar.aa.2011_08_05_100025", "size": 9719478, "sha1": "48b40725d95d3f32e936d6a5fe26af4e7df4328d", "packed": "2011-08-05 01:03:09", "pkg_type": 3, "flags": "F", "version": "2011080510002500", "content_size": 10393600, "timestamp": "2011-08-05 10:00:25", "upl_type": "VSH"},
+  {"name": "dev_flash_016.tar.aa.2011_08_05_100025", "size": 9203648, "sha1": "3f4add9e2b14592ba1abac8cc06385bd9381e09f", "packed": "2011-08-05 01:03:09", "pkg_type": 3, "flags": "10", "version": "2011080510002500", "content_size": 10434560, "timestamp": "2011-08-05 10:00:25", "upl_type": "VSH"},
+  {"name": "dev_flash_017.tar.aa.2011_08_05_100025", "size": 3969343, "sha1": "e8ce5275239b7379e7e192d19be48f03ff935f08", "packed": "2011-08-05 01:03:09", "pkg_type": 3, "flags": "11", "version": "2011080510002500", "content_size": 5939200, "timestamp": "2011-08-05 10:00:25", "upl_type": "VSH"},
+  {"name": "dev_flash3_018.tar.aa.2011_08_05_100025", "size": 1902, "sha1": "4784da5d6884cd18728305bd58b0982ce88f8b55", "packed": "2011-08-05 01:03:09", "pkg_type": 3, "flags": "12", "version": "2011080510002500", "content_size": 337920, "timestamp": "2011-08-05 10:00:25", "upl_type": "BdpRevoke"},
+  {"name": "SYS_CON_FIRMWARE_01000006.pkg", "size": 4864, "sha1": "2bf1fb2bed2aeb7d0a74ded0fe19dd15c77c04d0", "packed": "2011-08-05 01:03:09", "pkg_type": 8, "flags": "B8E", "version": "0001000000000006", "content_size": 4096, "upl_type": "SC"},
+  {"name": "SYS_CON_FIRMWARE_01010303.pkg", "size": 4864, "sha1": "3957d30c07fe9c56adb190e5cb796b324891c673", "packed": "2011-08-05 01:03:09", "pkg_type": 8, "flags": "C16", "version": "0001000100030003", "content_size": 4096, "upl_type": "SC"},
+  {"name": "SYS_CON_FIRMWARE_01020302.pkg", "size": 4864, "sha1": "f6383c046d9bfd687ff2386d16668920b30fef1f", "packed": "2011-08-05 01:03:09", "pkg_type": 8, "flags": "D52", "version": "0001000200030002", "content_size": 4096, "upl_type": "SC"},
+  {"name": "SYS_CON_FIRMWARE_01030302.pkg", "size": 4864, "sha1": "4b0e0b643a8e552a10afc306e1263f286f8664d7", "packed": "2011-08-05 01:03:09", "pkg_type": 8, "flags": "DBF", "version": "0001000300030002", "content_size": 4096, "upl_type": "SC"},
+  {"name": "SYS_CON_FIRMWARE_01040402.pkg", "size": 4864, "sha1": "cca5825afda31ab42956ab338a65fb226615e43d", "packed": "2011-08-05 01:03:09", "pkg_type": 8, "flags": "E69", "version": "0001000400040002", "content_size": 4096, "upl_type": "SC"},
+  {"name": "SYS_CON_FIRMWARE_01050002.pkg", "size": 4864, "sha1": "67f604c94214e5c6c1a7d0419fbb984761379e96", "packed": "2011-08-05 01:03:09", "pkg_type": 8, "flags": "F29", "version": "0001000500000002", "content_size": 4096, "upl_type": "SC"},
+  {"name": "SYS_CON_FIRMWARE_01050101.pkg", "size": 4864, "sha1": "38320284ee0b09698912d8a2d6e6be35857c24f2", "packed": "2011-08-05 01:03:09", "pkg_type": 8, "flags": "F38", "version": "0001000500010001", "content_size": 4096, "upl_type": "SC"},
+  {"name": "SYS_CON_FIRMWARE_S1_00010002083E0832.pkg", "size": 4864, "sha1": "8e1c71a2a98dd2c3ebacdcc55ef4cd8e32526025", "packed": "2011-08-05 01:03:09", "pkg_type": 8, "flags": "100000832", "version": "00010002083E0832", "content_size": 4096, "upl_type": "SC"}
+ ],
+ "dev_flash": {
+  "version_txt": {"release": "03.7000", "build": "51971,20110805:tetsu@tetsu-linux11", "target": "0001:arcade", "security": "4567@security/sdk_branches/release_370/trunk", "system": "47970@sys/sdk_branches/release_370/trunk", "x3": "15875@x3/branches/target37x", "paf": "6160@paf/branches/target37x", "vsh": "86676@vsh/branches/target37x", "sys_jp": "78@sys_jp/branches/target37x", "ps1emu": "NA@NA", "ps1netemu": "NA@NA", "ps1newemu": "NA@NA", "ps2emu": "NA@NA", "ps2gxemu": "NA@NA", "ps2softemu": "NA@NA", "pspemu": "NA@NA", "emerald": "NA@NA", "bdp": "NA@NA", "patch": "", "auth": "51971"},
+  "files": 907,
+  "bytes": 150995212,
+  "newest_file": "2011-08-05 00:56:15"
+ },
+ "modules": [
+  {"path": "/dev_flash/sys/external/libaacenc.sprx", "size": 180236, "sha1": "4800e18df9ff3bced43d524d52049e1857421000", "built": "2011-08-05 00:55:24", "sce_version": "0003007000000000", "module": "cellM2AACenc_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libaacenc_spurs.sprx", "size": 185179, "sha1": "008e6fc17a3ab2fedb21855e2ff25b393a51ea0d", "built": "2011-08-05 00:55:25", "sce_version": "0003007000000000", "module": "cellM2AACenc_Library_spurs", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libac3dec.sprx", "size": 90763, "sha1": "7d3ed716bd347ae4f53e0a89786ce05c2990884e", "built": "2011-08-05 00:55:35", "sce_version": "0003007000000000", "module": "cell_libac3dec_lib", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libac3dec2.sprx", "size": 91822, "sha1": "5de4bc692948c07202a2b02c14a854c830cf1e84", "built": "2011-08-05 00:55:56", "sce_version": "0003007000000000", "module": "cell_libac3dec_lib", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libad_async.sprx", "size": 11209, "sha1": "6af6f5c6528f8b395a1bd4ea1a2e18aebb6182c2", "built": "2011-08-05 00:55:54", "sce_version": "0003007000000000", "module": "ad_async", "module_version": "5.2"},
+  {"path": "/dev_flash/sys/external/libad_billboard_util.sprx", "size": 4771, "sha1": "434da10a4016722264c65fe8e84c18def75d6dd9", "built": "2011-08-05 00:55:54", "sce_version": "0003007000000000", "module": "ad_billboard_util", "module_version": "5.2"},
+  {"path": "/dev_flash/sys/external/libad_core.sprx", "size": 66570, "sha1": "c69fc6b24766c2dcc1e13f8a672d2e72cee9ffd9", "built": "2011-08-05 00:55:53", "sce_version": "0003007000000000", "module": "ad_core", "module_version": "5.2"},
+  {"path": "/dev_flash/sys/external/libadec.sprx", "size": 35536, "sha1": "7c6c573e629f261648a7fc7165d3d3bc68a3a5d0", "built": "2011-08-05 00:55:12", "sce_version": "0003007000000000", "module": "cellAdec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libadec2.sprx", "size": 34296, "sha1": "733f81291a71f1b1d82f4a7cf8bbb779e91723af", "built": "2011-08-05 00:55:55", "sce_version": "0003007000000000", "module": "cellAdec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libadec_internal.sprx", "size": 35536, "sha1": "625cfaf30a7ea39096ad5bc7464d1897cff1aa65", "built": "2011-08-05 00:55:29", "sce_version": "0003007000000000", "module": "cellAdec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libapostsrc_mini.sprx", "size": 85069, "sha1": "aae4c049f04a02f7083ed3093e003e8a673e0830", "built": "2011-08-05 00:55:50", "sce_version": "0003007000000000", "module": "CELLAPOSTSRC_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libasfparser2_astd.sprx", "size": 39166, "sha1": "7bef6bf7aed6b98b2b9e50deeb0a612332384b33", "built": "2011-08-05 00:55:59", "sce_version": "0003007000000000", "module": "cellAsfParser2AStd_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libat3dec.sprx", "size": 28564, "sha1": "35052aee73f90e8f65fa3ec50d80f10ffd11fe54", "built": "2011-08-05 00:55:36", "sce_version": "0003007000000000", "module": "cellAtrac3dec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libat3multidec.sprx", "size": 27811, "sha1": "68aedb61145d8036b7da75ee5713aa5d96b51b69", "built": "2011-08-05 00:55:36", "sce_version": "0003007000000000", "module": "cellAtrac3multidec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libatrac3multi.sprx", "size": 11021, "sha1": "6aff488ae866469f9a4c7a7fc102465912bd8173", "built": "2011-08-05 00:55:22", "sce_version": "0003007000000000", "module": "cellAtracMulti_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libatrac3plus.sprx", "size": 11194, "sha1": "39e2ab4e7be9f41e71da45a7398fb46571c2d2b5", "built": "2011-08-05 00:55:21", "sce_version": "0003007000000000", "module": "cellAtrac_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libatxdec.sprx", "size": 98006, "sha1": "3a3986512375b6e34a149daee55a71773508751e", "built": "2011-08-05 00:55:37", "sce_version": "0003007000000000", "module": "cellAtracXdec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libatxdec2.sprx", "size": 100041, "sha1": "9ca5c90f226a88d330f70a28c5d61d929d2303f0", "built": "2011-08-05 00:55:57", "sce_version": "0003007000000000", "module": "cellAtracXdec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libaudio.sprx", "size": 15376, "sha1": "41a9992b862ed2e8503e0c1945260910a4161089", "built": "2011-08-05 00:55:08", "sce_version": "0003007000000000", "module": "cellAudio_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libavcdec.sprx", "size": 1014719, "sha1": "87bf8421429408687ef52cefdad8c4bcdbcbac75", "built": "2011-08-05 00:55:33", "sce_version": "0003007000000000", "module": "libavcdec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libavcenc.sprx", "size": 1191142, "sha1": "920c7cbf717dee2de5c4c24696586233ce002b98", "built": "2011-08-05 00:55:46", "sce_version": "0003007000000000", "module": "cellAvcEnc_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libavcenc_small.sprx", "size": 973146, "sha1": "40ca573321ef4c366a82550ca9c16eb2aa72fe56", "built": "2011-08-05 00:55:44", "sce_version": "0003007000000000", "module": "cellAvcEncSmall_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libavchatjpgdec.sprx", "size": 66601, "sha1": "1d2ff20dd4229f72a6a133e1723d715496324d41", "built": "2011-08-05 00:55:48", "sce_version": "0003007000000000", "module": "cellAvchatJpgDec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libbeisobmf.sprx", "size": 32918, "sha1": "583fc9ee7ed89929011e6f21929800140cad7ab6", "built": "2011-08-05 00:56:06", "sce_version": "0003007000000000", "module": "BEISOBMFExport", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libbemp2sys.sprx", "size": 54621, "sha1": "63b26c56980f86c85b61cb18abedd14decbc94ee", "built": "2011-08-05 00:56:05", "sce_version": "0003007000000000", "module": "BEMP2SYSExport", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libcamera.sprx", "size": 9358, "sha1": "f77335195d3260b7281980fd839140fcbd68e5b6", "built": "2011-08-05 00:55:32", "sce_version": "0003007000000000", "module": "cellCamera_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libcelp8dec.sprx", "size": 32511, "sha1": "77cd6dadc1ed4a1584edf1b0483c11fa2e9b0ece", "built": "2011-08-05 00:55:49", "sce_version": "0003007000000000", "module": "cellCelp8Dec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libcelp8enc.sprx", "size": 61867, "sha1": "21dfc885fe2ca18bbaaa3da75854a36a339b33d8", "built": "2011-08-05 00:55:50", "sce_version": "0003007000000000", "module": "cellCelp8Enc_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libcelpdec.sprx", "size": 35360, "sha1": "f1d93be6109c0ff2dc4f502bfe6d2eb824cea05d", "built": "2011-08-05 00:55:38", "sce_version": "0003007000000000", "module": "cellCelpDec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libcelpenc.sprx", "size": 66403, "sha1": "8f20d49174c2d54716ebe4a4cc52ed4bbd9ed0c5", "built": "2011-08-05 00:55:30", "sce_version": "0003007000000000", "module": "cellCelpEnc_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libda-mini.sprx", "size": 92392, "sha1": "6355bcf86a13129935f38a56248dd47a438698ab", "built": "2011-08-05 00:55:08", "sce_version": "0003007000000000", "module": "DebugAgentPrx", "module_version": "0.1"},
+  {"path": "/dev_flash/sys/external/libda-vsh.sprx", "size": 10354, "sha1": "a65ecd4dc25203cee27c013db6e9fff2551c2e6f", "built": "2011-08-05 00:56:12", "sce_version": "0003007000000000", "module": "DebugAgentPrx", "module_version": "0.1"},
+  {"path": "/dev_flash/sys/external/libddpdec.sprx", "size": 188236, "sha1": "08e0ff901f14c587dc7eabbb40e4f7137568ee71", "built": "2011-08-05 00:56:04", "sce_version": "0003007000000000", "module": "cellDDPdec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libdivxdec.sprx", "size": 205418, "sha1": "10ad6cac0580b717c998e868b39fe8ec4724dc64", "built": "2011-08-05 00:55:43", "sce_version": "0003007000000000", "module": "libdivxdec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libdmux.sprx", "size": 7289, "sha1": "5b6456a1ac9bf04561a42dee5e74be01dc0f353d", "built": "2011-08-05 00:55:13", "sce_version": "0003007000000000", "module": "cellDmux_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libdmuxpamf.sprx", "size": 34314, "sha1": "c42113f6ff3a4823bc06677d651aaebe1c031bf1", "built": "2011-08-05 00:55:40", "sce_version": "0003007000000000", "module": "cellDmuxPamf_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libfiber.sprx", "size": 16448, "sha1": "f2c07ed7692278dfc0e200d7d6dfff0154933ab6", "built": "2011-08-05 00:55:58", "sce_version": "0003007000000000", "module": "cellFiber_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libfont.sprx", "size": 37216, "sha1": "503f654b7e64f76e46b3e37ba59d4733e789192c", "built": "2011-08-05 00:55:17", "sce_version": "0003007000000000", "module": "cellFont_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libfontFT.sprx", "size": 23789, "sha1": "a5fc7581b0f28a0a2142aa0ab566c52743acc3db", "built": "2011-08-05 00:55:18", "sce_version": "0003007000000000", "module": "cellFontFT_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libfreetype.sprx", "size": 276080, "sha1": "7f7ad8e317d47a579ab1b948c8aba5d9cbd1e18a", "built": "2011-08-05 00:55:19", "sce_version": "0003007000000000", "module": "cell_FreeType2_2_1", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libfreetypeTT.sprx", "size": 133849, "sha1": "1c07c4b73e7b520dde0fd3f71e5235d19c4bd61d", "built": "2011-08-05 00:55:57", "sce_version": "0003007000000000", "module": "cell_FreeType2_2_1", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libfs.sprx", "size": 35295, "sha1": "35b506cfec9ee4363b9eff447c727abb80febccc", "built": "2011-08-05 00:55:19", "sce_version": "0003007000000000", "module": "sys_fs_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libfs_155.sprx", "size": 20930, "sha1": "7c67832ee3f03d358ecdb5300fcef26e02e1e91f", "built": "2011-08-05 00:55:20", "sce_version": "0003007000000000", "module": "sys_fs_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libgcm_sys.sprx", "size": 35261, "sha1": "3a8ba906860d911e1f623758b8f903b5d6e7d0f7", "built": "2011-08-05 00:56:12", "sce_version": "0003007000000000", "module": "cellGcm_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libgcm_sys_deh.sprx", "size": 86878, "sha1": "674015b90323dde5466737758eb589d3dd870e94", "built": "2011-08-05 00:55:07", "sce_version": "0003007000000000", "module": "cellGcm_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libgem.sprx", "size": 281561, "sha1": "f3cbba999f675642cee96b6451374aa360c126f6", "built": "2011-08-05 00:56:03", "sce_version": "0003007000000000", "module": "libgem", "module_version": "0.1"},
+  {"path": "/dev_flash/sys/external/libgifdec.sprx", "size": 33328, "sha1": "948b0a726f4cdf7266499a327440ad638f5a3c2e", "built": "2011-08-05 00:55:15", "sce_version": "0003007000000000", "module": "cellGifDec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libhttp.sprx", "size": 127056, "sha1": "8850b23e375ca04d34742416305bb8b07e3d9082", "built": "2011-08-05 00:55:11", "sce_version": "0003007000000000", "module": "cellHttp_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libio.sprx", "size": 23619, "sha1": "c75ff7d04996dde225b7d968674c472351b888b0", "built": "2011-08-05 00:55:23", "sce_version": "0003007000000000", "module": "sys_io_library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libjpgdec.sprx", "size": 199928, "sha1": "5467165fd6db1f5389f41e09f1e946688f58f4df", "built": "2011-08-05 00:55:15", "sce_version": "0003007000000000", "module": "cellJpgDec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libjpgenc.sprx", "size": 153267, "sha1": "f35f9cd180ddc9234fe7f07bc123a3fb63adfd0f", "built": "2011-08-05 00:55:45", "sce_version": "0003007000000000", "module": "cellJpgEnc_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libkey2char.sprx", "size": 10560, "sha1": "4ad52b50340365b71d5e7c594514f2a315894563", "built": "2011-08-05 00:55:31", "sce_version": "0003007000000000", "module": "cellKey2char_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libl10n.sprx", "size": 165560, "sha1": "25506cfab43a8a24dc3c861413b70202b5b0a603", "built": "2011-08-05 00:55:27", "sce_version": "0003007000000000", "module": "CELL_L10N_PRX_MODULE_NAME", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/liblv2.sprx", "size": 44446, "sha1": "6ad26275a6744c2db8208b72c2a9c77cf5b348ca", "built": "2011-08-05 00:55:23", "sce_version": "0003007000000000", "module": "liblv2", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/liblv2coredump.sprx", "size": 73928, "sha1": "c366243717f7650082a2e32a71b861e70d4eb0e4", "built": "2011-08-05 00:55:05", "sce_version": "0003007000000000", "module": "sys_lv2coredump_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/liblv2dbg_for_cex.sprx", "size": 3100, "sha1": "cfe6770db1729ee04067c4eeb6d22adf82f930e4", "built": "2011-08-05 00:56:00", "sce_version": "0003007000000000", "module": "sys_lv2dbg_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/liblv2dbg_for_dex.sprx", "size": 9701, "sha1": "7f10abef6494e68e2de57e5ab4da381097da8cb2", "built": "2011-08-05 00:56:07", "sce_version": "0003007000000000", "module": "sys_lv2dbg_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libm2bcdec.sprx", "size": 63511, "sha1": "0e40afa11697e01534b8308e319a505861d33063", "built": "2011-08-05 00:55:42", "sce_version": "0003007000000000", "module": "cellM2BCdec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libm4aacdec.sprx", "size": 314189, "sha1": "7188e2f11340f598991fcc5379fe689a803368cf", "built": "2011-08-05 00:55:39", "sce_version": "0003007000000000", "module": "cellM4AacDec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libm4aacdec2ch.sprx", "size": 311255, "sha1": "0ffe151577ff76bca4e5396e93e105199e31b1c6", "built": "2011-08-05 00:55:41", "sce_version": "0003007000000000", "module": "cellM4AacDec2ch_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libm4hdenc.sprx", "size": 108489, "sha1": "720b215f5465bf62d88dc7f5056bbb9172e50874", "built": "2011-08-05 00:56:02", "sce_version": "0003007000000000", "module": "cellM4hdEnc_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libm4venc.sprx", "size": 412263, "sha1": "0019e70a0cbb6fe15698048cfd03c1204db83c17", "built": "2011-08-05 00:55:30", "sce_version": "0003007000000000", "module": "cellM4vEnc_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libmedi.sprx", "size": 37314, "sha1": "65af34ab0d7ddb06ae46b3bc9e6ad558a64eca1a", "built": "2011-08-05 00:55:55", "sce_version": "0003007000000000", "module": "medi", "module_version": "7.3"},
+  {"path": "/dev_flash/sys/external/libmic.sprx", "size": 10349, "sha1": "5181a7249b5934f4712417e55ec17c70c83d0541", "built": "2011-08-05 00:55:32", "sce_version": "0003007000000000", "module": "cellMic_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libmp3dec.sprx", "size": 90512, "sha1": "3e6881f37bf364792cf2c337d6a98adbe0de6e51", "built": "2011-08-05 00:55:39", "sce_version": "0003007000000000", "module": "cellMP3dec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libmp4.sprx", "size": 162267, "sha1": "49d62124835327bda3215e3c497f6a1c2e3a5970", "built": "2011-08-05 00:55:43", "sce_version": "0003007000000000", "module": "cellMp4_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libmpl1dec.sprx", "size": 59541, "sha1": "c860a2440f69c5510fc586646c09a69eff2cfedc", "built": "2011-08-05 00:55:52", "sce_version": "0003007000000000", "module": "cellMPL1dec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libmvcdec.sprx", "size": 1056859, "sha1": "01181c909301b4ecfc4659ab28a5db9cc5a6ec8d", "built": "2011-08-05 00:56:07", "sce_version": "0003007000000000", "module": "libmvcdec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libnet.sprx", "size": 75065, "sha1": "8833372c1b4a9a3d1e4b69907a409cfac1c41f6f", "built": "2011-08-05 00:55:10", "sce_version": "0003007000000000", "module": "sys_net_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libnetctl.sprx", "size": 16312, "sha1": "ae4f6b0ec4e49f7f58bda9ae61043191652df10e", "built": "2011-08-05 00:54:36", "sce_version": "0003007000000000", "module": "cellNetCtl_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libpamf.sprx", "size": 11457, "sha1": "3050d2e260a27c9199f6e1d4955b9b55b631a0c8", "built": "2011-08-05 00:55:20", "sce_version": "0003007000000000", "module": "cellPamf_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libpngdec.sprx", "size": 171694, "sha1": "cdbca2fb5d447953434561eb8675daf36f6987ab", "built": "2011-08-05 00:55:16", "sce_version": "0003007000000000", "module": "cellPngDec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libpngenc.sprx", "size": 157792, "sha1": "85494b61e73ac7e5fbb49853b1551ad9cf20c64b", "built": "2011-08-05 00:55:17", "sce_version": "0003007000000000", "module": "cellPngEnc_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libresc.sprx", "size": 26462, "sha1": "23a0918184fdf28da101e2effff664612a505455", "built": "2011-08-05 00:55:28", "sce_version": "0003007000000000", "module": "cellResc_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/librtc.sprx", "size": 11358, "sha1": "9b0fb4993e5a8a4bd9b4f7703de24143de604f23", "built": "2011-08-05 00:55:09", "sce_version": "0003007000000000", "module": "cellRtc_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/librudp.sprx", "size": 82976, "sha1": "6cc9cf62575f94ca4c25e5d329aa7e65caf587bb", "built": "2011-08-05 00:56:02", "sce_version": "0003007000000000", "module": "cellRudp_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsail.sprx", "size": 83931, "sha1": "b1cc9bd0f662eaf05fd49170623520a2af1963a7", "built": "2011-08-05 00:55:26", "sce_version": "0003007000000000", "module": "cellSail_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsail_avi.sprx", "size": 24369, "sha1": "68e31af4e1ef9b00f876037c4e31beaf0ebf0274", "built": "2011-08-05 00:55:47", "sce_version": "0003007000000000", "module": "cellSailAvi_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsail_rec.sprx", "size": 259917, "sha1": "d8d4ed1a001d8c8a8f78925ab37c857c939e2acd", "built": "2011-08-05 00:55:51", "sce_version": "0003007000000000", "module": "cellSailRec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsjvtd.sprx", "size": 707209, "sha1": "30ec4dab6b92c94aba995075adb309c761190221", "built": "2011-08-05 00:55:49", "sce_version": "0003007000000000", "module": "libsjvtd_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsmvd2.sprx", "size": 179343, "sha1": "116c63bff3cb5619ed49807fa6d035e0c9802df5", "built": "2011-08-05 00:55:34", "sce_version": "0003007000000000", "module": "libsmvd2_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsmvd4.sprx", "size": 137795, "sha1": "8d7bf89af604f081d3eb7a86c0bb467395f4b4da", "built": "2011-08-05 00:55:34", "sce_version": "0003007000000000", "module": "libsmvd4_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libspurs_jq.sprx", "size": 41186, "sha1": "dc594bd537aa5fdcc81b34d57f5768d96dccc16e", "built": "2011-08-05 00:56:01", "sce_version": "0003007000000000", "module": "cellSpursJq_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsre.sprx", "size": 114009, "sha1": "4951e57bf4b5ed8eac9e1c55f0fe46d989552686", "built": "2011-08-05 00:55:28", "sce_version": "0003007000000000", "module": "cellSre_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libssl.sprx", "size": 181369, "sha1": "ce476e3847786916039f186c5fbae8b99be685cf", "built": "2011-08-05 00:55:10", "sce_version": "0003007000000000", "module": "cellSsl_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsvc1d.sprx", "size": 474665, "sha1": "cc91d4ef6b318447b379683fa2e0063bb0a9d604", "built": "2011-08-05 00:56:04", "sce_version": "0003007000000000", "module": "libsvc1d_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsync2.sprx", "size": 16334, "sha1": "de9b36dc2678940182179276c47d43d936a6c3bd", "built": "2011-08-05 00:55:59", "sce_version": "0003007000000000", "module": "cellSync2_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysmodule.sprx", "size": 19603, "sha1": "e65b6bf6d84a15c44630e5c2156c9918c7944389", "built": "2011-08-05 00:55:22", "sce_version": "0003007000000000", "module": "cellSysmodule_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil.sprx", "size": 66975, "sha1": "bfc10536a87706d08a6e250b168b667f26ce8df1", "built": "2011-08-05 00:54:37", "sce_version": "0003007000000000", "module": "cellSysutil_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_ap.sprx", "size": 4335, "sha1": "7594c3cb037f55ebb00479536840d7cb308fefa1", "built": "2011-08-05 00:54:51", "sce_version": "0003007000000000", "module": "cellSysutilAp_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_authdialog.sprx", "size": 4735, "sha1": "88b895f6a24b39cd1a7db95c08b2a5614fa82ec6", "built": "2011-08-05 00:54:59", "sce_version": "0003007000000000", "module": "cellAuthDialogUtility", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_avc2.sprx", "size": 14005, "sha1": "b150574e477f0d65c6aa53032e649ec6770133b4", "built": "2011-08-05 00:54:49", "sce_version": "0003007000000000", "module": "cellSysutilAvc2_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_avc_ext.sprx", "size": 9992, "sha1": "ea50b4f7842932c174565e09ce453dd788317084", "built": "2011-08-05 00:54:39", "sce_version": "0003007000000000", "module": "cellSysutilAvcExt_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_avconf_ext.sprx", "size": 9386, "sha1": "5ee32c0d7ba618732ffd959968513901f055f868", "built": "2011-08-05 00:54:41", "sce_version": "0003007000000000", "module": "cellAvconfExt_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_bgdl.sprx", "size": 4766, "sha1": "1f24bb557d2d022f6130a2f6b3f2e57bb0d9c515", "built": "2011-08-05 00:54:55", "sce_version": "0003007000000000", "module": "cellBGDLUtility", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_dtcp_ip.sprx", "size": 11540, "sha1": "fe436b8296aec2c3edb98a47f42864b617efbd98", "built": "2011-08-05 00:55:05", "sce_version": "0003007000000000", "module": "cellDtcpIpUtility_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_game.sprx", "size": 11034, "sha1": "c69803d6af596fd12219701c08d8913d49986f94", "built": "2011-08-05 00:54:54", "sce_version": "0003007000000000", "module": "cellGame_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_game_exec.sprx", "size": 6980, "sha1": "36a74ab73b40a428afc652ba9df229feee78531f", "built": "2011-08-05 00:54:49", "sce_version": "0003007000000000", "module": "cellGameExec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_imejp.sprx", "size": 10297, "sha1": "1be896a418be1e1105dbfcfa91fbeead870ee7d7", "built": "2011-08-05 00:54:39", "sce_version": "0003007000000000", "module": "cellImeJpUtility_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_misc.sprx", "size": 2825, "sha1": "74a5799d64fc8ff74c7940b7a03d9a723f5126bc", "built": "2011-08-05 00:54:58", "sce_version": "0003007000000000", "module": "cellSysutilMisc_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_music.sprx", "size": 8261, "sha1": "01605e54b093193b910a6566e0e127fed4de2ba0", "built": "2011-08-05 00:54:40", "sce_version": "0003007000000000", "module": "cellMusicUtility_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_music_decode.sprx", "size": 9881, "sha1": "44d59a420e0d8b1030962d2f13fb801ec856a6dd", "built": "2011-08-05 00:54:46", "sce_version": "0003007000000000", "module": "cellMusicDecUtil_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_music_export.sprx", "size": 5866, "sha1": "417ef4c276e17035283484ea2c84f0eccea80930", "built": "2011-08-05 00:54:42", "sce_version": "0003007000000000", "module": "cellMusicExportUtility", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_np.sprx", "size": 79697, "sha1": "b816f15a590570dac5f1ace84061095d6bcb3fe2", "built": "2011-08-05 00:54:37", "sce_version": "0003007000000000", "module": "sceNp_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_np2.sprx", "size": 40992, "sha1": "a41c0a3d919cfae54e3753383bce7d2f572ef9a0", "built": "2011-08-05 00:54:51", "sce_version": "0003007000000000", "module": "sceNp2_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_np_clans.sprx", "size": 50379, "sha1": "cf0c27a6f9d079612debd75d5966b4874f6617b1", "built": "2011-08-05 00:54:52", "sce_version": "0003007000000000", "module": "sceNpClans_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_np_commerce2.sprx", "size": 32870, "sha1": "6a07d6b2f9280d6d016f205a12c683880bc0c2e9", "built": "2011-08-05 00:54:56", "sce_version": "0003007000000000", "module": "sceNpCommerce2_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_np_eula.sprx", "size": 5195, "sha1": "f11bd411b9457681a34e8e1cb7be2efc0af3b5bf", "built": "2011-08-05 00:55:01", "sce_version": "0003007000000000", "module": "cellSysutilNpEula_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_np_installer.sprx", "size": 4190, "sha1": "eda49631953bad71257b71b510609c0f33d287ee", "built": "2011-08-05 00:55:06", "sce_version": "0003007000000000", "module": "sceNpInstaller_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_np_sns.sprx", "size": 9092, "sha1": "d3043ace09268ae108c720c5e8f91417fc2c5b4e", "built": "2011-08-05 00:55:04", "sce_version": "0003007000000000", "module": "sceNpSns_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_np_trophy.sprx", "size": 16116, "sha1": "a62abd0cea5c2730c778469eec35d5e1a587d06b", "built": "2011-08-05 00:54:54", "sce_version": "0003007000000000", "module": "sceNpTrophy_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_np_tus.sprx", "size": 18029, "sha1": "5243616099a2e19129b66b429a0e92cea9b08a21", "built": "2011-08-05 00:54:57", "sce_version": "0003007000000000", "module": "sceNpTus_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_np_util.sprx", "size": 4249, "sha1": "2d67d58936b5acc37f27f3043f29bd7c8448feef", "built": "2011-08-05 00:55:00", "sce_version": "0003007000000000", "module": "sceNpUtil_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_oskdialog_ext.sprx", "size": 9709, "sha1": "caf8577d5923c4169392a0403d96dec61f8c3f68", "built": "2011-08-05 00:54:53", "sce_version": "0003007000000000", "module": "cellOskExtUtility_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_pesm.sprx", "size": 12963, "sha1": "f0dd0ea22e133fd68a6db2aa76460b51943e7759", "built": "2011-08-05 00:55:03", "sce_version": "0003007000000000", "module": "cellPesmUtility_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_photo_decode.sprx", "size": 5516, "sha1": "ecc35076d913ee293e1f2553258e26225519d86c", "built": "2011-08-05 00:54:47", "sce_version": "0003007000000000", "module": "cellPhotoDecode_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_photo_export.sprx", "size": 6092, "sha1": "dc0cc75ddf5c43b2c4a3f476b4f375661190fad4", "built": "2011-08-05 00:54:43", "sce_version": "0003007000000000", "module": "cellPhotoUtility", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_photo_export2.sprx", "size": 6794, "sha1": "d5984c596b0ddd9f071989b927f0983b6e06021a", "built": "2011-08-05 00:54:44", "sce_version": "0003007000000000", "module": "cellPhotoUtility2", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_photo_import.sprx", "size": 5503, "sha1": "26cdecb9aa889f94cc08911ffcccc84dfef987c7", "built": "2011-08-05 00:54:45", "sce_version": "0003007000000000", "module": "cellPhotoImport_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_photo_network_sharing.sprx", "size": 6741, "sha1": "ec7cdc413694b8507c8c877ca9bc1bedc7b9a954", "built": "2011-08-05 00:55:06", "sce_version": "0003007000000000", "module": "cellPhotoNetSharingUtil", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_print.sprx", "size": 7132, "sha1": "e6d261e60b8ced7266dc128e8831d1443b388b2a", "built": "2011-08-05 00:54:44", "sce_version": "0003007000000000", "module": "cellPrintUtility_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_rec.sprx", "size": 8972, "sha1": "3781e616348ccbd07108de9a79c62ce9de900412", "built": "2011-08-05 00:54:48", "sce_version": "0003007000000000", "module": "cellRec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_remoteplay.sprx", "size": 5922, "sha1": "3d23f9582bde73975123b6f2c4ad2fecd05ca09d", "built": "2011-08-05 00:54:38", "sce_version": "0003007000000000", "module": "cellRemotePlay_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_rtcalarm.sprx", "size": 5070, "sha1": "fe26624b95f7833340a0d91abaa62bed0ce3a75a", "built": "2011-08-05 00:54:52", "sce_version": "0003007000000000", "module": "cellRtcAlarm_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_savedata.sprx", "size": 12317, "sha1": "d403ce6f32cdf1a6d4927413f314b821efedf474", "built": "2011-08-05 00:54:46", "sce_version": "0003007000000000", "module": "cellSaveData_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_savedata_psp.sprx", "size": 16560, "sha1": "eb8fd15315385144274f5bde6513959dde44d61c", "built": "2011-08-05 00:55:02", "sce_version": "0003007000000000", "module": "cellMinisSaveData_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_screenshot.sprx", "size": 4931, "sha1": "b3503fb83ee6e6ba56ed51996cf35f1f1972dbfe", "built": "2011-08-05 00:54:59", "sce_version": "0003007000000000", "module": "cellScreenShotUtility", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_search.sprx", "size": 8865, "sha1": "11b27e9056b9f5145328a5bb5125fa35cd9fae39", "built": "2011-08-05 00:54:48", "sce_version": "0003007000000000", "module": "cellSearchUtility", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_storagedata.sprx", "size": 5498, "sha1": "d5b76938cb0970411f6a7eec7f20fb53b9ce63a1", "built": "2011-08-05 00:55:00", "sce_version": "0003007000000000", "module": "cellStorageData_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_subdisplay.sprx", "size": 7842, "sha1": "a7fb96a73c2e4bf454383cb0a7b857a0b38a6929", "built": "2011-08-05 00:54:45", "sce_version": "0003007000000000", "module": "cellSubDisplay_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_syschat.sprx", "size": 5511, "sha1": "53e5ff3214fa0b2080a3c2dec83a4425f9fbbbb6", "built": "2011-08-05 00:55:03", "sce_version": "0003007000000000", "module": "cellSysutilSysChat_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_sysconf_ext.sprx", "size": 3775, "sha1": "543ba369066826625b2e4220b11a6968ec25b6b0", "built": "2011-08-05 00:54:57", "sce_version": "0003007000000000", "module": "cellSysconfExtUtility", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_userinfo.sprx", "size": 6819, "sha1": "519ef6ade747cf52806c06f3c30825242826bd95", "built": "2011-08-05 00:54:42", "sce_version": "0003007000000000", "module": "cellUserInfo_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_video_export.sprx", "size": 5898, "sha1": "f9df98776fe483613e2d7516da786a1b370e8471", "built": "2011-08-05 00:54:50", "sce_version": "0003007000000000", "module": "cellVideoExportUtility", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_video_player.sprx", "size": 60183, "sha1": "718c7532612663749a215162d9a89b6a48d805a4", "built": "2011-08-05 00:55:02", "sce_version": "0003007000000000", "module": "cellVideoPlUtility_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libsysutil_video_upload.sprx", "size": 5948, "sha1": "a039390ae119593a3ae2342df84648c88b4ac8ae", "built": "2011-08-05 00:54:56", "sce_version": "0003007000000000", "module": "cellVideoUpload_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libusbd.sprx", "size": 18373, "sha1": "20658dc80fedb1b343555c5019f2159570c9c365", "built": "2011-08-05 00:55:25", "sce_version": "0003007000000000", "module": "cellUsbd_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libusbpspcm.sprx", "size": 17043, "sha1": "7909b97d4f779d53574855449365c01276418f31", "built": "2011-08-05 00:55:40", "sce_version": "0003007000000000", "module": "cellUsbPspcm_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libvdec.sprx", "size": 112570, "sha1": "6a5f380a9218edb4b8deb9e823fb7d6963e1a01e", "built": "2011-08-05 00:55:12", "sce_version": "0003007000000000", "module": "libvdec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libvoice.sprx", "size": 9159, "sha1": "616c599d1f9ed7c6697ceea32cd7ccc5a82e1b97", "built": "2011-08-05 00:55:52", "sce_version": "0003007000000000", "module": "cellVoice_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libvpost.sprx", "size": 240081, "sha1": "64bfe7745fc2ea169218a4f81ca930db54dc4e7b", "built": "2011-08-05 00:55:13", "sce_version": "0003007000000000", "module": "cellVpost_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libvpost2.sprx", "size": 241384, "sha1": "4868525af9cb00bb88660db806cbd398fcfa610b", "built": "2011-08-05 00:55:14", "sce_version": "0003007000000000", "module": "cellVpost2_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/external/libwmadec.sprx", "size": 85109, "sha1": "e6dbb57c87741c396a4e1c26f73914d1457e8360", "built": "2011-08-05 00:56:00", "sce_version": "0003007000000000", "module": "cellWMAdec_Library", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/internal/libapostsrc.sprx", "size": 165301, "sha1": "0a26e1d99362525b6aed1785d0140c5f63649142", "built": "2011-08-05 00:54:01", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libapostsrc_eqalc.sprx", "size": 188759, "sha1": "2d79b3caffdf746b526213563f41b3167994bdc3", "built": "2011-08-05 00:54:25", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libasfparser.sprx", "size": 31639, "sha1": "97ff8128bd55fe559219d1f065eec857a44a7145", "built": "2011-08-05 00:54:11", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libasfparser2.sprx", "size": 58152, "sha1": "18774cc7c6e08bed4b3f23dc52a0bb96daa5ccf5", "built": "2011-08-05 00:54:14", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libat3enc.sprx", "size": 36650, "sha1": "925b4888f7397e266dcffda26830c04ad23e3bb2", "built": "2011-08-05 00:54:00", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libat3enc_spurs.sprx", "size": 39889, "sha1": "4a0b8dc658d0161555ab118ff70d72f77a6b6cc0", "built": "2011-08-05 00:54:13", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libatxdecmod.sprx", "size": 100205, "sha1": "285a2e23f6230beae8c11ed6a03af2033938b239", "built": "2011-08-05 00:54:18", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libatxenc.sprx", "size": 158086, "sha1": "9d4b5e4f5663ac761dca41eca23a6728a5d8a04d", "built": "2011-08-05 00:54:01", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libchnnlsv.sprx", "size": 68347, "sha1": "3080e71695000c2cd1f6fb1512d3f930e219cafe", "built": "2011-08-04 13:05:48", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libddlenc2.sprx", "size": 34532, "sha1": "ff35b8539216b9a82ababbeb44512772a49407a1", "built": "2011-08-05 00:54:22", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libddpdec.sprx", "size": 188236, "sha1": "6ef6b696c19f464df658204f755dee6d62012a8d", "built": "2011-08-05 00:54:11", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libdivx311dec.sprx", "size": 85730, "sha1": "6e1e383710101d1b2018d6d4bafc76dfc7665e51", "built": "2011-08-05 00:54:21", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libdsee.sprx", "size": 34244, "sha1": "8ad28da6773a645cc0be13ff27922818eaa5cdc6", "built": "2011-08-05 00:54:15", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libdtsdec.sprx", "size": 194616, "sha1": "8b4d81ee18ee04e96019a80c6e8ade35197eac9d", "built": "2011-08-05 00:54:06", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libdtsenc2.sprx", "size": 73769, "sha1": "5cced4c6d3d95d1d79eb8bae21c744b6dc755edd", "built": "2011-08-05 00:54:22", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libdtshdcoredec.sprx", "size": 237489, "sha1": "17958fdfa3ffc4be78e403255a887b556d4a544e", "built": "2011-08-05 00:54:24", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libdtshddec.sprx", "size": 739110, "sha1": "45a3cfc7d9c1238f4799bfe0b3fe446e43ed7695", "built": "2011-08-05 00:54:09", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libdtslbrdec.sprx", "size": 144586, "sha1": "7a5af5677d9bfe07b4e80f41d34c5b995d7bcb18", "built": "2011-08-05 00:54:12", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libexif.sprx", "size": 78068, "sha1": "63eb0d7477c10b47215779f9f4dbaef9891264ff", "built": "2011-08-05 00:54:09", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libfs_utility.sprx", "size": 95959, "sha1": "503f6c2b83d57b6ed7ae7c519184f13cd63a01b7", "built": "2011-08-05 00:54:05", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libfs_utility2.sprx", "size": 17212, "sha1": "e0ba1858714ce5ec45947a0a45f7f75b5c9855ff", "built": "2011-08-05 00:54:12", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libfs_utility_full.sprx", "size": 30567, "sha1": "e4e6f77e3ab8c31a442bc56146d758889bc70529", "built": "2011-08-05 00:54:20", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libfs_utility_init.sprx", "size": 74292, "sha1": "59cd7c4caa0589bac68ed9b898282c29da15f7be", "built": "2011-08-05 00:54:19", "sce_version": "0003007000000000", "module": "fs_utililty_init", "module_version": "1.1"},
+  {"path": "/dev_flash/sys/internal/libft2d.sprx", "size": 114917, "sha1": "1afda5e3f97ccc716a00b4772d6ef1458686da17", "built": "2011-08-05 00:54:03", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libgcm_osd_deh.sprx", "size": 74435, "sha1": "aa778b9886f09ebb113166500d906142b1e124cc", "built": "2011-08-05 00:53:59", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libm2aacdec.sprx", "size": 310172, "sha1": "fc7dbb4fc159bfca0d4954121e5aac2b9895d03b", "built": "2011-08-05 00:54:07", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libm4aacdec2chmod.sprx", "size": 102284, "sha1": "e7cb28d7d67cd2afc22caf2a527d498b745e255b", "built": "2011-08-05 00:54:16", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libm4aacdec2chmod2.sprx", "size": 104993, "sha1": "d65d670904d53d6065102e9501618e4696ea37a9", "built": "2011-08-05 00:54:16", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libmcadpt.sprx", "size": 13453, "sha1": "d48a0ba57e13c2fa01de67ca2d93b3ae5defac98", "built": "2011-08-05 00:54:06", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libmp3enc.sprx", "size": 170063, "sha1": "1f2f477acf85cd49e8aceab7bc015a7b5bfa126a", "built": "2011-08-05 00:54:04", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libmp3sdec.sprx", "size": 187717, "sha1": "b0cf3ba109a12f0b3c566074bd1f97afa3728ee1", "built": "2011-08-05 00:54:15", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libmvcdec.sprx", "size": 1056859, "sha1": "58d51021c0a51cb6be79d799fd314d72228ac5d1", "built": "2011-08-05 00:54:24", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libsysutil_game_ps1emu.sprx", "size": 3714, "sha1": "2ff74810e9dfcdd68ed773bc2499157d240b55c5", "built": "2011-08-05 00:53:59", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libsysutil_sysconf_ps1emu.sprx", "size": 4637, "sha1": "7665b24359fa501d71d8083dc22a1dff6efa65ed", "built": "2011-08-05 00:53:58", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libtiffdec.sprx", "size": 226302, "sha1": "9f1064b6c857ed96a87a1f87a8e2cd86378ff522", "built": "2011-08-05 00:54:04", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libtrhddec.sprx", "size": 90106, "sha1": "0cbb24507ab2ac9b057d333821eaf9bab68d618e", "built": "2011-08-05 00:54:08", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libvoice_internal.sprx", "size": 8814, "sha1": "1aa37bc55edf980fc7e047c9c7f01f0d353fca7f", "built": "2011-08-05 00:54:17", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libvpost.sprx", "size": 240114, "sha1": "49a3f358a497dc459ce37978ad69ef259cb9707b", "built": "2011-08-05 00:54:02", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/libwmadec.sprx", "size": 85109, "sha1": "559963cac32e405016a37ebb371200b8d5d36eb1", "built": "2011-08-05 00:54:10", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/sys_agent.self", "size": 234664, "sha1": "606e7fe207607a2cb62ce7f04cb45106e43af509", "built": "2011-08-05 00:49:44", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/sys_audio.self", "size": 328040, "sha1": "d36dab5ab3e49b94a511fbd49d9f72a74365e7a3", "built": "2011-08-05 00:49:36", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/sys_audio.sprx", "size": 425976, "sha1": "2b743243822e8c64f7d89fac8a17eac1bb0f325f", "built": "2011-08-05 00:54:19", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/sys_init_osd.self", "size": 112424, "sha1": "91ed5c70e2bf48ac8c11d9cbcc92fde583a50229", "built": "2011-08-05 00:49:34", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/sys_tsma.self", "size": 278512, "sha1": "61fda5be99c73f47609937e57508826050dee3e0", "built": "2011-08-05 00:49:45", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/sys/internal/sysvoice_modules.sprx", "size": 178995, "sha1": "c2603e4bd3aa55895e7a0fd769621b07c0f2dd05", "built": "2011-08-05 00:54:21", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/ap_plugin.sprx", "size": 8227, "sha1": "56483791aa6241acabd2c9efeb95c2b8e6b505bd", "built": "2011-08-05 00:51:56", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/audioplayer_plugin.sprx", "size": 264588, "sha1": "4ab2075b64049c7c4c4bb9041b9024eaae17f687", "built": "2011-08-05 00:51:36", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/audioplayer_plugin_dummy.sprx", "size": 22026, "sha1": "d6565d3412637904be061a7d9c222d58fcaccefe", "built": "2011-08-05 00:53:05", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/audioplayer_plugin_mini.sprx", "size": 152898, "sha1": "f3b1eba90f7d303af06fe270fe18579f4e0c4c74", "built": "2011-08-05 00:52:34", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/auth_plugin.sprx", "size": 29434, "sha1": "a74da58bc28fa469813d4c70e6bf933ab6dd6c94", "built": "2011-08-05 00:50:48", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/autodownload_plugin.sprx", "size": 322850, "sha1": "c5e7649c53353ae882cba3ec6ca2c24d8bef0033", "built": "2011-08-05 00:53:32", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/avc2_game_plugin.sprx", "size": 193476, "sha1": "9ac5f849c856406ce29d20f22f58577bb89ef646", "built": "2011-08-05 00:51:54", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/avc2_game_video_plugin.sprx", "size": 227398, "sha1": "e18e139e38f4972f28bda790c722900c3fe5dd03", "built": "2011-08-05 00:52:40", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/avc2_text_plugin.sprx", "size": 272579, "sha1": "f9b7af062ed6e814ee1fb747d611abe43b7f6560", "built": "2011-08-05 00:52:41", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/avc_plugin.sprx", "size": 1150823, "sha1": "94449ce81535f64924b149fcea51fe90a9ce0e76", "built": "2011-08-05 00:50:53", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/avc_util.sprx", "size": 182322, "sha1": "52aadd1b59179b214a28afb211d52b5d19806446", "built": "2011-08-05 00:51:29", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/basic_plugins.sprx", "size": 210937, "sha1": "4638ce6673b8cdb741835a1fe6f218822e42b8cf", "built": "2011-08-05 00:51:56", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/category_setting_plugin.sprx", "size": 20416, "sha1": "416a675006949e0539730e2929763e28aac541da", "built": "2011-08-05 00:50:54", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/checker_plugin.sprx", "size": 197185, "sha1": "b86aa8efb31e3e4c91feb1802522c44414467f44", "built": "2011-08-05 00:53:51", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/custom_render_plugin.sprx", "size": 331496, "sha1": "466a3a5d9432f91353168332a3d241665e3385a5", "built": "2011-08-05 00:50:55", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/data_copy_plugin.sprx", "size": 47871, "sha1": "50c3431fec06cc2c19c6773bcff1b0910030999f", "built": "2011-08-05 00:51:32", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/deviceconf_plugin.sprx", "size": 110847, "sha1": "83bd5e50db34db943d7904ab1a4b83332366e45f", "built": "2011-08-05 00:51:33", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/divxdrm.sprx", "size": 29169, "sha1": "3c1568c22306b6932db52380867a63869cced7b2", "built": "2011-08-05 00:52:41", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/dlna_plugin.sprx", "size": 20137, "sha1": "4f128ea27df7cca4d9a3ba0a89f121f66450f440", "built": "2011-08-05 00:51:46", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/download_plugin.sprx", "size": 183936, "sha1": "7aa25dd925203ff7be724002e63cc501cceb3b91", "built": "2011-08-05 00:50:55", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/dtcpip_util.sprx", "size": 39852, "sha1": "bc9583868ec87bb363e2a87a227948e4c3b3ac78", "built": "2011-08-05 00:53:33", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/edy_plugin.sprx", "size": 128382, "sha1": "e56bf4a044c3225962185a9a07b87a2f1df328da", "built": "2011-08-05 00:53:39", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/esehttp.sprx", "size": 24844, "sha1": "049ef091f5f2347db1bd700a7ec9cd451f5dc33a", "built": "2011-08-05 00:51:34", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/eseibrd.sprx", "size": 2995, "sha1": "d04d66d392b85f35b1b54c0dd0bba07cd135f3bf", "built": "2011-08-05 00:52:17", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/eseidle.sprx", "size": 4006, "sha1": "71b4c9780a3da4779b6e6d191f8d63de658a6ca5", "built": "2011-08-05 00:52:16", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/eselock.sprx", "size": 2995, "sha1": "24cca780d2771305afc4feecdee8ad08ca6ff5c2", "built": "2011-08-05 00:52:08", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/eula_cddb_plugin.sprx", "size": 45039, "sha1": "77d17e304bf07b828795a3be7213b3fd3dd97135", "built": "2011-08-05 00:50:56", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/eula_hcopy_plugin.sprx", "size": 78454, "sha1": "4d882072fc590fc9c1d129d754e212529ae1e41b", "built": "2011-08-05 00:53:29", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/eula_net_plugin.sprx", "size": 662715, "sha1": "c27c3b7538c76611afa700204a3b48e9b3e6fbeb", "built": "2011-08-05 00:53:35", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/explore_category_friend.sprx", "size": 531072, "sha1": "0c2d0e43487d95cf6a1e10b555a893c0c9ed9925", "built": "2011-08-05 00:52:43", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/explore_category_game.sprx", "size": 541856, "sha1": "78a4668de1c44a133b64e27d92797550822a6458", "built": "2011-08-05 00:52:44", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/explore_category_music.sprx", "size": 582083, "sha1": "e37be5a72e6112a3850cbaa7ba1b91651578508e", "built": "2011-08-05 00:52:46", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/explore_category_network.sprx", "size": 464783, "sha1": "70450d9cc2681406fab41b76f95d5365669085e4", "built": "2011-08-05 00:52:47", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/explore_category_photo.sprx", "size": 513103, "sha1": "18fd6c3a2e818e6525e2ef48f8f1e7afcc98710a", "built": "2011-08-05 00:52:48", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/explore_category_psn.sprx", "size": 431323, "sha1": "957a7bc7b7eb2ee46ae2ac8d38a2ba3824816152", "built": "2011-08-05 00:52:49", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/explore_category_sysconf.sprx", "size": 273073, "sha1": "00f48552bb9d7095d97b771f0172203e58d872c5", "built": "2011-08-05 00:52:50", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/explore_category_tv.sprx", "size": 466825, "sha1": "81cd0a9fc6534237f27ae8e2b8c4e21db0acbd88", "built": "2011-08-05 00:52:52", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/explore_category_user.sprx", "size": 301259, "sha1": "67ad71c2412ef465893523cab9d51f1c4baa8226", "built": "2011-08-05 00:52:53", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/explore_category_video.sprx", "size": 638861, "sha1": "ee0b788cc30e56cd62837aee82ddac09e8f9e4b8", "built": "2011-08-05 00:52:54", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/explore_plugin.sprx", "size": 1477722, "sha1": "3d307e168e5a58f4679f3fc04fc56a5f6293ad4d", "built": "2011-08-05 00:50:59", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/explore_plugin_ft.sprx", "size": 305381, "sha1": "f5b8d0cb0fdb70373d746568c05f49fd72206073", "built": "2011-08-05 00:52:56", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/explore_plugin_game.sprx", "size": 298791, "sha1": "95cdd90379b41b911114a93e2467617527d3c556", "built": "2011-08-05 00:51:30", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/explore_plugin_np.sprx", "size": 347492, "sha1": "75ca342509e110ceaec99be394714b44171a401f", "built": "2011-08-05 00:51:31", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/faust_widget.sprx", "size": 2504183, "sha1": "18cff8f5bfc97b2a19ee7550230fa7b715b88fe6", "built": "2011-08-05 00:53:19", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/filecopy_plugin.sprx", "size": 74053, "sha1": "d57176c2cfbaf0bb9f902ee0cf28007c352cd0b4", "built": "2011-08-05 00:53:10", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/friendim_plugin.sprx", "size": 238058, "sha1": "12c0d05c0709373886b33a73db8831f34f3d12ee", "built": "2011-08-05 00:50:59", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/friendml_plugin.sprx", "size": 62246, "sha1": "9da3d0108de3e673c24b9d72b4ab0d451484a4de", "built": "2011-08-05 00:53:20", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/friendtrophy_plugin.sprx", "size": 239183, "sha1": "86ab154e22336d545346dd3b33bdef3791d538ee", "built": "2011-08-05 00:53:04", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/game_ext_plugin.sprx", "size": 183838, "sha1": "c48c4484fd1788e70245ccb5d51c52be9f1f3045", "built": "2011-08-05 00:52:13", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/game_indicator_plugin.sprx", "size": 13814, "sha1": "1b232126d3b7373ca924818d42e8c96b17cc151f", "built": "2011-08-05 00:52:16", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/gamedata_plugin.sprx", "size": 16706, "sha1": "6ca125c290d20e41b60e0f2858a52f7bc4814595", "built": "2011-08-05 00:51:00", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/gamelib_plugin.sprx", "size": 5519, "sha1": "913e91c54931b70081054f378ff382e4334acbe3", "built": "2011-08-05 00:52:08", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/gameupdate_plugin.sprx", "size": 12314, "sha1": "c6eea5b2908406095ed80ccd084af6d9af1a8317", "built": "2011-08-05 00:51:57", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/hknw_plugin.sprx", "size": 1868701, "sha1": "b37e2f5bbdc00d3a0b84cec106f73303f07eb556", "built": "2011-08-05 00:53:13", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/idle_plugin.sprx", "size": 6194, "sha1": "9c7a9987f5afe362ae9e823790691fca66089d2c", "built": "2011-08-05 00:53:06", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/ime.sprx", "size": 127611, "sha1": "e4313251aa3e026f5ad691e81549a9e9980b47d2", "built": "2011-08-05 00:51:01", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/ime_atok.sprx", "size": 155039, "sha1": "4c61399a4edbf879b477df6f49e66c65c2ae7f2f", "built": "2011-08-05 00:51:53", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/ime_zi.sprx", "size": 105783, "sha1": "6708625882757ee11e154990120af03d4d81d001", "built": "2011-08-05 00:51:53", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/ingame_manual_plugin.sprx", "size": 18077, "sha1": "3e56dd9c50b191c39a84ba0db7f97a48960a2d97", "built": "2011-08-05 00:53:37", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/kensaku_plugin.sprx", "size": 15945, "sha1": "1ba90ea9e4072fd6bbb027f1fdae37c56f5a7acd", "built": "2011-08-05 00:53:03", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/libmtp.sprx", "size": 6239, "sha1": "abff970d2f7fe15d867a043a21009cadd5e4d6a1", "built": "2011-08-05 00:53:36", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/libps2hdd.sprx", "size": 9559, "sha1": "97f62f66a9da117170b00512f9357f10b9de7cf4", "built": "2011-08-05 00:53:37", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/libvideoSubsystem.sprx", "size": 170865, "sha1": "850c15c3e32667a1bb5163443a57dcf5cbd2d3f1", "built": "2011-08-05 00:53:26", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mcore.self", "size": 383568, "sha1": "66aaed1bc80be8fbd7eadb58d6d8cac079ef7b78", "built": "2011-08-04 21:57:06", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mcore_tk.self", "size": 0, "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", "built": "2011-08-05 00:46:40"},
+  {"path": "/dev_flash/vsh/module/mgvideo.self", "size": 110256, "sha1": "9bda3e6c9d8f0f193d7c7838913cc1dcf7ad74f6", "built": "2011-08-04 21:57:06", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/micon_lock_plugin.sprx", "size": 4940, "sha1": "2175bf5f633a7e7695e8ed27a4257157b04e1e9f", "built": "2011-08-05 00:51:01", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mintx_client.sprx", "size": 188110, "sha1": "5d9a994c49255bd49c4982fffe1829b6d5504a51", "built": "2011-08-05 00:53:40", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms.sprx", "size": 360459, "sha1": "89ce1e8f2cbe5639ccf67dd7b526d463273ea283", "built": "2011-08-05 00:51:02", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_cls.sprx", "size": 210135, "sha1": "bcb881eda547a23a0b21641f296ad8653ef5fc0f", "built": "2011-08-05 00:53:11", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_db_full.sprx", "size": 23803, "sha1": "3590a751e288a67c9678e6cc21744da5418e3ba3", "built": "2011-08-05 00:52:18", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_ext_full.sprx", "size": 49928, "sha1": "6181fed5592216b1be6a658e5d58aa7e5f409329", "built": "2011-08-05 00:52:18", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_ext_mini.sprx", "size": 29481, "sha1": "502f9d363ea3569122961e76cd5fe8acb6a8fc4c", "built": "2011-08-05 00:52:19", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_maintenance.sprx", "size": 67580, "sha1": "ec0a554fcedf0eb0cbd2585488ee7074e4109e70", "built": "2011-08-05 00:51:46", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_avi.sprx", "size": 14317, "sha1": "e7aa5b4c9794f638854773332e754b4be999485c", "built": "2011-08-05 00:52:59", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_dir_gamehdd.sprx", "size": 13579, "sha1": "02012bb6bcce975b7ee81df763b96efb8127052e", "built": "2011-08-05 00:52:20", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_dir_npachive.sprx", "size": 13436, "sha1": "9a7f454ad65413499a30cfb3f96abbc00ed9f91c", "built": "2011-08-05 00:52:20", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_dir_ps3savedata.sprx", "size": 12010, "sha1": "0d38f9e4d438d2d3a4be178bde7306ed69d1085f", "built": "2011-08-05 00:52:21", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_jpeg.sprx", "size": 20421, "sha1": "dadd173901f8af7403678ba29eb84413a0d881cd", "built": "2011-08-05 00:52:22", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_media_bdvd.sprx", "size": 24347, "sha1": "f24bcc2263bc4979f6f1f2fd27af11749cadf133", "built": "2011-08-05 00:52:56", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_media_cdda.sprx", "size": 11454, "sha1": "9826fb376b9f1feb4cd0c7f08896af160843225d", "built": "2011-08-05 00:52:57", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_media_cdrom.sprx", "size": 4477, "sha1": "450bd53d24114f9987b92d14aa367fd0b2ce117f", "built": "2011-08-05 00:52:57", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_media_gamedisc.sprx", "size": 22935, "sha1": "eccb8f2ae10ab501b5781956ad94e07994952152", "built": "2011-08-05 00:52:22", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_media_hdd.sprx", "size": 3924, "sha1": "ff4d0366418cff0077b8befc09858e2cb564e639", "built": "2011-08-05 00:52:23", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_media_sacd.sprx", "size": 7590, "sha1": "186e5a7038f699cd3cf5efe7b61c3958486f643c", "built": "2011-08-05 00:52:58", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_media_usbmass.sprx", "size": 5932, "sha1": "e86de369236d341c3d9a4b062511d2f5359dfde2", "built": "2011-08-05 00:52:23", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_mp3.sprx", "size": 19097, "sha1": "f4d54a3469300c0b2f945ccafde111b3903f6456", "built": "2011-08-05 00:52:24", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_mp4aac.sprx", "size": 28351, "sha1": "3099d59be268ae99e63d82107c6c9ed5ee872da1", "built": "2011-08-05 00:52:25", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_mp4video.sprx", "size": 22889, "sha1": "a3bc9670747d949e97ba519747c0061b4b826028", "built": "2011-08-05 00:52:25", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_mpeg.sprx", "size": 56997, "sha1": "9d42e6f284035aba7c0b569ba0274af841385244", "built": "2011-08-05 00:52:26", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_mpo.sprx", "size": 25788, "sha1": "95054fb9667909dc36cb3f6fe6bb600c0ea87d68", "built": "2011-08-05 00:52:05", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_msv.sprx", "size": 18135, "sha1": "397047409ec622dd12d05a2ed3c3cf82e8ec69ea", "built": "2011-08-05 00:53:19", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_music_default.sprx", "size": 3172, "sha1": "54efe8fe96a469d24e3e4a54d65ff1f3668b6ff6", "built": "2011-08-05 00:52:26", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_photo_default.sprx", "size": 3141, "sha1": "cf890091b9d912ca6658417d7374c86d818c388f", "built": "2011-08-05 00:52:27", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_png.sprx", "size": 11461, "sha1": "dd1eaca3862c725fb031cb775059f61d0cec6eb7", "built": "2011-08-05 00:52:28", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_riff.sprx", "size": 8418, "sha1": "4ba58a2b43ddc35751baa93bc7559e76b653b324", "built": "2011-08-05 00:52:28", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_minimdimp_video_default.sprx", "size": 13820, "sha1": "dbc5cb468af89f8b6921255bd6439a23c58e26de", "built": "2011-08-05 00:52:29", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mms_schema.sprx", "size": 10788, "sha1": "12e59c00e0d500017d61b3fce63d667b2264a2f5", "built": "2011-08-05 00:51:47", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/msmw1.sprx", "size": 191015, "sha1": "491fc13e0fed1c4c76299af350d08d2204385337", "built": "2011-08-05 00:51:03", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/msmw1_aaconly.sprx", "size": 52713, "sha1": "b9cb80b2bfc4f2fb9f2667385de0c40850e737b9", "built": "2011-08-05 00:52:30", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/msmw1_atraconly.sprx", "size": 45978, "sha1": "a5b85fa0c01401597e94a18405c0ddecda4268e9", "built": "2011-08-05 00:52:30", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/msmw2.sprx", "size": 536358, "sha1": "094f3659bca6be13d7ce26f4856e80f726ef577d", "built": "2011-08-05 00:51:05", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/mtpinitiator_plugin.sprx", "size": 86328, "sha1": "c3e16dea328cd4e888029b63f4ab35ae8ebd05da", "built": "2011-08-05 00:53:36", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/musicbrowser_plugin.sprx", "size": 29007, "sha1": "47b946e2b19aba764e5a564c8310e53237733bc6", "built": "2011-08-05 00:51:41", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/nas_plugin.sprx", "size": 196833, "sha1": "0f653b4b64fa7185d1c622506ea257906ad60e0f", "built": "2011-08-05 00:51:06", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/netconf_plugin.sprx", "size": 138768, "sha1": "05109750dead9d0b894b84effbe7b97b17d7ed60", "built": "2011-08-05 00:51:06", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/newstore_effect.sprx", "size": 179556, "sha1": "7c312b1e98d99396c15c6b10d24bfaf279fc880f", "built": "2011-08-05 00:53:06", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/newstore_plugin.sprx", "size": 628114, "sha1": "41391fc8686dad89a7973a48fd58b8bf8347bb5b", "built": "2011-08-05 00:53:00", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/np_eula_plugin.sprx", "size": 49261, "sha1": "bd54b5ae5e440abb4ccf879f034438b89b74df37", "built": "2011-08-05 00:53:16", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/np_matching_plugin.sprx", "size": 9066, "sha1": "3f7652919270311b9aa9bf720a3b3de9019db074", "built": "2011-08-05 00:51:07", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/np_multisignin_plugin.sprx", "size": 32074, "sha1": "c7020f544f5a1d7b40d8f93e32dcabb7891ddd3f", "built": "2011-08-05 00:53:01", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/np_sns_plugin.sprx", "size": 90555, "sha1": "fa4af7ecf589b5b721ec8be969f8fb5a0026a437", "built": "2011-08-05 00:53:31", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/np_trophy_ingame.sprx", "size": 26053, "sha1": "7f9329b965546b998fec50cf6d7614f3e6177c75", "built": "2011-08-05 00:53:01", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/np_trophy_plugin.sprx", "size": 204741, "sha1": "e923ae82b19b37c3f9e8b7c5f15267dc06bec27d", "built": "2011-08-05 00:52:15", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/np_trophy_util.sprx", "size": 194432, "sha1": "7e6d962267f62e14f53f2e54ca42042fd46705f3", "built": "2011-08-05 00:52:15", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/npsignin_plugin.sprx", "size": 53305, "sha1": "fff4d49d1fb8c04ed110b9f3ed600d36165aba44", "built": "2011-08-05 00:51:08", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/onicore_child.self", "size": 83400, "sha1": "08035258da57f92b6e1c4aa40d372c73d5776b1e", "built": "2011-08-04 21:57:06", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/osk_plugin.sprx", "size": 63300, "sha1": "754ca87801d0cad856c748119444d6a1b139974f", "built": "2011-08-05 00:51:08", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/oskfullkeypanel_plugin.sprx", "size": 106322, "sha1": "03ad89306f5158e8dd058035e3d370366a358d1d", "built": "2011-08-05 00:51:43", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/oskpanel_plugin.sprx", "size": 131710, "sha1": "65e44b9ba45680f053c5b50334a5d319d1487964", "built": "2011-08-05 00:51:09", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/paf_ext.sprx", "size": 150336, "sha1": "265ba36e6ea452ab7e8060281c6e2194fa8eacee", "built": "2011-08-05 00:51:58", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/paf_psjs.sprx", "size": 95543, "sha1": "5a8459679ce75d59f645e5d5edf24f3567aeefc8", "built": "2011-08-05 00:53:14", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/paf_web.sprx", "size": 81477, "sha1": "bb417cd44e4b7005995b31e1e1e1eaf71c43477e", "built": "2011-08-05 00:51:59", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/pesm_plugin.sprx", "size": 13880, "sha1": "799c80e1d49a5d2e4bd5196d3d7e6eea37b34a5a", "built": "2011-08-05 00:53:30", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/photo_network_sharing_plugin.sprx", "size": 59946, "sha1": "898852c2128692e9afe5b5bbca980cba70d41ad4", "built": "2011-08-05 00:53:34", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/photolist_plugin.sprx", "size": 21661, "sha1": "6a484da0401aab5291aaad96ce07b4a95e4663d4", "built": "2011-08-05 00:51:51", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/photoupload_plugin.sprx", "size": 223732, "sha1": "563bfd2d9ba43a1eb3c997817936f55ffffbcbd6", "built": "2011-08-05 00:53:21", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/photoviewer_plugin.sprx", "size": 1103919, "sha1": "20e92b547d7b3c9d2c0580502a779e5b6545ea16", "built": "2011-08-05 00:51:37", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/playlist_plugin.sprx", "size": 69271, "sha1": "0a5a6b269a8e6d530164e0a24441eac44a62c08b", "built": "2011-08-05 00:51:52", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/post_nr.sprx", "size": 66970, "sha1": "69f602824221617471620242ce508092d5132cb6", "built": "2011-08-05 00:51:55", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/poweroff_plugin.sprx", "size": 27781, "sha1": "abb8990470cabae137f670b5c9d9369f0f34681f", "built": "2011-08-05 00:53:07", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/premo_game_plugin.sprx", "size": 114608, "sha1": "d9b42f360bab102aac37b439c6265dc265feb370", "built": "2011-08-05 00:51:34", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/premo_plugin.sprx", "size": 107314, "sha1": "89d29010d7ee69801c9d7f1cba5ec7258a5f9b43", "built": "2011-08-05 00:51:35", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/print_canon_library.sprx", "size": 596064, "sha1": "7b8b47ca5658aff2d37e3211ac8e16192f1d122a", "built": "2011-08-05 00:51:59", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/print_dlna_library.sprx", "size": 60652, "sha1": "c442609c762bdfdd1e93aa40fdb0adb0e9ea0f3b", "built": "2011-08-05 00:51:45", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/print_epson_library.sprx", "size": 89465, "sha1": "2b73e63a1bc0d5deadb65a0f278ac03e54906f16", "built": "2011-08-05 00:51:43", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/print_plugin.sprx", "size": 145538, "sha1": "10f5c3047f0bb88fd4b9b3d6981d1be7e02ff8c0", "built": "2011-08-05 00:51:44", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/profile_plugin.sprx", "size": 228364, "sha1": "e5244ee3b2dfb9ced4b67ec38183269cf71c81cb", "built": "2011-08-05 00:53:03", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/ps3_savedata_plugin.sprx", "size": 183980, "sha1": "ec42324d13f08ccc072a4e23098b638926d4cbf3", "built": "2011-08-05 00:51:10", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/ps3_savedata_plugin_game.sprx", "size": 142339, "sha1": "f520e4c593a87c8cf69eb71f804a47963d1b3764", "built": "2011-08-05 00:51:11", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/ps3_savedata_plugin_game_mini.sprx", "size": 70501, "sha1": "92c3dde8df613edafb17cd71ab85f3e18b8f0d5e", "built": "2011-08-05 00:52:33", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/ps3_savedata_plugin_psp.sprx", "size": 104985, "sha1": "a7f2f650780e627972ece67331d33397c2d19788", "built": "2011-08-05 00:51:11", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/qgl_canyon_app.sprx", "size": 92666, "sha1": "ac9af6ef63c012c0c63e3f3855d9b9f3356c8303", "built": "2011-08-05 00:52:06", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/qgl_gaia_app.sprx", "size": 366456, "sha1": "d7391c5587839279390bfbf411bc9f9278705277", "built": "2011-08-05 00:52:07", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/qglbase.sprx", "size": 216129, "sha1": "c29d691fce3ef0e218fa2c55d4f6673243cce9ed", "built": "2011-08-05 00:52:07", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/raf.sprx", "size": 220035, "sha1": "f27d33252661382be43ce1fd74ef36ebb6a01550", "built": "2011-08-05 00:53:14", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/rec_plugin.sprx", "size": 250120, "sha1": "d27d42b97ca3da93312e57d207fd3bf0df5923a9", "built": "2011-08-05 00:52:00", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/regcam_plugin.sprx", "size": 687266, "sha1": "732da56f0e18e5e586b05c117e55fd07b97277b4", "built": "2011-08-05 00:53:09", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/sacd.sprx", "size": 23627, "sha1": "244b40f0531ac4d911c4ecbadf556aee8b5bf528", "built": "2011-08-05 00:51:12", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/sacd_plugin.sprx", "size": 457811, "sha1": "3f6e75344411853308abdab0be5646115b8cdc44", "built": "2011-08-05 00:53:38", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/scenefolder_plugin.sprx", "size": 67395, "sha1": "6fc3f66e6500259487e02946e5307cae8bf0277a", "built": "2011-08-05 00:53:25", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/screenshot_plugin.sprx", "size": 18955, "sha1": "9c8e38ad09c7dca69272570cf003d5b4ef6747b5", "built": "2011-08-05 00:53:07", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/silk.sprx", "size": 3434575, "sha1": "8bf9394774dd761ff98b5a8c23bf80b220730119", "built": "2011-08-05 00:51:19", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/silk_nas.sprx", "size": 3443775, "sha1": "a1386cf16a85e6a861c26919af9fc088a525b514", "built": "2011-08-05 00:52:39", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/silk_npflashplayer9.sprx", "size": 2431763, "sha1": "497f359d1ff4ea30b7351a45257430c6c473ea7f", "built": "2011-08-05 00:52:12", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/simple_music2_decode_plugin.sprx", "size": 121292, "sha1": "32668cd35dba12342746ba0db4310f95514d66ae", "built": "2011-08-05 00:53:41", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/software_update_plugin.sprx", "size": 213123, "sha1": "681c9da0c6d92a91015c0964ccaae0dedaae4edf", "built": "2011-08-05 00:56:15", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/soundvisualizer_plugin.sprx", "size": 12199, "sha1": "379d7e97dc7eec22d2f478eed3b26551d2da0a15", "built": "2011-08-05 00:51:38", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/strviewer_plugin.sprx", "size": 26912, "sha1": "db84e3d12aa437c6d041bf407cfba05b234f4122", "built": "2011-08-05 00:53:41", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/swagner.self", "size": 437744, "sha1": "693c1dedee389cf173b2f5e93fc6b7616c91057a", "built": "2011-08-04 21:57:06", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/swreset.self", "size": 76968, "sha1": "ba3f98bdbf0211b5ca051ab03d4f0b0f93bcedbd", "built": "2011-08-04 21:57:06", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/sysconf_plugin.sprx", "size": 862801, "sha1": "a4d5197f4de8b36169e6fb0752b8fc2646df1c41", "built": "2011-08-05 00:51:20", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/thumthum_plugin.sprx", "size": 41272, "sha1": "de6307af864837231cb43550c016d339d7d9d13a", "built": "2011-08-05 00:51:21", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/upload_util.sprx", "size": 24882, "sha1": "a60de052ddcd4d6354ff97a08a1f4fb25bb2b3fa", "built": "2011-08-05 00:52:31", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/user_info_plugin.sprx", "size": 13186, "sha1": "77cd83c50b02ae252940dc84296bfe3c70d7613d", "built": "2011-08-05 00:51:42", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/user_plugin.sprx", "size": 18837, "sha1": "ead4604a98389971a2488f9d934bc072301c8903", "built": "2011-08-05 00:51:21", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/videodownloader_plugin.sprx", "size": 81081, "sha1": "5e5b6cad56d8fe762bae98ef976a2db38a23e048", "built": "2011-08-05 00:51:39", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/videoeditor_plugin.sprx", "size": 2771902, "sha1": "80af79a582b2fd34d1e1b8c8fe4ff4dee27f3c5b", "built": "2011-08-05 00:53:24", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/videoplayer_plugin.sprx", "size": 1634796, "sha1": "ba58c6ae81cdfe965d7678f3604447be28dfa54b", "built": "2011-08-05 00:51:41", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/videoplayer_util.sprx", "size": 1585993, "sha1": "50c197836173b7381a24b6ff040819dc5ce2ebe4", "built": "2011-08-05 00:53:28", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/vmc_savedata_plugin.sprx", "size": 170020, "sha1": "43c8c3b69569afec799ccd19cf96a47ec6b451ed", "built": "2011-08-05 00:51:22", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/vmclib.sprx", "size": 56469, "sha1": "59bc01389a1b2732dec7d6928c2756c10df82c20", "built": "2011-08-05 00:51:23", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/vsh.self", "size": 3165184, "sha1": "d41b25fc8a33bffc08da3ca4b67522891f98475c", "built": "2011-08-05 00:49:42", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/vshatdl.sprx", "size": 3636, "sha1": "fca9df602e09be56f4b729551f5824eb1b821e47", "built": "2011-08-05 00:53:33", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/vshmain_ext.sprx", "size": 39045, "sha1": "24db1abd28947aa702039023c481efd8f57ee578", "built": "2011-08-05 00:52:09", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/vshmain_util.sprx", "size": 8838, "sha1": "a7ca07b5e146bc3fd98a6760b916811823e2e2d5", "built": "2011-08-05 00:52:13", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/wboard_plugin.sprx", "size": 50303, "sha1": "3a9d4a8d16fcd8aee66c4fecf9c67624c829951b", "built": "2011-08-05 00:53:15", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/webbrowser_plugin.sprx", "size": 481807, "sha1": "00772e98579956457832742d6ab8c09bef4dd578", "built": "2011-08-05 00:51:24", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/webrender_plugin.sprx", "size": 477266, "sha1": "bd25368e8db1720e21d87daad4117203f571662f", "built": "2011-08-05 00:52:32", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/x3_amgsdk.sprx", "size": 33230, "sha1": "b8ba8f84f02748a553a01ea984e4b6e3b01c77f7", "built": "2011-08-05 00:51:51", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/x3_gntoc.sprx", "size": 27330, "sha1": "bb891b120f1f268482abe177e698ef10cc195e6e", "built": "2011-08-05 00:52:04", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/x3_mdimp1.sprx", "size": 48555, "sha1": "f70a68ff3905e29ea9bbee12ba73e3d28ded9a58", "built": "2011-08-05 00:51:25", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/x3_mdimp10.sprx", "size": 542886, "sha1": "74d1433c34fc7579ae7969558ae833a8f1acb8d3", "built": "2011-08-05 00:52:02", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/x3_mdimp11.sprx", "size": 15926, "sha1": "4146545ab37283dbf5f2023729ae5fdbc9d3e1ff", "built": "2011-08-05 00:52:03", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/x3_mdimp12.sprx", "size": 9992, "sha1": "c9e54944957b4049a5972753e474ac5a9dafd315", "built": "2011-08-05 00:52:04", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/x3_mdimp2.sprx", "size": 31942, "sha1": "0e776441fd7c3edd99ddf8462a58aed7b520102d", "built": "2011-08-05 00:51:25", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/x3_mdimp3.sprx", "size": 66889, "sha1": "d561200f1cb651f0569983667c86b1fff0602ed5", "built": "2011-08-05 00:51:32", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/x3_mdimp4.sprx", "size": 69477, "sha1": "014f9071ce2c38e3cfaea51fb01880ccb0c50071", "built": "2011-08-05 00:51:48", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/x3_mdimp5.sprx", "size": 46197, "sha1": "f14ac64b94a629217064b885cc093473955de64c", "built": "2011-08-05 00:51:48", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/x3_mdimp6.sprx", "size": 247776, "sha1": "cdde97b5dbe5c7e9ef31b4b311af02f9ae8954d2", "built": "2011-08-05 00:51:49", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/x3_mdimp7.sprx", "size": 133787, "sha1": "6a18c0dde3020dc6ca84721520258957f367b333", "built": "2011-08-05 00:51:50", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/x3_mdimp8.sprx", "size": 13835, "sha1": "e48d5e050e7fbc1925188cc79e3bf495211636d1", "built": "2011-08-05 00:52:02", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/x3_mdimp9.sprx", "size": 114575, "sha1": "ea318651c1010bc38c6721ab761fdb09a00b8154", "built": "2011-08-05 00:52:01", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/xcbcontentop.sprx", "size": 25809, "sha1": "8c94504f5b06cd295f248a3825899f9b3c1f8e99", "built": "2011-08-05 00:52:32", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/xcbplugin1.sprx", "size": 1037168, "sha1": "6aa1156ec0280782b89dd473c02dbc94c85db428", "built": "2011-08-05 00:51:27", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/xmb_ingame.sprx", "size": 60360, "sha1": "3b559abb5039c91756c89b3500f61127efb4f8b7", "built": "2011-08-05 00:53:02", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/xmb_plugin.sprx", "size": 69616, "sha1": "4ee3982f318e538592cee32d82b37a3032268056", "built": "2011-08-05 00:51:28", "sce_version": "0003007000000000"},
+  {"path": "/dev_flash/vsh/module/ycon_manual_plugin.sprx", "size": 8744, "sha1": "18069a7a23141351109b6ef4e81c50da45a8980e", "built": "2011-08-05 00:53:29", "sce_version": "0003007000000000"}
+ ],
+ "prx": {
+  "libaacenc.sprx": {
+   "path": "/dev_flash/sys/external/libaacenc.sprx",
+   "module": "cellM2AACenc_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellM2AACenc": {
+     "functions": ["352D9BFD", "3DCC2354", "48E5EAA9", "49C2841B", "7E8B6001", "7E9FA832", "82AAB310", "8549EE34", "893A7450", "9E460733", "B51A9CCB", "D46148F5", "D9E960B2", "DC57C0AC"],
+     "variables": []
+    }
+   }
+  },
+  "libaacenc_spurs.sprx": {
+   "path": "/dev_flash/sys/external/libaacenc_spurs.sprx",
+   "module": "cellM2AACenc_Library_spurs",
+   "version": "1.1",
+   "libraries": {
+    "cellM2AACenc_spurs": {
+     "functions": ["10A0D883", "22A568AF", "23E72363", "29E9B27B", "352D9BFD", "3DCC2354", "3FA9D239", "48E5EAA9", "4B308D69", "4EE91779", "5FC1AE9D", "60F1F761", "7D0CA860", "7E8B6001", "7E9FA832", "82AAB310", "8549EE34", "867607D4", "893A7450", "94026354", "97511890", "9FA1B428", "A6AF1A6C", "A8E09240", "B51A9CCB", "BDE15C4C", "C487F796", "D46148F5", "D9E960B2", "DC57C0AC", "E6654A42"],
+     "variables": []
+    }
+   }
+  },
+  "libac3dec.sprx": {
+   "path": "/dev_flash/sys/external/libac3dec.sprx",
+   "module": "cell_libac3dec_lib",
+   "version": "1.1",
+   "libraries": {
+    "cell_libac3dec": {
+     "functions": [],
+     "variables": ["C58BB170"]
+    }
+   }
+  },
+  "libac3dec2.sprx": {
+   "path": "/dev_flash/sys/external/libac3dec2.sprx",
+   "module": "cell_libac3dec_lib",
+   "version": "1.1",
+   "libraries": {
+    "cell_libac3dec": {
+     "functions": [],
+     "variables": ["C58BB170"]
+    }
+   }
+  },
+  "libad_async.sprx": {
+   "path": "/dev_flash/sys/external/libad_async.sprx",
+   "module": "ad_async",
+   "version": "5.2",
+   "libraries": {
+    "libad_async": {
+     "functions": ["42FDBDFB", "44946174", "48B4DA2F", "7A7A1ED3", "833F4516", "853E785D", "889864B4", "9FD61D8E", "A8096B3E", "C2DB09C5", "CF1CBCF5"],
+     "variables": []
+    }
+   }
+  },
+  "libad_billboard_util.sprx": {
+   "path": "/dev_flash/sys/external/libad_billboard_util.sprx",
+   "module": "ad_billboard_util",
+   "version": "5.2",
+   "libraries": {
+    "libad_billboard_util": {
+     "functions": ["47BC7BED"],
+     "variables": []
+    }
+   }
+  },
+  "libad_core.sprx": {
+   "path": "/dev_flash/sys/external/libad_core.sprx",
+   "module": "ad_core",
+   "version": "5.2",
+   "libraries": {
+    "libad_core": {
+     "functions": ["03C1A02F", "0D884B17", "1AC65942", "1B6F5F4D", "260DB83D", "29ACBC2F", "345C225A", "4D6EDF71", "4FE614D8", "6AE5A677", "78C41FF4", "803CE9D2", "9104F4BE", "9374311F", "9AE33D35", "9FCCF8BB", "A642E894", "AC495EB8", "B00B4A26", "B35EA795", "D0B097E3", "D1ADA7AE", "D9D902B4", "DFA9D08D", "E2985E22", "E73C90BA", "F930CC21", "FE8B8022"],
+     "variables": []
+    }
+   }
+  },
+  "libadec.sprx": {
+   "path": "/dev_flash/sys/external/libadec.sprx",
+   "module": "cellAdec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellAdec": {
+     "functions": ["1529E506", "487B613E", "7E4A4A49", "847D2380", "8B5551A4", "97FF2AF1", "BD75F78B", "D00A6988", "DF982D2C", "E2EA549B"],
+     "variables": []
+    }
+   }
+  },
+  "libadec2.sprx": {
+   "path": "/dev_flash/sys/external/libadec2.sprx",
+   "module": "cellAdec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellAdec": {
+     "functions": ["1529E506", "487B613E", "7E4A4A49", "847D2380", "8B5551A4", "97FF2AF1", "BD75F78B", "D00A6988", "DF982D2C", "E2EA549B", "F088280B"],
+     "variables": []
+    }
+   }
+  },
+  "libadec_internal.sprx": {
+   "path": "/dev_flash/sys/external/libadec_internal.sprx",
+   "module": "cellAdec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellAdec": {
+     "functions": ["1529E506", "487B613E", "7E4A4A49", "847D2380", "8B5551A4", "97FF2AF1", "BD75F78B", "D00A6988", "DF982D2C", "E2EA549B"],
+     "variables": []
+    }
+   }
+  },
+  "libapostsrc_mini.sprx": {
+   "path": "/dev_flash/sys/external/libapostsrc_mini.sprx",
+   "module": "CELLAPOSTSRC_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellApostSrcMini": {
+     "functions": ["24F4ECD3", "24FA3789", "35506005", "7156446D", "736513CA", "752E10C4", "827CB70E", "8A6D4227", "9AAA0039", "A87B5742", "B3226E6A", "C4248C51", "CAA48B00", "CB3974E7", "CF350A4C", "F960FCA7"],
+     "variables": []
+    }
+   }
+  },
+  "libasfparser2_astd.sprx": {
+   "path": "/dev_flash/sys/external/libasfparser2_astd.sprx",
+   "module": "cellAsfParser2AStd_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellAsfParser2AStd": {
+     "functions": ["00C3C7E0", "03BB1E7E", "2E6F232B", "34944F04", "3E1F2192", "452B09FB", "475C64F0", "4D6BF37A", "54D414BE", "94F52C91", "9FDD0A84", "A0126AA6", "A17B4C9D", "B9944334", "BD473829", "BEDDECC9", "C226F142", "E12F7196", "E53B246A", "FF4BD923"],
+     "variables": []
+    }
+   }
+  },
+  "libat3dec.sprx": {
+   "path": "/dev_flash/sys/external/libat3dec.sprx",
+   "module": "cellAtrac3dec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellAtrac3dec": {
+     "functions": [],
+     "variables": ["60487D65"]
+    }
+   }
+  },
+  "libat3multidec.sprx": {
+   "path": "/dev_flash/sys/external/libat3multidec.sprx",
+   "module": "cellAtrac3multidec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellAtrac3multidec": {
+     "functions": [],
+     "variables": ["C20C6BD7"]
+    }
+   }
+  },
+  "libatrac3multi.sprx": {
+   "path": "/dev_flash/sys/external/libatrac3multi.sprx",
+   "module": "cellAtracMulti_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellAtracMulti": {
+     "functions": ["0FFB4665", "1AE28192", "489E22F1", "59431D1B", "5B6CCF5A", "60B2101D", "659775FB", "670B2721", "6CFF1D7F", "77BD901A", "780A18BB", "81B22CA8", "9119CFD1", "92D48677", "B23F070A", "B91967BC", "C5C5EED3", "D85F2D10", "D86ACB12", "DA43F526", "DE9B7905", "ED30F1FA", "F11B8DD5", "F197CCAA", "F8B1AB0C"],
+     "variables": []
+    }
+   }
+  },
+  "libatrac3plus.sprx": {
+   "path": "/dev_flash/sys/external/libatrac3plus.sprx",
+   "module": "cellAtrac_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellAtrac": {
+     "functions": ["006016DA", "06DDB53E", "0F9667B6", "2642D4CC", "2BFFF084", "46CFC013", "4797D1FF", "5F62D546", "66AFC68E", "761CB9BE", "7772EB2B", "77E24BB0", "78BA5C41", "7B22E672", "8EB0E65F", "99EFE171", "99FB73D1", "AB6B6DBF", "B5C11938", "BE07F05E", "C9A95FCB", "CF01D5D4", "DFAB73AA", "FA293E88"],
+     "variables": []
+    }
+   }
+  },
+  "libatxdec.sprx": {
+   "path": "/dev_flash/sys/external/libatxdec.sprx",
+   "module": "cellAtracXdec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellAtracXdec": {
+     "functions": [],
+     "variables": ["076B33AB", "1D210EAA", "4944AF9A", "E9A86E54"]
+    }
+   }
+  },
+  "libatxdec2.sprx": {
+   "path": "/dev_flash/sys/external/libatxdec2.sprx",
+   "module": "cellAtracXdec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellAtracXdec2": {
+     "functions": [],
+     "variables": ["076B33AB", "1D210EAA", "4944AF9A", "E9A86E54"]
+    }
+   }
+  },
+  "libaudio.sprx": {
+   "path": "/dev_flash/sys/external/libaudio.sprx",
+   "module": "cellAudio_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellAudio": {
+     "functions": ["04AF134E", "0B168F92", "17D1213B", "28BC1409", "2B9BD9AD", "31211F6B", "377E0CD9", "4109D08C", "4129FE2D", "5676F81C", "56DFE179", "5B1E2C73", "6E6C9CE2", "74A66AF0", "832DF17E", "89BE28F2", "95E90F95", "9E4B1DB8", "A4C9BA65", "B56EF5A1", "CA5AC370", "CD7BC431", "DAB029AA", "E4046AFE", "FF3626FD"],
+     "variables": []
+    },
+    "mios2_Client": {
+     "functions": ["0ED9FAD9", "1851073A", "1E100B60", "1F1778A0", "276E33DC", "3DC6D270", "496A6DCD", "4C019248", "520FF627", "7B9DDCBC", "83490423", "97BF0029", "9E9005D5", "DB53CB2C"],
+     "variables": []
+    }
+   }
+  },
+  "libavcdec.sprx": {
+   "path": "/dev_flash/sys/external/libavcdec.sprx",
+   "module": "libavcdec_Library",
+   "version": "1.1",
+   "libraries": {
+    "libavcdec": {
+     "functions": ["00E2D84B", "3A92F3DF", "5267175E", "765DE1B4", "9D523894", "C68B81BF", "D83259E8", "DF6F03FC", "E1134B5D", "F1A9AF6F"],
+     "variables": []
+    }
+   }
+  },
+  "libavcenc.sprx": {
+   "path": "/dev_flash/sys/external/libavcenc.sprx",
+   "module": "cellAvcEnc_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellAvcEnc": {
+     "functions": ["00ACD051", "0A10C8D1", "11F1DCDB", "19F7C8D1", "271914A7", "28F8D898", "35D6B9CC", "42D04FC8", "45819DB2", "482ADDB7", "4C3321AD", "501FE972", "58AA86CD", "5E06172D", "62526063", "631DA12D", "642217C3", "9412E394", "A145FD82", "A40EFEA0", "A8144A35", "A93E4417", "AFA1DB9B", "B07DC83F", "B68CCFE8", "C70852E1", "D6A8C7F9", "E25F7DDA", "E792E34A", "EAD8FDBD", "EC6AE3E8", "F2C54F19", "F35F477C", "FDCC4831", "FF14D87E"],
+     "variables": []
+    }
+   }
+  },
+  "libavcenc_small.sprx": {
+   "path": "/dev_flash/sys/external/libavcenc_small.sprx",
+   "module": "cellAvcEncSmall_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellAvcEncSmall": {
+     "functions": ["012AC753", "2754D1BA", "2E45E639", "3442CB43", "3B9F1828", "469AEB02", "4E3E873A", "5D18B1E7", "6138E01E", "6515ED2C", "6B33A335", "74FCED35", "76BC4FDF", "7C210A32", "7DB43EEF", "83BC6489", "86B90F60", "8EFD6C85", "9B749202", "A447A781", "A5E2B77D", "A9E12457", "BF9B2B61", "CB0F348A", "CD4C4935", "DF6A5E21", "E21F35DE", "E58F551D", "ED337B94", "ED73D859", "F81BCE0F", "F89B1D92", "FAFAC547", "FD5D8533", "FDEB276A"],
+     "variables": []
+    }
+   }
+  },
+  "libavchatjpgdec.sprx": {
+   "path": "/dev_flash/sys/external/libavchatjpgdec.sprx",
+   "module": "cellAvchatJpgDec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellAvchatJpgDec": {
+     "functions": ["0E520B15", "4644B39A", "4D99E6DF", "720B2726", "80A28D48", "943A6675", "EF9E83D2", "FD51609E"],
+     "variables": []
+    }
+   }
+  },
+  "libbeisobmf.sprx": {
+   "path": "/dev_flash/sys/external/libbeisobmf.sprx",
+   "module": "BEISOBMFExport",
+   "version": "1.1",
+   "libraries": {
+    "BEISOBMFExportForUser": {
+     "functions": ["0A254D91", "14387B80", "19056EF2", "206078AE", "380755EA", "43C3AE21", "6C6E4FC1", "77689C49", "92840AB8", "A543048D", "B583BC37", "C2A152BE", "CB2FF632", "E3F16DED", "EEE738E3", "F7724BB0", "FF240C76"],
+     "variables": []
+    }
+   }
+  },
+  "libbemp2sys.sprx": {
+   "path": "/dev_flash/sys/external/libbemp2sys.sprx",
+   "module": "BEMP2SYSExport",
+   "version": "1.1",
+   "libraries": {
+    "BEMP2SYSExportForUser": {
+     "functions": ["0967B86F", "0ADF650D", "11B57EAD", "1B704907", "2062933E", "24650DF1", "2BBA80F8", "3CBBB54A", "3F276144", "465578A2", "4B2E0D5E", "4EC155C2", "5431B011", "5B89829C", "5F9A8A8C", "83EA66EF", "8C74422A", "93A52981", "A022B6B9", "AFFFB134", "C9DDC52D", "CD07A14B", "DE7F3C31", "E2FCE5F2", "E7EF0B4B", "EC59163A"],
+     "variables": []
+    }
+   }
+  },
+  "libcamera.sprx": {
+   "path": "/dev_flash/sys/external/libcamera.sprx",
+   "module": "cellCamera_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellCamera": {
+     "functions": ["02F5CED0", "090EB5C8", "0CBEDF6A", "0E63C444", "10697D7F", "1350864E", "16B4BA78", "18B294D0", "21FC151F", "2DEA3E9B", "379C5DD6", "3845D39B", "3C1FF1E0", "44673F07", "456DC4AA", "4C0219A5", "532B8AAA", "58BC5870", "5AD46570", "5D134C93", "5D25F866", "5EEBF24E", "602E2052", "61DFBE83", "77D8037F", "7DAC520C", "7E063BBC", "81F83DB9", "85E1B8DA", "8CA53DDE", "8CD56EEE", "9B98D258", "A65CE0F8", "A7FD2F5B", "B0647E5A", "B602E328", "BB5C565B", "BF47C5DD", "C76BC1B4", "E25C7B03", "E28B206B", "EB6F95FB", "FA160F24"],
+     "variables": []
+    }
+   }
+  },
+  "libcelp8dec.sprx": {
+   "path": "/dev_flash/sys/external/libcelp8dec.sprx",
+   "module": "cellCelp8Dec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellCelp8Dec": {
+     "functions": ["881583C3"],
+     "variables": ["F0190C6C"]
+    }
+   }
+  },
+  "libcelp8enc.sprx": {
+   "path": "/dev_flash/sys/external/libcelp8enc.sprx",
+   "module": "cellCelp8Enc_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellCelp8Enc": {
+     "functions": ["0F6AB57B", "2099F86E", "29DA1EA6", "2D677E0C", "2EB6EFEE", "48C5020D", "BBBC2C1C", "CD48AD62", "FD2566B4"],
+     "variables": []
+    }
+   }
+  },
+  "libcelpdec.sprx": {
+   "path": "/dev_flash/sys/external/libcelpdec.sprx",
+   "module": "cellCelpDec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellCelpDec": {
+     "functions": ["E4B8FC4D"],
+     "variables": ["FFE42C22"]
+    }
+   }
+  },
+  "libcelpenc.sprx": {
+   "path": "/dev_flash/sys/external/libcelpenc.sprx",
+   "module": "cellCelpEnc_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellCelpEnc": {
+     "functions": ["15EC0CCA", "3773692F", "55DC23DE", "6B148570", "77B3B29A", "81FE030C", "9B244272", "9EB084DB", "BA50BC23", "F2B85DFF"],
+     "variables": []
+    }
+   }
+  },
+  "libda-mini.sprx": {
+   "path": "/dev_flash/sys/external/libda-mini.sprx",
+   "module": "DebugAgentPrx",
+   "version": "0.1",
+   "libraries": {
+    "DebugAgentPrxLib": {
+     "functions": ["6C7E2302"],
+     "variables": []
+    }
+   }
+  },
+  "libda-vsh.sprx": {
+   "path": "/dev_flash/sys/external/libda-vsh.sprx",
+   "module": "DebugAgentPrx",
+   "version": "0.1",
+   "libraries": {
+    "DebugAgentPrxLib": {
+     "functions": ["F1078E2C"],
+     "variables": []
+    }
+   }
+  },
+  "libddpdec.sprx": {
+   "path": "/dev_flash/sys/external/libddpdec.sprx",
+   "module": "cellDDPdec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellDDPdec": {
+     "functions": ["EE2731D3"],
+     "variables": ["F5E9C15C"]
+    }
+   }
+  },
+  "libdivxdec.sprx": {
+   "path": "/dev_flash/sys/external/libdivxdec.sprx",
+   "module": "libdivxdec_Library",
+   "version": "1.1",
+   "libraries": {
+    "libdivxdec": {
+     "functions": ["2FA854AE", "4AC10F4F", "4D866CF0", "586EBC8A", "7CFD1C1F", "964AB1E7", "A9022CC5", "C6533FB2", "F6016B2D"],
+     "variables": []
+    }
+   }
+  },
+  "libdmux.sprx": {
+   "path": "/dev_flash/sys/external/libdmux.sprx",
+   "module": "cellDmux_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellDmux": {
+     "functions": ["002E8DA2", "02170D1A", "04E7499F", "05371C8D", "11BC3A6C", "21D424F0", "24EA6474", "2750C5E0", "2C9A5857", "3F76E3CD", "42C716B5", "52911BCF", "5D345DE9", "68492DE9", "7B56DC3F", "8C692521", "A2D4189B", "CCFF1284", "E075FABC", "EBB3B2BD", "F6C23560"],
+     "variables": []
+    }
+   }
+  },
+  "libdmuxpamf.sprx": {
+   "path": "/dev_flash/sys/external/libdmuxpamf.sprx",
+   "module": "cellDmuxPamf_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellDmuxPamf": {
+     "functions": [],
+     "variables": ["28B2B7B2", "9728A0E9"]
+    }
+   }
+  },
+  "libfiber.sprx": {
+   "path": "/dev_flash/sys/external/libfiber.sprx",
+   "module": "cellFiber_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellFiber": {
+     "functions": ["01036193", "081C98BE", "0A25B6C8", "0C44F441", "12B1ACF0", "1E7A247A", "31252EC3", "3204B146", "34A81091", "3860A12A", "392C5AA5", "3B417F82", "4FC86B2C", "55870804", "5D3992DD", "5D9A7034", "62A20F0D", "68BA4568", "6C164B3B", "72086315", "7C2F4034", "8AFB8356", "8B6BAA01", "9E25C72D", "A27C95CA", "A4599CF3", "A6004249", "ABA1C563", "ADEDBEBF", "B0594B2D", "B3A48079", "B90C871B", "BABF714B", "BF9CD933", "BFCA88D3", "C04E2438", "C11F8056", "D0066B17", "E492A675", "E665F9A9", "EA6DC1AD", "EE3B604D", "F2CCAD4F", "F3E81219", "F6C6900C", "FA8D5F95", "FBF5FE40"],
+     "variables": []
+    }
+   }
+  },
+  "libfont.sprx": {
+   "path": "/dev_flash/sys/external/libfont.sprx",
+   "module": "cellFont_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellFont": {
+     "functions": ["0109F3D3", "03A142B9", "042E74E3", "061049AD", "06BE743D", "073FA321", "0A7306A4", "0BAF90FE", "0D106A11", "1387C45C", "16322DF1", "1A218FE4", "21EBB248", "227E1E3C", "22E24707", "231D5941", "2388186C", "25253FE4", "25DBEFF9", "285D30D6", "29329541", "297F0E93", "2DA9FD9D", "3897F229", "3DA90559", "40D40544", "47B70477", "47CA71EF", "4D19C631", "534E785F", "53F529FE", "57E03823", "59EF0073", "5ABD8B1E", "66A23100", "67E805C3", "698897F8", "6BAD7A69", "6BF6F832", "6CFADA83", "700E6223", "70F3E728", "78D05E08", "7AB47F7E", "7C5DF0D8", "7C83BC15", "8657C8F5", "87BD650F", "88BE4799", "8A35C887", "8A632038", "8D5094C4", "8E3F2C40", "90B9465E", "970D4C22", "97B95244", "98AC5524", "9C8D3FF7", "9E19072B", "9E3B1E16", "A165DAAE", "A41342DC", "A6DC25D1", "A7B2103A", "A885CC9B", "A8FAE920", "B015A84E", "B276F1F6", "B3D304B2", "B422B005", "B4D112AF", "C17259DE", "C91C8ECE", "CAED32C1", "CED4DDA9", "D62F5D76", "D8EAEE9F", "DEE0836C", "E01B199E", "E16E679A", "E2F14DCF", "E857A0CA", "F03DCC29", "F16379FA", "F7A19060", "F7AAA8E2", "FB3341BA", "FE9A6DD7"],
+     "variables": []
+    }
+   }
+  },
+  "libfontFT.sprx": {
+   "path": "/dev_flash/sys/external/libfontFT.sprx",
+   "module": "cellFontFT_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellFontFT": {
+     "functions": ["05F214E0", "07355636", "075EF847", "0BF00483", "0E6F7369", "0FAC1256", "1130EBE7", "1B67409D", "1C9C4D04", "1D8D330B", "24A63186", "280E6BA5", "29F51030", "2C327632", "2E267B28", "329DAD93", "32AB10BC", "333AFF1A", "38750386", "3D19BF5E", "3EAAAD1C", "3F9A35FD", "400B7E88", "407A3F34", "40DCBC8D", "4208BC69", "42A0789F", "45C89206", "4B478CDD", "4FBE1CB3", "529AFC47", "53E38FF2", "57872CAA", "5CF9C3F0", "5E89C269", "5EAA5C26", "65E27CB3", "6FFDE2CB", "70B52CD6", "71F86685", "73209D59", "75960E0C", "773BC9A9", "77A94FA7", "7A0A83C4", "7EE448D6", "80065642", "80161336", "81B07782", "8373BD2D", "862012C4", "8BB8A16A", "8DF2765A", "8DFABC0A", "8F7AEA15", "9306D15B", "947C7B8A", "94D3415E", "9A556A5F", "9AB05121", "9D792718", "9ED96570", "9F0A5F5D", "9FA1F4C1", "A4F73351", "A52C0070", "A595A0A4", "A5979570", "A91EA22B", "ADD2E49F", "B5017E5B", "B6A6AD5A", "B76E9937", "B90AE607", "B97EC10D", "BC7553F5", "BD8EA1CD", "C01CF9BA", "C1CCB950", "C25D60F0", "D0762FD3", "D08B68DA", "D5006F80", "D5637FCF", "D632BCBF", "D97C7372", "DA0FB37E", "DBF3D33F", "DC6F1924", "E3E2108A", "E5282470", "EC40D9CE", "EC89A187", "EDB917D4", "F3A32EBF", "F5376485", "F7715A5B", "F8244C5E", "F9677A46", "FA0C2DE0", "FCC91A83", "FDB828D0"],
+     "variables": []
+    }
+   }
+  },
+  "libfreetype.sprx": {
+   "path": "/dev_flash/sys/external/libfreetype.sprx",
+   "module": "cell_FreeType2_2_1",
+   "version": "1.1",
+   "libraries": {
+    "cell_FreeType2": {
+     "functions": ["011687EE", "0124A94B", "04AF4D22", "04DD4855", "0553AE54", "055C1970", "06A553DF", "084EB81A", "09D37F90", "0AA1B8DE", "0AF56D94", "0B411261", "0C08DD3A", "0C8CAE53", "0FD3F094", "11385230", "1171AA63", "13268E21", "15A11D97", "1827E724", "18484DC6", "184A21DA", "18C23BDF", "191899D0", "1A789B68", "1AEB33A5", "1B6F28A5", "1BFBE848", "1CEDF8D0", "1E287E88", "1F9BCBE6", "1FCAEEBB", "20F438AD", "211248E7", "21182419", "214FE115", "26EAAFA7", "2803ABD1", "29020E75", "2AA7A25F", "2B74D0B3", "2C272C13", "2E1F7D0A", "32A1BD52", "33F54920", "3545BDC1", "36F59828", "3701F938", "37E33878", "37F42E67", "38E8695C", "39D44176", "3C863B04", "3D2C0F77", "3ECDC98B", "3F2B82DF", "406D1E1A", "416CDBC4", "420DE176", "44951709", "459907C4", "4654E796", "46D8826F", "492D8224", "4B4CBF7A", "4B573039", "4BBC14E6", "4BC591D7", "4BE810BC", "4CE3FC00", "4DB200EF", "4EE1B202", "4F36CF3F", "4F4D2E71", "501D1814", "5035C921", "50EC3696", "51B09E1D", "52A1F1EC", "52DD4E82", "55104762", "552550E5", "576E31A5", "58D00078", "5923488B", "59394806", "5A23DB5B", "5C36E44F", "5C4C5880", "5EBE9FD4", "5F7F83AA", "5F8370D7", "5F8BF2CC", "61405530", "615369C3", "6377137F", "64243044", "64F1F292", "6525EF63", "66D88C8C", "67618BA2", "67D56767", "684766E9", "68C25868", "6A48D894", "6DE0EFB4", "6E560D59", "6E565B59", "6EF5D792", "6FA37EA0", "72CF95FC", "773FF791", "7E5F23A4", "7EA2C657", "7EC07F08", "7F9976C7", "808E665F", "81EED68C", "838FE0A5", "84CE959C", "858DF484", "85A969B6", "85C80B7F", "875D29D5", "8835C3C2", "889C4159", "89FB856E", "8B14BE9C", "8B5D6149", "8BE132AB", "8D79A5F9", "904CA41F", "9164EFD1", "917D6E9B", "92342AA4", "9295B0FD", "9666B4C0", "98DB2F48", "99040A1D", "9A7A71B5", "9B52F2D1", "9C8BE729", "9D74740F", "9DA74BB6", "9E2B935A", "9EBA183C", "9FE3DDE6", "A0237F5E", "A11BA28B", "A26A2E9C", "A29CA82E", "A4AFEB98", "A4E6C423", "A58C1554", "A5B68C24", "A60023EF", "A6EB0B62", "A6EC00F4", "A742C04E", "AB1E7527", "AB4747B4", "AB8F6A87", "AC328493", "ACFE51D8", "AE082411", "AED08DB1", "AEE8277C", "AFE5EBC4", "B06BD868", "B1A33DEA", "B229E6BF", "B499D895", "B5BBFBEA", "B67050BC", "B6AAB704", "B9B430C2", "BA363B3E", "BC8C081D", "BD59BC75", "BE2789CC", "BE48875F", "BF97B657", "C141037D", "C20A2975", "C2261290", "C24E39FC", "C3A7E8F2", "C3B65D96", "C3E611C8", "C5792092", "C747F231", "C8B94EE5", "C938C83A", "C9E2965F", "CC20195F", "CDB50080", "CEE3C5A0", "CFD82265", "D0E3CBB0", "D12673A0", "D4770B4D", "D4C19FDB", "D56B3C5C", "D5BB8191", "D719F8EE", "D78B41CB", "D7F0AFAA", "D912B0F4", "D9AB9AE4", "D9C9F093", "DB615095", "DD872661", "DD91F304", "DEC4091E", "E4347E6B", "E45C32BD", "E46F3662", "E4969D9D", "E68E4744", "E6DE720D", "E7EBF1EF", "E956BF64", "EAC06C4B", "EB3B1212", "EE7B7AA7", "EEB810EC", "F1AD8CA5", "F456AD89", "F4CF5435", "F5A883B6", "F5E23DA4", "F638C45E", "F67C1C4B", "F70F8A7F", "F7261881", "F73FAA25", "F745465C", "F78A4A76", "F885420C", "F8D95C49", "F926D22F", "F9D31F75", "FA34723F", "FA502B9B", "FD5B7C04", "FE7D5E4F", "FE9BEE8C", "FEB2E30E", "FF2D2F98"],
+     "variables": []
+    }
+   }
+  },
+  "libfreetypeTT.sprx": {
+   "path": "/dev_flash/sys/external/libfreetypeTT.sprx",
+   "module": "cell_FreeType2_2_1",
+   "version": "1.1",
+   "libraries": {
+    "cell_FreeType2": {
+     "functions": ["011687EE", "0124A94B", "04AF4D22", "04DD4855", "0553AE54", "055C1970", "06A553DF", "084EB81A", "09D37F90", "0AA1B8DE", "0AF56D94", "0B411261", "0C08DD3A", "0C8CAE53", "0FD3F094", "11385230", "1171AA63", "13268E21", "15A11D97", "1827E724", "18484DC6", "184A21DA", "18C23BDF", "191899D0", "1A789B68", "1AEB33A5", "1B6F28A5", "1BFBE848", "1CEDF8D0", "1E287E88", "1F9BCBE6", "1FCAEEBB", "20F438AD", "211248E7", "21182419", "214FE115", "26EAAFA7", "2803ABD1", "29020E75", "2AA7A25F", "2B74D0B3", "2C272C13", "2E1F7D0A", "32A1BD52", "33F54920", "3545BDC1", "36F59828", "3701F938", "37E33878", "37F42E67", "38E8695C", "39D44176", "3C863B04", "3D2C0F77", "3ECDC98B", "3F2B82DF", "406D1E1A", "416CDBC4", "420DE176", "44951709", "459907C4", "4654E796", "46D8826F", "492D8224", "4B4CBF7A", "4B573039", "4BBC14E6", "4BC591D7", "4BE810BC", "4CE3FC00", "4DB200EF", "4EE1B202", "4F36CF3F", "4F4D2E71", "501D1814", "5035C921", "50EC3696", "51B09E1D", "52A1F1EC", "52DD4E82", "55104762", "552550E5", "576E31A5", "58D00078", "5923488B", "59394806", "5A23DB5B", "5C36E44F", "5C4C5880", "5EBE9FD4", "5F7F83AA", "5F8370D7", "5F8BF2CC", "61405530", "615369C3", "6377137F", "64243044", "64F1F292", "6525EF63", "66D88C8C", "67618BA2", "67D56767", "684766E9", "68C25868", "6A48D894", "6DE0EFB4", "6E560D59", "6E565B59", "6EF5D792", "6FA37EA0", "72CF95FC", "773FF791", "7E5F23A4", "7EA2C657", "7EC07F08", "7F9976C7", "808E665F", "81EED68C", "838FE0A5", "84CE959C", "858DF484", "85A969B6", "85C80B7F", "875D29D5", "8835C3C2", "889C4159", "89FB856E", "8B14BE9C", "8B5D6149", "8BE132AB", "8D79A5F9", "904CA41F", "9164EFD1", "917D6E9B", "92342AA4", "9295B0FD", "9666B4C0", "98DB2F48", "99040A1D", "9A7A71B5", "9B52F2D1", "9C8BE729", "9D74740F", "9DA74BB6", "9E2B935A", "9EBA183C", "9FE3DDE6", "A0237F5E", "A11BA28B", "A26A2E9C", "A29CA82E", "A4AFEB98", "A4E6C423", "A58C1554", "A5B68C24", "A60023EF", "A6EB0B62", "A6EC00F4", "A742C04E", "AB1E7527", "AB4747B4", "AB8F6A87", "AC328493", "ACFE51D8", "AE082411", "AED08DB1", "AEE8277C", "AFE5EBC4", "B06BD868", "B1A33DEA", "B229E6BF", "B499D895", "B5BBFBEA", "B67050BC", "B6AAB704", "B9B430C2", "BA363B3E", "BC8C081D", "BD59BC75", "BE2789CC", "BE48875F", "BF97B657", "C141037D", "C20A2975", "C2261290", "C24E39FC", "C3A7E8F2", "C3B65D96", "C3E611C8", "C5792092", "C747F231", "C8B94EE5", "C938C83A", "C9E2965F", "CC20195F", "CDB50080", "CEE3C5A0", "CFD82265", "D0E3CBB0", "D12673A0", "D4770B4D", "D4C19FDB", "D56B3C5C", "D5BB8191", "D719F8EE", "D78B41CB", "D7F0AFAA", "D912B0F4", "D9AB9AE4", "D9C9F093", "DB615095", "DD872661", "DD91F304", "DEC4091E", "E4347E6B", "E45C32BD", "E46F3662", "E4969D9D", "E68E4744", "E6DE720D", "E7EBF1EF", "E956BF64", "EAC06C4B", "EB3B1212", "EE7B7AA7", "EEB810EC", "F1AD8CA5", "F456AD89", "F4CF5435", "F5A883B6", "F5E23DA4", "F638C45E", "F67C1C4B", "F70F8A7F", "F7261881", "F73FAA25", "F745465C", "F78A4A76", "F885420C", "F8D95C49", "F926D22F", "F9D31F75", "FA34723F", "FA502B9B", "FD5B7C04", "FE7D5E4F", "FE9BEE8C", "FEB2E30E", "FF2D2F98"],
+     "variables": []
+    }
+   }
+  },
+  "libfs.sprx": {
+   "path": "/dev_flash/sys/external/libfs.sprx",
+   "module": "sys_fs_Library",
+   "version": "1.1",
+   "libraries": {
+    "sys_fs": {
+     "functions": ["02671310", "06E681ED", "0CDA14BA", "0D5B4A14", "0E2939E5", "103B8632", "13BF1286", "14D58C7A", "18DD4604", "190912F6", "1A108AB7", "1B0B915E", "1CAEC657", "1EA02E2F", "1FF82B63", "226CD693", "24FA3BCC", "2664C8AE", "27800C6B", "2796FDF3", "2CB51F0D", "2CF1296B", "3140F6E1", "3394F037", "37907F9F", "384C65CF", "3A1C8393", "3AAA1BD0", "3F61245C", "4BD5073A", "4CEF342E", "4D5FF8E2", "5731DF45", "5C74903D", "606F9F42", "6A4B95C1", "6AE0BA7F", "6C815943", "6D3BB15B", "718BF5F8", "75F16DC5", "7A0329A1", "7DBB9A4D", "7DE6DCED", "7F13FC8C", "7F4677A8", "81F33783", "842E7E06", "866F6AEC", "8CB722D5", "8DCFF2CD", "8DF28FF9", "8F71C5B2", "91A1BEAA", "91D59F69", "964DB398", "967A162B", "99406D0B", "9B882495", "9F951810", "A01EE33A", "A397D042", "AA3B4BCD", "ADDF33CD", "AE4A225E", "B1840B53", "B3AFEE8B", "BA901FE6", "BD273A88", "BEF554A4", "C1C507E7", "C85C4DE7", "C9DC3AC5", "CB588DBA", "CBF1758B", "CF34969C", "D338A65A", "D73938DF", "DB869F20", "E15939C3", "E3D28395", "E44827ED", "ECDCF2AB", "EF3EFA34", "F0A73832", "F12EECC8", "F44C0E1D", "F8E5D9A0", "F94BAA80", "FF29F478", "FF42DCC3"],
+     "variables": []
+    },
+    "sys_fs_ps2disc": {
+     "functions": ["8160A811"],
+     "variables": []
+    }
+   }
+  },
+  "libfs_155.sprx": {
+   "path": "/dev_flash/sys/external/libfs_155.sprx",
+   "module": "sys_fs_Library",
+   "version": "1.1",
+   "libraries": {
+    "sys_fs": {
+     "functions": ["06E681ED", "0E2939E5", "14D58C7A", "18DD4604", "190912F6", "1A108AB7", "1B0B915E", "1CAEC657", "1FF82B63", "226CD693", "24FA3BCC", "2664C8AE", "27800C6B", "2796FDF3", "2CB51F0D", "384C65CF", "3AAA1BD0", "3F61245C", "4BD5073A", "4CEF342E", "4D5FF8E2", "5C74903D", "6A4B95C1", "6AE0BA7F", "6C815943", "718BF5F8", "7DE6DCED", "7F13FC8C", "7F4677A8", "81F33783", "842E7E06", "866F6AEC", "8DCFF2CD", "8DF28FF9", "8F71C5B2", "91D59F69", "967A162B", "99406D0B", "9F951810", "A397D042", "AA3B4BCD", "B3AFEE8B", "BA901FE6", "BD273A88", "BEF554A4", "C1C507E7", "C9DC3AC5", "CB588DBA", "CBF1758B", "CF34969C", "D338A65A", "D73938DF", "DB869F20", "E44827ED", "ECDCF2AB", "EF3EFA34", "F0A73832", "F12EECC8", "F44C0E1D", "F8E5D9A0", "FF42DCC3"],
+     "variables": []
+    }
+   }
+  },
+  "libfs_utility_init.sprx": {
+   "path": "/dev_flash/sys/internal/libfs_utility_init.sprx",
+   "module": "fs_utililty_init",
+   "version": "1.1",
+   "libraries": {
+    "fs_utility_init": {
+     "functions": ["1F3CD9F1", "263172B8", "4E949DA4", "665DF255", "6B5896B0", "A9B04535", "E7563CE6", "F691D443"],
+     "variables": []
+    }
+   }
+  },
+  "libgcm_sys.sprx": {
+   "path": "/dev_flash/sys/external/libgcm_sys.sprx",
+   "module": "cellGcm_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellGcmSys": {
+     "functions": ["055BD74D", "05A1377A", "06EDEA9E", "0A862772", "0B4B62D5", "0E5FE585", "0E6B0DAE", "107BF3A1", "15BAE46B", "172C3197", "1A0DE550", "1A65F1CF", "1BD633F8", "1F61B3FF", "21397818", "21AC3697", "21CEE035", "23AE55A3", "25B40AB4", "2922AED0", "2A6FBA9C", "2AD4951B", "32D3AA9F", "371674CF", "3A33C1FD", "3B9BD5BD", "4524CCCD", "4AE8D215", "4D7CE993", "51C9D62B", "527C6439", "55B4350B", "5868A9F7", "5A41C10F", "5E2EE0F0", "5F909B17", "626E8518", "63387071", "63441CB4", "657571F7", "661FE266", "688B8AC9", "69C6CC82", "6C7BED41", "723BBC7E", "72A577CE", "7A077DCC", "7FC034BC", "82DF80D1", "8572BCE2", "8BDE5EBF", "8CDF8C70", "8EFFB7FD", "93806525", "983FB9AA", "99D397AC", "9A0159AF", "9BA451E4", "9DC04436", "A114EC67", "A22F34AE", "A41EF7E8", "A47C09FF", "A5151B13", "A53D12AE", "A547ADDE", "A6B180AC", "A75640E8", "A7EDE268", "A91B0402", "AA076302", "ACEE8542", "B22FF041", "B2E761D4", "B5955E77", "B70B4AD3", "B96BFD78", "BB42A9DD", "BC982946", "BCFECDAE", "BD100DBC", "BD2FA0A7", "BD6D60D9", "C47D0812", "C8F3BD09", "CAABD992", "D01B570D", "D0B1D189", "D34A420D", "D8F88E1A", "D9A0A879", "D9B7653E", "DB23E867", "DB769B32", "DC09357E", "DC494430", "DF6476BD", "E315A0B2", "E44874F3", "EFD00F54", "F80196C1", "F9BFDC72", "FB81C03E", "FCE9E764", "FFE0160E"],
+     "variables": []
+    }
+   }
+  },
+  "libgcm_sys_deh.sprx": {
+   "path": "/dev_flash/sys/external/libgcm_sys_deh.sprx",
+   "module": "cellGcm_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellGcmSys": {
+     "functions": ["055BD74D", "05A1377A", "06EDEA9E", "0723A366", "0A862772", "0B4B62D5", "0E5FE585", "0E6B0DAE", "107BF3A1", "15BAE46B", "172C3197", "1A0DE550", "1A65F1CF", "1BD633F8", "1F61B3FF", "21397818", "21AC3697", "21CEE035", "23AE55A3", "25B40AB4", "2922AED0", "2A6FBA9C", "2AD4951B", "2E935CFA", "32D3AA9F", "37090FFE", "371674CF", "3A33C1FD", "3B9BD5BD", "4524CCCD", "4AE8D215", "4D7CE993", "4F8ADC70", "51C9D62B", "527C6439", "5428D455", "55B4350B", "5868A9F7", "5A41C10F", "5E2EE0F0", "5F909B17", "626E8518", "63387071", "63441CB4", "654A1473", "657571F7", "661FE266", "688B8AC9", "69C6CC82", "6C7BED41", "723BBC7E", "72A577CE", "7A077DCC", "7FC034BC", "8048B301", "82DF80D1", "84E22009", "8572BCE2", "882B16BA", "8BDE5EBF", "8CDF8C70", "8EFFB7FD", "93806525", "983FB9AA", "99D397AC", "9A0159AF", "9BA451E4", "9DC04436", "A114EC67", "A22F34AE", "A41EF7E8", "A47C09FF", "A5151B13", "A53D12AE", "A547ADDE", "A6B180AC", "A75640E8", "A7EDE268", "A91B0402", "AA076302", "ACEE8542", "B22FF041", "B2E761D4", "B35DC306", "B5955E77", "B70B4AD3", "B96BFD78", "BB42A9DD", "BC982946", "BCFECDAE", "BD100DBC", "BD2FA0A7", "BD6D60D9", "C47D0812", "C8F3BD09", "CAABD992", "CB75BA49", "CE4CFF67", "D01B570D", "D0B1D189", "D34A420D", "D4F50FB4", "D8F88E1A", "D9A0A879", "D9B7653E", "DB23E867", "DB769B32", "DC09357E", "DC494430", "DF6476BD", "E315A0B2", "E44874F3", "EFD00F54", "F80196C1", "F8ED7BE5", "F9BFDC72", "FB81C03E", "FCE9E764", "FFE0160E"],
+     "variables": []
+    }
+   }
+  },
+  "libgem.sprx": {
+   "path": "/dev_flash/sys/external/libgem.sprx",
+   "module": "libgem",
+   "version": "0.1",
+   "libraries": {
+    "libgem": {
+     "functions": ["02EB41BB", "0D03DBDC", "0E61785C", "0ECD2261", "11077159", "13EA7C64", "155CE38B", "18EA899A", "1A13D010", "1A2518A2", "1B30CC22", "1F6328D8", "2D2C2764", "2E0A170D", "41AE9C31", "4219DE31", "49609306", "615698B8", "633C3196", "6441D38D", "6A5B7048", "6DB6B007", "6DCE048C", "6FC4C791", "77E08704", "8BEFAC67", "928AC5F8", "92CC4B34", "9B9714A4", "9E1DFF96", "A03EF587", "AFA99EAD", "B8EF56A6", "C07896F9", "C7622586", "CE6D7791", "D37B127A", "D7B1837D", "DE54E2FC", "E1F85A80", "E2E65CFC", "E3E4F0D6", "FB5887F9", "FEE33481"],
+     "variables": []
+    }
+   }
+  },
+  "libgifdec.sprx": {
+   "path": "/dev_flash/sys/external/libgifdec.sprx",
+   "module": "cellGifDec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellGifDec": {
+     "functions": ["02E7E03E", "116A7DA9", "17FB83C1", "41A90DC4", "44B1BC61", "4711CB7F", "75745079", "95CAE771", "B60D42A5", "E53F91F2", "E74B2CB1", "F0DA95DE"],
+     "variables": []
+    }
+   }
+  },
+  "libhttp.sprx": {
+   "path": "/dev_flash/sys/external/libhttp.sprx",
+   "module": "cellHttp_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellHttpUtil": {
+     "functions": ["04ACCEBF", "1C6E4DBB", "2763FD66", "2BCBCED4", "32FAAF58", "37BB53A2", "44D756D6", "50EA75BC", "6F0F7667", "83FAA354", "8BB608E4", "8E52EE08", "8E6C5BB9", "8EA23DEB", "9003B1F2", "97F9FBE5", "A3457869", "AABEB869", "E1FB0EBD", "F05DF789"],
+     "variables": []
+    },
+    "cellHttp": {
+     "functions": ["003F88AE", "009E4B77", "03F1AEF6", "052A80D9", "070F1020", "08924181", "0B9FEA5F", "0D846D63", "0D896B97", "0D9C65BE", "0DE7B221", "0E65DDD5", "0EF17399", "104E9662", "10D0D7FC", "1249C1D1", "130150EA", "1395D8D1", "13FE767B", "14BFC765", "15C1FD80", "15CD67D8", "16214411", "17EDB7D0", "1AC58D11", "1B5BDCC6", "2033B878", "211D8BA3", "224E1610", "250C386C", "271A0B06", "27F86D70", "2960E309", "296A46CF", "2A1F28F6", "2A78FF04", "2A87603A", "2A9BD960", "2D52848B", "313D80D5", "32F5CAE2", "33347DDD", "34061E49", "38954133", "39108256", "40547D8B", "4137A1F6", "415087D1", "419C41D2", "42205FE0", "42D600B1", "431E1407", "434419C8", "44A86F38", "4558639F", "464FF889", "46BCC9FF", "473CD9F1", "4B33942A", "4D40CF98", "4D915204", "4E4EE53A", "4F5D8D20", "522180BC", "54F2A4DE", "561BE85B", "57738BDA", "591C21A8", "595ADEE9", "5980A293", "5C8AE162", "5D473170", "617EEC02", "61B2BADE", "61C90691", "65691795", "660D42A9", "6869A969", "6884CDB7", "6A81B5E4", "6C1FFE4E", "6C89A986", "6EED4999", "71714CDC", "7313C78D", "832AE77D", "85FB7363", "8633468C", "88B71A4C", "88F79869", "895C604C", "8AA5FCD3", "8BEDEFA8", "8DC2D51D", "8E3F7EE1", "8EAF47A3", "8FC281F7", "923D3BD9", "93E938E5", "958323CF", "9619B961", "9638F766", "980855AC", "9823EB7D", "9BF4365D", "9C902AB4", "9ED1C0B5", "9FE6021B", "A01CC407", "A0D9223C", "A34C4B6F", "A3981634", "A39FE9DC", "A755B005", "AB1C55AB", "ABC0EB57", "AD1C6F02", "AD6A2E5B", "ADC0A4B2", "ADD66B5C", "AF73A64E", "B4FA3111", "B6D70A87", "B6FEB84B", "B7CB7D05", "BA78E51F", "BB2B5341", "BB6C0EB2", "BEA17389", "BF6E3659", "C0C891E3", "C2DD615C", "C6771F43", "C79173FF", "CAC9FC34", "CCF57336", "CCFB621A", "CF03B49F", "D06C90A4", "D1EC0B25", "D276FF1F", "D33AD4D0", "D3FCD411", "D47CC666", "D5198360", "D5C9C1DF", "D632A727", "D7471088", "D7D3CD5D", "D8352A40", "DA56BFAA", "DAC62AB6", "DC405507", "DC7ED599", "DCD9D484", "DCDF003A", "DE6475BF", "E07FDAA2", "E0CAF386", "E1DDBD73", "E3C424B3", "E55FE254", "E6D4202F", "E95BFC2C", "E9A53480", "E9BE8A88", "EB9C1E5E", "EBF753AB", "ED993147", "EE05B0C1", "F113C441", "F1374828", "F764FD69", "F799F3EF", "F92217C5", "F972C733", "FCE39343", "FFC74003"],
+     "variables": []
+    }
+   }
+  },
+  "libio.sprx": {
+   "path": "/dev_flash/sys/external/libio.sprx",
+   "module": "sys_io_library",
+   "version": "1.1",
+   "libraries": {
+    "sys_io": {
+     "functions": ["068FCBC6", "0D5F2C14", "0E2DFAAD", "10DA8DCC", "13ED2BA4", "1CF98800", "1F71ECBE", "2073B7F6", "20A97BA2", "21A62E9B", "2D16DA4F", "2F1774D5", "3138E632", "3733EA3C", "3AAAD464", "3EF66B95", "3F72C56E", "3F797DFF", "433F6EC0", "4AB1FA77", "4CC9B68D", "4D0B3B1F", "4D9B75D5", "578E3C98", "5A2645AF", "5BAF30FB", "5C016E79", "5F81900C", "662BB2AD", "6AE10596", "6BC09C61", "6BD131F0", "6D367953", "7009B738", "73BB2D74", "78200559", "78F058A2", "8A00F264", "8B72CDA1", "8B8231E5", "8E06D13B", "A328CC35", "A5F85E4D", "A703A51D", "BAFD6409", "BE5BE3BA", "BFCE3285", "C9030138", "CCC785DF", "DBF4C59C", "DEEFDFA7", "E10183CE", "E442FAA8", "F5D9D571", "F65544EE", "F83F8182", "FF0A21B7"],
+     "variables": []
+    },
+    "sys_io_debug": {
+     "functions": ["7C5D5FC1", "94B98E39", "A74396E5", "CF3051F7"],
+     "variables": []
+    }
+   }
+  },
+  "libjpgdec.sprx": {
+   "path": "/dev_flash/sys/external/libjpgdec.sprx",
+   "module": "cellJpgDec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellJpgDec": {
+     "functions": ["2040B89D", "65CBBB16", "6D9EBCCF", "716F8792", "8B300F66", "9338A07A", "976CA5C2", "A7978F59", "A9F703E3", "AF8BB012", "B91EB3D2", "C73ED848", "CD06942A", "D8EA91F8", "D92D2667", "DB9AFFCE", "DDC1202A", "E08F3910"],
+     "variables": []
+    }
+   }
+  },
+  "libjpgenc.sprx": {
+   "path": "/dev_flash/sys/external/libjpgenc.sprx",
+   "module": "cellJpgEnc_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellJpgEnc": {
+     "functions": ["09A4A040", "0CF2B78B", "0DB3FD1D", "12D9B6C5", "2AE79BE8", "4262E880", "51779828", "5C0C3486", "636DC89E", "6F2D371C", "7AA1AA12", "969FC5F7", "9B4E3A74", "A4BFAE51", "A9E81214", "BEB9EE7A", "C334F696", "C606034C", "E3A0827E", "ECE28921", "F0AECBC3"],
+     "variables": []
+    }
+   }
+  },
+  "libkey2char.sprx": {
+   "path": "/dev_flash/sys/external/libkey2char.sprx",
+   "module": "cellKey2char_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellKey2char": {
+     "functions": ["0DFBADFA", "14BF2DC1", "1B5F6EFC", "28893D81", "291ADBA5", "51667234", "56776C0D", "7F8E6F3E", "83E91458", "ABF629C1", "AE4B34E6", "BFC03768", "E5D1F9B0", "EAE114F6"],
+     "variables": []
+    }
+   }
+  },
+  "libl10n.sprx": {
+   "path": "/dev_flash/sys/external/libl10n.sprx",
+   "module": "CELL_L10N_PRX_MODULE_NAME",
+   "version": "1.1",
+   "libraries": {
+    "cellL10n": {
+     "functions": ["005200E6", "01B0CBF4", "0356038C", "05028763", "058ADDC8", "060EE3B2", "07168A83", "0BC386C8", "0BEDF77D", "0BF867E2", "0CE278FD", "0D90A48D", "0F624540", "14EE3649", "14F504B8", "16EAF5F1", "1758053C", "1906CE6B", "1AC0D23D", "1AE2ACEE", "1CB1138F", "1DA42D70", "1EC712E0", "1FB50183", "21948C03", "21AA3045", "24FD32A9", "256B6861", "262A5AE2", "28724522", "2AD091C6", "2B84030C", "2EFA7294", "2F9EB543", "317AB7C2", "32689828", "33435818", "33F8B35C", "3968F176", "398A3DEE", "3A20BC34", "3DABD5A7", "3DF65B64", "408A622B", "41B4A5AE", "41CCF033", "42838145", "4931B44E", "4B3BBACB", "511D386B", "52B7883F", "53558B6B", "53764725", "53C71AC2", "54F59807", "55F6921C", "58246762", "596DF41C", "5A4AB223", "5AC783DC", "5B684DFB", "5CD29270", "5E1D9330", "60FFA0EC", "6122E000", "6169F205", "61FB9442", "62B36BCF", "63219199", "638C2FC1", "64A10EC8", "65444204", "6621A82C", "6A6F25D1", "6C62D879", "6DE4B508", "6E0705C4", "6E5906FD", "6FC530B3", "714A9B4A", "71804D64", "72632E53", "73F2CD21", "74496718", "74871FE0", "750C363D", "7C5BDE1C", "7C912BDA", "7D07A1C2", "8171C1CC", "82D5ECDF", "8555FE15", "860FC741", "867F7B8B", "88F8340B", "89236C86", "8A56F148", "8CCDBA38", "8F472054", "90E9B5D2", "91A99765", "931FF25A", "949BB14C", "9557AC9B", "9768B6D3", "9874020D", "9A0E7D23", "9A13D6B8", "9A72059D", "9B1210C6", "9CD8135B", "9CE52809", "9CF1AB77", "9D14DC46", "9DCDE367", "9EC52258", "A0D463C0", "A19FB9DE", "A298CAD2", "A34FA0EB", "A5146299", "A609F3E9", "A60FF5C9", "A963619C", "A9A76FB8", "AF18D499", "B3361BE6", "B6E45343", "B7CEF4A6", "B7E08F7A", "B9CF473D", "BDD44EE3", "BE42E661", "BE8D5485", "BEFE3869", "C62B758D", "C7BDCB4C", "C944FA56", "C9B78F58", "CC1633CC", "D02EF83D", "D8721E2C", "D8CB24CB", "D990858B", "D9FB1224", "DA67B37F", "DC54886C", "DD5EBDEB", "DEFA1C17", "E2EABB32", "E6D9E234", "E6F5711B", "E956DC64", "EABC3D00", "EB3DC670", "EB41CC68", "EB685B83", "EBAE29C0", "EE6C6A39", "F1DCFA71", "F439728E", "F7681B9A", "F9B1896D", "FA4A675A", "FDBF6AC5"],
+     "variables": []
+    }
+   }
+  },
+  "liblv2.sprx": {
+   "path": "/dev_flash/sys/external/liblv2.sprx",
+   "module": "liblv2",
+   "version": "1.1",
+   "libraries": {
+    "sysPrxForUser": {
+     "functions": ["02E20EC1", "0341BB97", "04E83D2C", "052D29A6", "05C65656", "0618936B", "06574237", "094FF0D1", "0FB028AF", "121E5DA5", "1573DC3F", "191F0C4A", "1AE10B92", "1BC200F4", "1C9A942C", "1CA525A2", "1ED454CE", "24A1EA07", "25062C8E", "25596F51", "26090058", "27427742", "2A6D9D51", "2C847572", "2D36462B", "2F256B29", "2F85C0EF", "3172759D", "318F17E1", "350D454E", "35168520", "39E9B068", "3BD53C7B", "3DD4A957", "3EF17F8C", "409AD939", "4232B0DB", "42B23552", "44265C08", "459B4393", "45FE2FCE", "4643BA6E", "4A071D98", "4B2F301A", "4BBF59D0", "4F7172C9", "5267CB35", "52AADADF", "5FDFB2FE", "608212FC", "620E35A7", "637BDAAE", "67F9FEDB", "68B9B011", "6BF66EA7", "6E05231D", "70258515", "71A8472A", "722A0254", "728FD7C3", "74311398", "744680A2", "7498887B", "750DD5CD", "791B9219", "7B034C78", "7DAFF8BB", "80FB0C19", "8461E528", "84BB6774", "87C87495", "893305FA", "8985B5B6", "8A2F159B", "8A561D92", "8BB03AB8", "8C2BB498", "8CFEF376", "92A7EB40", "96328741", "996F7CF8", "99C88692", "9C9605EE", "9D2EC4FF", "9D3C0F81", "9E0623B5", "9F04F7AF", "9F18429D", "9F950780", "9FB6228E", "A146A143", "A1F9EAFE", "A285139D", "A2C7BA64", "A330AD84", "A3E3BE68", "A5D06BF0", "A9879A33", "AA6D9BFF", "AC6FC404", "ACAD8FB6", "AEB78725", "AEDE4B03", "AFF080A4", "B1BD7A61", "B257540B", "B27C8AE7", "B2FCF2C8", "B3BBCF2A", "B5D5F64E", "B6369393", "B995662E", "B9BF1078", "BAB62B99", "BDB18F83", "BF8EE5BB", "C3476D0C", "C4FD6121", "C839BB4C", "CA9A60BF", "D0EA47A7", "D19688BC", "D1AD4570", "D3039D4D", "D66C2D52", "D8A6F882", "DA0EB71A", "DB6B3250", "DC578057", "DD0C1E09", "DD3B27AC", "DE0C682C", "DE2F9C85", "E0998DBF", "E0DA8EFD", "E66BAC36", "E6F2C1E7", "E75C40F2", "E76964F5", "E7EF3A80", "E95FFA0A", "E9A1BD84", "EBE5F72F", "EDEA5F4A", "EEF75113", "EF68C17C", "EF87A695", "F0AECE0D", "F57E1D6F", "F7F7FB20", "F82CF400", "F923DADA", "FA7F693D", "FB5DB080", "FC52A7A9", "FECC05B6", "FF34C76C"],
+     "variables": ["7DF066CF"]
+    },
+    "sysPs2Disc": {
+     "functions": ["A84FD3C3", "BB7CD1AE"],
+     "variables": []
+    },
+    "sysBdMediaId": {
+     "functions": ["EF666B52"],
+     "variables": []
+    },
+    "sysConsoleId": {
+     "functions": ["F220F751"],
+     "variables": []
+    }
+   }
+  },
+  "liblv2coredump.sprx": {
+   "path": "/dev_flash/sys/external/liblv2coredump.sprx",
+   "module": "sys_lv2coredump_Library",
+   "version": "1.1",
+   "libraries": {
+    "sys_lv2coredump": {
+     "functions": ["D725F320"],
+     "variables": []
+    },
+    "sys_crashdump": {
+     "functions": ["52696620", "B20F87B3"],
+     "variables": []
+    }
+   }
+  },
+  "liblv2dbg_for_cex.sprx": {
+   "path": "/dev_flash/sys/external/liblv2dbg_for_cex.sprx",
+   "module": "sys_lv2dbg_Library",
+   "version": "1.1",
+   "libraries": {
+    "sys_lv2dbg": {
+     "functions": ["06A840F5", "08EF08A9", "113B0BEA", "1860F909", "22916F45", "24A3D413", "266C2BD3", "3147C6CA", "381AE33E", "3E5EED36", "4B55F456", "4DED9F6C", "50453AA8", "580F8203", "590A276E", "63BD413E", "6B413178", "7BDADB01", "9794BB53", "9DDB9DC3", "A2D6CBD2", "AB475D53", "B9DA87D3", "BB0AE221", "BD69E584", "C0EB9266", "C21EE635", "C353353A", "C5EEF17F", "C6D7EC13", "CB377E36", "D830062A", "DB14B37B", "DF856979", "F254768C"],
+     "variables": []
+    }
+   }
+  },
+  "liblv2dbg_for_dex.sprx": {
+   "path": "/dev_flash/sys/external/liblv2dbg_for_dex.sprx",
+   "module": "sys_lv2dbg_Library",
+   "version": "1.1",
+   "libraries": {
+    "sys_lv2dbg": {
+     "functions": ["06A840F5", "08EF08A9", "113B0BEA", "1860F909", "22916F45", "24A3D413", "266C2BD3", "3147C6CA", "381AE33E", "3E5EED36", "4B55F456", "4DED9F6C", "50453AA8", "580F8203", "590A276E", "63BD413E", "6B413178", "7BDADB01", "9794BB53", "9DDB9DC3", "A2D6CBD2", "AB475D53", "B9DA87D3", "BB0AE221", "BD69E584", "C0EB9266", "C21EE635", "C353353A", "C5EEF17F", "C6D7EC13", "CB377E36", "D830062A", "DB14B37B", "DF856979", "F254768C"],
+     "variables": []
+    }
+   }
+  },
+  "libm2bcdec.sprx": {
+   "path": "/dev_flash/sys/external/libm2bcdec.sprx",
+   "module": "cellM2BCdec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellM2BCdec": {
+     "functions": ["EC7DE355"],
+     "variables": ["300AFE4D"]
+    }
+   }
+  },
+  "libm4aacdec.sprx": {
+   "path": "/dev_flash/sys/external/libm4aacdec.sprx",
+   "module": "cellM4AacDec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellM4AacDec": {
+     "functions": ["431A1DCA"],
+     "variables": ["AB61278D"]
+    }
+   }
+  },
+  "libm4aacdec2ch.sprx": {
+   "path": "/dev_flash/sys/external/libm4aacdec2ch.sprx",
+   "module": "cellM4AacDec2ch_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellM4AacDec2ch": {
+     "functions": ["869E328D"],
+     "variables": ["E996C664"]
+    }
+   }
+  },
+  "libm4hdenc.sprx": {
+   "path": "/dev_flash/sys/external/libm4hdenc.sprx",
+   "module": "cellM4hdEnc_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellM4hdEnc": {
+     "functions": ["0C06029F", "2A6F33B5", "3D32ADD6", "7555DAFB", "91A0D079", "9CA05AEC", "B7F4D418", "C1566DAE", "E394A3BD"],
+     "variables": []
+    }
+   }
+  },
+  "libm4venc.sprx": {
+   "path": "/dev_flash/sys/external/libm4venc.sprx",
+   "module": "cellM4vEnc_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellM4vEnc": {
+     "functions": ["092B332D", "0B195433", "0EC868E9", "17E3A76C", "28B2977F", "3124A0E0", "3BE4620C", "4737F7FE", "4DE475D7", "507E60D8", "612F79B0", "7B7E9B4B", "7F9BAFED", "88902AC0", "8B31F735", "92BF1831", "95D2B8F2", "A314D362", "A329CDA3", "A3EDEAC9", "AB3B08B2", "B82E6F27", "B9BE30C0", "BDB1E067", "C289D964", "C708618A", "C85CD08D", "CCFEC845", "D87822AB", "D8C9C9A3", "DB42EEE6", "DF3E7FDB", "EA99BEC1", "F8292A94", "FFFC12F5"],
+     "variables": []
+    }
+   }
+  },
+  "libmedi.sprx": {
+   "path": "/dev_flash/sys/external/libmedi.sprx",
+   "module": "medi",
+   "version": "7.3",
+   "libraries": {
+    "libmedi": {
+     "functions": ["05A32CAB", "07D543C9", "0E234FD5", "171F4E82", "19B0E5DA", "1D78724D", "2DECE23D", "3134876F", "34248619", "39EE2B1C", "40AD67EB", "47B210E2", "4AECEA24", "4D249136", "4F60BB15", "57FF9BFF", "5C94F752", "5D4431F0", "5E415F25", "64AF8CA3", "6A503294", "6B2EB131", "6B8F5CB9", "6CDCF1B3", "6E36B28A", "85DC6981", "8F3EA763", "9D11991D", "9E482132", "A14C6000", "A5E7431E", "ABE055B1", "AE5BE3F0", "B7FDC42F", "C2FC0A91", "C324F60C", "CF11CA12", "D587B5AF", "D9D9578E", "F7E4A50A", "FC219C9D", "FD939B86"],
+     "variables": []
+    }
+   }
+  },
+  "libmic.sprx": {
+   "path": "/dev_flash/sys/external/libmic.sprx",
+   "module": "cellMic_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellMic": {
+     "functions": ["017024A8", "05709BBF", "07E1B12C", "186CB1FB", "1B42101B", "25C5723F", "323DEB41", "3ACC118E", "3ACE58F3", "48108A23", "4E0B69EE", "65336418", "6A024AA0", "6BC46AAB", "6CC7AE00", "72165A7F", "7903400E", "8325E02D", "87A08D29", "891C6291", "8D229F8E", "A42AC07A", "A52D2AE4", "AC5BA03A", "AD049ECF", "B2C16321", "B30780EB", "BDFD51E2", "C3610DBD", "C414FAA5", "C461563C", "C6328CAA", "CAC7E7D7", "D127CD3E", "DD1B59F0", "DD724314", "DDD19A89", "F82BBF7C", "FCFAF246", "FDA12276", "FDBBE469"],
+     "variables": []
+    }
+   }
+  },
+  "libmp3dec.sprx": {
+   "path": "/dev_flash/sys/external/libmp3dec.sprx",
+   "module": "cellMP3dec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellMP3dec": {
+     "functions": [],
+     "variables": ["84276A23"]
+    }
+   }
+  },
+  "libmp4.sprx": {
+   "path": "/dev_flash/sys/external/libmp4.sprx",
+   "module": "cellMp4_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellMp4": {
+     "functions": ["0B1E4B8F", "15CCEA27", "390BFF1F", "C4E9C174"],
+     "variables": []
+    }
+   }
+  },
+  "libmpl1dec.sprx": {
+   "path": "/dev_flash/sys/external/libmpl1dec.sprx",
+   "module": "cellMPL1dec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellMPL1dec": {
+     "functions": ["A4A9A309"],
+     "variables": ["BBC70551"]
+    }
+   }
+  },
+  "libmvcdec.sprx": {
+   "path": "/dev_flash/sys/external/libmvcdec.sprx",
+   "module": "libmvcdec_Library",
+   "version": "1.1",
+   "libraries": {
+    "libmvcdec": {
+     "functions": ["53F2DED8", "6BE252E1", "739B99DF", "9A0E3C6E", "AC46F509", "C5C3B70A", "CB6494D5", "EAB40886", "EC29CAB1"],
+     "variables": []
+    }
+   }
+  },
+  "libnet.sprx": {
+   "path": "/dev_flash/sys/external/libnet.sprx",
+   "module": "sys_net_Library",
+   "version": "1.1",
+   "libraries": {
+    "sys_net": {
+     "functions": ["012F752F", "051EE3EE", "05BD4438", "0B017E2B", "10B81ED6", "139A9E9B", "13EFE7F5", "16F1CE55", "1C8FC14B", "1D14D6E4", "1F953B9F", "27FB339D", "28E208BB", "2AAE42A8", "3575B141", "368823C0", "3B27C780", "3C7189C0", "3C95AA78", "3CA02562", "3CFA784B", "3F09E20A", "4323CDA7", "44328AA2", "44F05E73", "46497DA6", "4AB0B9B9", "506AD863", "5420E419", "566893CE", "5853BE79", "5A045BD1", "5D0CA0E8", "6005CDE1", "64F66D35", "6B6CAF26", "6DB6E8CD", "71F4C717", "73D364D5", "7608719D", "7687D48C", "78EAE3FB", "79B61646", "7E6FB08D", "827CA646", "853BE146", "858A930B", "878472F0", "88F03575", "89C9917C", "8AF3825E", "8CCF05ED", "8D1B77FB", "8F3E1687", "92852B93", "943231D1", "959C4441", "9647570B", "9A318259", "9A62982A", "9C056962", "A2B22757", "A50777C6", "A5A86557", "A765D029", "A9A079E0", "AB447704", "ABCB26A1", "AD09481B", "AEB2EC57", "AFC21C3E", "B0A59804", "B15E9321", "B4152C74", "B48636C4", "B68D5625", "C2F38FF1", "C82191E3", "C9157D30", "C94F6939", "C98A3146", "C9D09C34", "D1A13957", "D4C6B098", "DABBC2C0", "DC751B40", "DEA29EF4", "E2434507", "E39A62A7", "E61CB17A", "F0645452", "F5F39114", "F7AC8941", "F7ACD655", "F9EC2DB6", "FAFD69A4", "FB03C635", "FBA04F37", "FD58F18A", "FDB8F926"],
+     "variables": []
+    }
+   }
+  },
+  "libnetctl.sprx": {
+   "path": "/dev_flash/sys/external/libnetctl.sprx",
+   "module": "cellNetCtl_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellNetCtl": {
+     "functions": ["04459230", "0791015F", "0CE13C6B", "0F1F13D3", "105EE2CB", "10DAE56D", "11F777B7", "1E585B5D", "21D67EEF", "3A12865F", "3BFA5B37", "3E359AB6", "558700F6", "71D53210", "71DB688D", "793BBF51", "8B3EBA69", "901815C3", "99AB1A26", "A5E1FA60", "B23D5A13", "BBA7A54F", "BD5A59FC", "D0A5D727", "F08BA0D0", "F463981C", "F8C8B9FF", "FFA3D791"],
+     "variables": []
+    },
+    "cellNetAoi": {
+     "functions": ["222FD339", "480886AF", "62FEC3B7", "86F19F82", "8AA68668", "B4335A81", "BDACA3AF", "C9151906", "DC3AA14B"],
+     "variables": []
+    },
+    "cellNetCtlMintX": {
+     "functions": ["1466611F", "58F795C4", "5C95DF57", "A48E0236"],
+     "variables": []
+    }
+   }
+  },
+  "libpamf.sprx": {
+   "path": "/dev_flash/sys/external/libpamf.sprx",
+   "module": "cellPamf_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellPamf": {
+     "functions": ["01067E22", "03FD2CAA", "041CC708", "1ABEB9D6", "28B4E2C1", "37F723F7", "439FBA17", "44F5C9E3", "461534B4", "4DE501B1", "50B83205", "67FD273B", "71DF326A", "7AF9E578", "90FC9A59", "9AB20793", "B8436EE5", "CA8181C1", "D0230671", "D1A40EF4", "D9EA3457", "DB70296C", "E8586EC6", "F61609D6", "FBE551D3"],
+     "variables": []
+    }
+   }
+  },
+  "libpngdec.sprx": {
+   "path": "/dev_flash/sys/external/libpngdec.sprx",
+   "module": "cellPngDec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellPngDec": {
+     "functions": ["0C515302", "157D30C5", "2310F155", "27C921B5", "30CB334A", "35A6846C", "3D50016A", "48436B2D", "5B3D1FF1", "609EC7D5", "726FC1D0", "7585A275", "7A062D26", "820DAE1A", "8B33F863", "9CCDCC95", "9E9D7D42", "A5CDF57E", "B153629C", "B40CA175", "B4FE75E1", "B905EBB7", "B96FB26E", "C41E1198", "D2BC5BFD", "E163977F", "E4416E82", "E97C9BD4", "F44B6C30"],
+     "variables": []
+    }
+   }
+  },
+  "libpngenc.sprx": {
+   "path": "/dev_flash/sys/external/libpngenc.sprx",
+   "module": "cellPngEnc_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellPngEnc": {
+     "functions": ["0695A4B8", "117CD726", "151A07D7", "17D64665", "19256DC5", "27C15E2E", "27E7BD51", "3C413AC6", "40F325FE", "44616414", "496CFCD0", "5440BFB6", "585269BC", "5B546CA4", "61B8DCFA", "662BD637", "6AC91DE3", "73C3C708", "8343A1BF", "89BE8E6A", "8A96E574", "90EF2963", "99A14141", "ABFF71C8", "C301A3D6", "C82558CE", "D1B63B08", "DA85FF96", "DAF2709F", "E4BBD3DC", "E6154656", "E806D0F2", "F8418255", "FB4A4BF0"],
+     "variables": []
+    }
+   }
+  },
+  "libresc.sprx": {
+   "path": "/dev_flash/sys/external/libresc.sprx",
+   "module": "cellResc_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellResc": {
+     "functions": ["01220224", "0A2069C7", "0D3C22CE", "10DB5B1A", "129922A0", "19A2A967", "1DD3C4CD", "22AE06D8", "23134710", "25C107E6", "2EA3061E", "2EA94661", "516EE89E", "5A338CDB", "66F5E388", "6CD0F95F", "7AF8A37F", "8107277C", "C47C5C22", "D1CA0503", "D3758645", "E0CEF79E"],
+     "variables": []
+    }
+   }
+  },
+  "librtc.sprx": {
+   "path": "/dev_flash/sys/external/librtc.sprx",
+   "module": "cellRtc_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellRtc": {
+     "functions": ["1324948A", "269A1882", "2CCE9CF5", "2F010BFA", "32C941CF", "332A74DD", "3DC09A3E", "46CA7FE0", "5316B4A8", "5491B9D5", "5B6A0A1D", "5E78D18E", "5F68C268", "64C63FD5", "748BEDA3", "75744E2A", "7F1086E6", "9598D4B3", "99B13034", "9DAFC0D9", "A07C3D2F", "BB543189", "C2D8CF95", "C4808FD7", "C48D5002", "C5BC0FAC", "C7BDB7EB", "CB90C761", "CCCE71BD", "CF11C3D6", "D41D3BD2", "D9C0B463", "DFFF32CF", "E0ECBB45", "E22D74A4", "E7086F05", "EB22BB86", "F582308D", "F8509925", "FB51FC61"],
+     "variables": []
+    }
+   }
+  },
+  "librudp.sprx": {
+   "path": "/dev_flash/sys/external/librudp.sprx",
+   "module": "cellRudp_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellRudp": {
+     "functions": ["2CDE989F", "384BA777", "48C001B0", "48D3EEAC", "54F81789", "576831AE", "63F63545", "6BC587E9", "6C0CFF03", "6EE04954", "74BFAD12", "7DADC739", "7ED95E60", "8AC398F1", "92E4D899", "9AA6A321", "A3DB855C", "A70737DA", "A86B28E3", "B6BCB4A1", "B988502C", "C1AD7CED", "C407844F", "CD1A3F23", "D666931F", "D8310700", "DF5A2432", "EE41E16A", "FADE48B2", "FBF7E9E4", "FF9D259C"],
+     "variables": []
+    }
+   }
+  },
+  "libsail.sprx": {
+   "path": "/dev_flash/sys/external/libsail.sprx",
+   "module": "cellSail_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellSail": {
+     "functions": ["018281A8", "0247C69E", "025B4974", "06DD4174", "07924359", "09DE25FD", "0ABB318B", "0C4CB439", "0CCD506A", "0D0C2F0C", "10298371", "1139A206", "145F9B11", "15FD6A2A", "17932B26", "186B98D3", "1872331B", "18B4629D", "18BCD21B", "197EE602", "1C983864", "1C9D5E5A", "23654375", "26563DDC", "2692816B", "277ADF21", "28336E89", "2E3CCB5E", "320887CC", "325039B9", "346EBBA3", "34ECC1B9", "38144ECF", "3A1132ED", "3A2D806C", "3BE9899B", "3D0D3B72", "3DD9639A", "3E908C56", "3E9B9F80", "44A20E79", "47055FEA", "47632810", "477501F6", "4AE979DF", "4B5A94A5", "4C191088", "4CC54F8E", "4FA5AD09", "51ECF361", "5367B57E", "54C53688", "5783A454", "5F44F64F", "5F77E8DF", "5F7C7A6F", "5FAC53DD", "5FAF802B", "67B4D01F", "69793952", "6E83F5C0", "6F0B1002", "72236EC1", "7224C0F1", "752F8585", "75FCA288", "76488BB1", "764EC2D2", "76B1A425", "7B6FA92E", "7C8DFF3B", "7EB8D6B5", "85B07126", "85BEFFCC", "86DE3AA7", "8D1FF475", "91D287F6", "92590D52", "9279F3D9", "92EAF6CA", "950D53C1", "952269C9", "954F48F8", "9553AF65", "95EE1695", "9897FBD1", "9D30BDCE", "A37FED15", "A48BE428", "A56F7CC5", "A849D0A7", "AAFA17B8", "AC9C3B1F", "AED9D6CD", "B7B4ECEE", "B980B76E", "BD1635F4", "BDB2251A", "BDF21B0F", "BEDCCC74", "BF9B8D72", "C00A450C", "C044FAB1", "C09E2F23", "C2D90EC9", "CC3CCA60", "CC987BA6", "CF03D3BA", "D1462438", "D1D55A90", "D4049DE0", "D5E100E7", "D5F9A15B", "D7938B8D", "D7D96074", "DBE32ED4", "DDEBD2A5", "DF5553EF", "DFF1CDA2", "E535B0D3", "EBA8D4EC", "EC695E87", "ECF56150", "ED58E3EC", "EE724C99", "EE94B99B", "EEC22809", "F1446A40", "F25F197D", "F289F0CD", "F4009A94", "F5747E1F", "F60A8A69", "F841A537", "FC5BAF8A", "FC839BD4", "FFD58AA4"],
+     "variables": []
+    }
+   }
+  },
+  "libsail_avi.sprx": {
+   "path": "/dev_flash/sys/external/libsail_avi.sprx",
+   "module": "cellSailAvi_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellSailAvi": {
+     "functions": ["9B02DB99"],
+     "variables": []
+    }
+   }
+  },
+  "libsail_rec.sprx": {
+   "path": "/dev_flash/sys/external/libsail_rec.sprx",
+   "module": "cellSailRec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellSailRec": {
+     "functions": ["0A3EA2A9", "10C81457", "1422A425", "18ECC741", "376C3926", "37AAD85F", "3C775CEA", "3DEAE857", "455C4709", "4830FAF8", "49476A3D", "4FEC43A9", "50AFFDC1", "54CFB78B", "551A95FC", "57415DD3", "7A52BF69", "81BFEAE8", "855DA8C6", "86CAE679", "899D1587", "999C0DC5", "AF310AE6", "B3D30B0D", "BD591197", "BFF6E8D3", "C2E2F30D", "C4617DDC", "D37FB694", "D84DAEB9", "E12A2FBE", "E14CAE97", "E15679FE", "E16DE678", "E3F56F62", "E5E0572A", "E8D86C43", "F57D74E3", "FF20157B"],
+     "variables": []
+    }
+   }
+  },
+  "libsjvtd.sprx": {
+   "path": "/dev_flash/sys/external/libsjvtd.sprx",
+   "module": "libsjvtd_Library",
+   "version": "1.1",
+   "libraries": {
+    "libsjvtd": {
+     "functions": ["1B559A96", "33CF63E8", "3BAB4DB8", "437E1EB8", "4558A8E5", "50F8A377", "549F260D", "57EA9D70", "67555D2A", "68C6AA3F", "6E949735", "7D4375EB", "9069BDBB", "98B9408D", "9F8CD123", "A1912CAC", "A3683541", "A41952A4", "BA49D65A"],
+     "variables": []
+    }
+   }
+  },
+  "libsmvd2.sprx": {
+   "path": "/dev_flash/sys/external/libsmvd2.sprx",
+   "module": "libsmvd2_Library",
+   "version": "1.1",
+   "libraries": {
+    "libsmvd2": {
+     "functions": ["1A5B72DD", "32DA1344", "3B95270D", "4A1964A6", "52BB9416", "540B43AE", "5A0355CF", "60D0F4FA", "6B49A7C7", "6D1F7D3F", "96C2A2D9", "A0D447EB", "D09740F6", "D8D930BC", "DC6F4FF1", "E3072DF9", "E36F2A6C", "E9FFF717", "F007F937", "F4E8D559", "FF05DD1F"],
+     "variables": []
+    }
+   }
+  },
+  "libsmvd4.sprx": {
+   "path": "/dev_flash/sys/external/libsmvd4.sprx",
+   "module": "libsmvd4_Library",
+   "version": "1.1",
+   "libraries": {
+    "libsmvd4": {
+     "functions": ["06C9F85B", "1560605B", "17A51600", "4066EB75", "53BEF958", "75ECB783", "87AE5A06", "8A292735", "9A2EBFB5", "A4E5F5E2", "BEF20E62", "C1D6771B", "D85B4BED", "E200B0CE", "E3769B4A", "E6F4B68C", "F6ECD42C", "F93027E0"],
+     "variables": []
+    }
+   }
+  },
+  "libspurs_jq.sprx": {
+   "path": "/dev_flash/sys/external/libspurs_jq.sprx",
+   "module": "cellSpursJq_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellSpursJq": {
+     "functions": ["01BBF2E0", "0582338A", "0D69929E", "0F03F712", "13671514", "15934401", "1686957E", "1917359D", "1B6EEA7E", "1DA890C7", "26FA81B4", "29C2ACC5", "2E775550", "36D0A53C", "3D1294FC", "435BFF07", "43DDAB4F", "46C3FB5A", "4E1A17A6", "5659DA82", "5FB9B05D", "634B1502", "677027AF", "6C61BF87", "6C93EA18", "701FD8A9", "742CEC0D", "80A0264C", "840C5239", "85CD04CD", "8C97A96C", "8CE4CFFA", "90C88F84", "90E392CF", "915455B3", "93248B92", "934ABB00", "9396BE1D", "97409F67", "98203E3C", "983BE7FC", "99316997", "9C300489", "AF1C7A1D", "B53436E7", "BD1C5D6B", "BFEA28AB", "C343EE10", "C39173A4", "C4843B74", "C485D207", "CF89F218", "DF0120C2", "E1731DF3", "E70F874E", "EF66C4B7", "F11FE0F1", "F244E799", "F5DE6363", "FACB3CED", "FC526B72", "FF03CC79", "FF7A7BD2"],
+     "variables": []
+    }
+   }
+  },
+  "libsre.sprx": {
+   "path": "/dev_flash/sys/external/libsre.sprx",
+   "module": "cellSre_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellSync": {
+     "functions": ["07254FDA", "0C7CB9F7", "167EA63E", "1BB675C2", "268EDD6D", "2AF0C515", "35BBDAD2", "35F21355", "3929948D", "46356FE0", "48154C9B", "4DA349B2", "4DA6D7E0", "4E88C68D", "54FC2032", "5AE841E5", "68AF923C", "6BB4EF9D", "6C272124", "705985CD", "74C37666", "7A51DEEE", "811D148E", "91F2B7B0", "A5362E73", "A58DF87F", "A6669751", "A9072DEE", "AA355278", "AFF7627A", "BA5961CA", "BA5BEE48", "CECE771F", "D06918C4", "D59AA307", "E18C273C", "E1BC7ADD", "E9BF2110", "ED773F5F", "F06A6415", "FC48B03F", "FE74E8E7"],
+     "variables": []
+    },
+    "cellSheap": {
+     "functions": ["2452679F", "3478E1E6", "37968718", "4A5B9659", "4B1383FB", "5C5994BD", "69A5861D", "73A45CF8", "79A6ABD0", "7FA23275", "987E260E", "A1B25841", "BBB47CD8", "E6B37362", "E897C835", "ED136702", "F01AC471", "F6F5FBCA"],
+     "variables": []
+    },
+    "cellOvis": {
+     "functions": ["629BA0C0", "82F294B2", "A876C911", "CE6CB776"],
+     "variables": []
+    },
+    "cellSpurs": {
+     "functions": ["00AF2519", "011EE38B", "039D70B7", "07529113", "082BFB09", "0EB4BC38", "1051D134", "13AE18F3", "161DA6A7", "16394A4E", "1656D49F", "17001000", "182D9890", "1D2BCA4B", "1D344406", "1D46FEDF", "1EBCF459", "1F402F8F", "2093252B", "22AAB31D", "247414D0", "2CFCCB99", "2DDBCC0A", "2EDCFF92", "303C19CD", "30AA96C4", "31F5196B", "32B94ADD", "34552FA6", "3548F483", "35DAE22B", "35F02287", "369FE03D", "373523D4", "39C173FB", "494613C7", "49A3426D", "4A5EAB63", "4A6465E3", "4AC7BAE4", "4C75DEB8", "4CCE88A9", "4CEB9694", "4D1E9373", "4DE203E2", "4E153E3E", "4E66D483", "5202E53B", "52CC6C82", "54876603", "568B2352", "569674E3", "57E4DEC3", "58D58FCF", "5C3A614C", "5EF96465", "5FD43FE4", "60EB2DEC", "652B70E2", "68AAEBA9", "69726AA2", "6AA76999", "6C960F6D", "6D2D9339", "6FCDF6E3", "7025A5EC", "738E40E6", "73E06F91", "7517724A", "75211196", "77CDAC0C", "7B9CBB74", "7CB33C2E", "7E4EA023", "7FDF4FEF", "80A29E27", "82275C1C", "838FA4F0", "84D2F6D5", "861237F8", "86C864A2", "87630976", "890F9E5A", "8A85674D", "8ADADF65", "8F122EF8", "8FDF50B2", "9034E538", "90C82BFC", "91066667", "9197915F", "92CFF6ED", "94034C95", "947EFB0B", "95180230", "97A2F6C8", "98D5B343", "9AEB5432", "9DCBCB5D", "9F72ADD3", "9FCB567B", "9FEF70C2", "A121A224", "A73BF47E", "A789E631", "A7A94892", "A7C066DE", "A7F9E716", "A839A4D9", "AA6269A8", "ACFC8DBC", "B52E1BDA", "B55782F9", "B792CA1A", "B8474EFF", "B9BC6207", "BAC24478", "BB68D76E", "BDCB78A5", "BEB600AC", "BFEA60FA", "C0158D8B", "C10931CB", "C2ACDF43", "C56DEFB5", "C765B995", "CA4C4600", "CE853FBF", "D2E23FA9", "D5D0B256", "D86380D8", "D9A9C592", "DCA13593", "DDC81B5A", "E0A6DBE4", "E14CA62D", "E279681F", "E4944A1C", "E5443BE7", "E717AC73", "E7B0E69A", "E7DD87E1", "EC68442C", "EFEB2679", "F1BF099F", "F1D3552D", "F31731BB", "F5507729", "F843818D"],
+     "variables": []
+    },
+    "cellDaisy": {
+     "functions": ["0563627C", "0D219671", "163DAFEB", "17348BA6", "17C35CC9", "1BBCB5B9", "1CE8C914", "1CF82D42", "1E5B1E23", "20586BC0", "28ACB77F", "2BE4DDE1", "2C967AA1", "2E8654F8", "3190DFE4", "34234BF0", "41DF5D21", "437151F0", "43838C2A", "4C34EC38", "566C9460", "5A93E4E8", "6F564A3D", "6FC83371", "706FEED9", "72DEE049", "7B79D6AA", "7E639D78", "8921232C", "8D42FAE9", "8DACB8D0", "8FD3B122", "933C2273", "9581B8BC", "A286B24A", "A2E6C4B0", "A4CD494E", "A98E3C4B", "B190D6AD", "B8E85009", "BD091E26", "C0FAF91C", "C3E29E69", "C6C5F3C6", "CE618901", "D2BE66E6", "D888F42A", "DEB0D2E6", "ED37E00A", "F2034429", "F88E07DB", "FA46FD99"],
+     "variables": []
+    },
+    "cellSpudll": {
+     "functions": ["3FBCF1D6", "CCCD3257"],
+     "variables": []
+    }
+   }
+  },
+  "libssl.sprx": {
+   "path": "/dev_flash/sys/external/libssl.sprx",
+   "module": "cellSsl_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellSsl": {
+     "functions": ["005D0928", "006C4900", "01D5F161", "0266A34C", "02C73EB6", "033C4905", "05319303", "06BCC1DA", "06ECEF1C", "07296D93", "074CD5B5", "0D38E130", "0DBB3F51", "1650AEA4", "186E96BC", "19726757", "1B6643AC", "1BBADA6A", "1BE16005", "1CE88676", "1EA00DA8", "203FBEA3", "218B64DA", "23F0FD4E", "24510989", "2AA1F958", "2AFE36FF", "2E86164D", "31D9BA8D", "32C61BDF", "33CB6159", "365B24CE", "38D5898C", "3A2A3CA5", "3B159B19", "3D80F655", "3FC3BBB1", "404136C1", "4345A7C1", "44567B8F", "46714CE1", "49033E54", "4C8B7E01", "4EE83087", "571AFACA", "597BE64A", "5E9253CA", "60315DCA", "60ACD240", "6BA92C44", "6CCAAE48", "766D3CA1", "7B689EBC", "7CC3DFE7", "82054D11", "8421B9C7", "84E8B238", "857024E6", "86001386", "86C38810", "89902D47", "8C69D32B", "8E505175", "903F66EB", "90F2798C", "92A76580", "94671B4F", "96022EEF", "9ADAE986", "9BB876F4", "9E48E5DD", "9F4BEB25", "9FC527E3", "A5DACF92", "A7A0045A", "AE6EB491", "AF02E7DE", "B02A43BC", "B4F4A829", "B829398E", "C0C94A6C", "C132E990", "C4C600F3", "C5B5B2F3", "D18B0627", "D78744B4", "DE8CEF62", "E34A25C8", "E5073959", "E55A4804", "E95B6A4C", "ED5D8DD6", "F0B47A17", "F5313D34", "F798F853", "F7D2C560", "F8206492", "F8467DE2", "FB02C9D2", "FE7AEFB7", "FF8AC661", "FFC1A59A"],
+     "variables": []
+    }
+   }
+  },
+  "libsvc1d.sprx": {
+   "path": "/dev_flash/sys/external/libsvc1d.sprx",
+   "module": "libsvc1d_Library",
+   "version": "1.1",
+   "libraries": {
+    "libsvc1d": {
+     "functions": ["0306A00D", "149555D0", "19610523", "3607BBF8", "3666354F", "383CBE2F", "4F4EEE83", "51C73000", "593E2315", "5E8AAE6A", "6C366C43", "7441419B", "76D867F4", "95665052", "9867CDC2", "A1468D7B", "A8E94A19", "D8465650", "D9CD56BA", "EBBFEAC3", "F106AAD3", "FE0E34B8"],
+     "variables": []
+    }
+   }
+  },
+  "libsync2.sprx": {
+   "path": "/dev_flash/sys/external/libsync2.sprx",
+   "module": "cellSync2_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellSync2": {
+     "functions": ["0080FE88", "0C2983AC", "0C9A0EA9", "12F0A27D", "164843A7", "27F2D61C", "2D77FE17", "4E2EE031", "55836E73", "58BE9A0F", "5B1E4D7A", "5E00D433", "5E4B0F87", "63062249", "6AF85CDF", "74C2780F", "7D967D91", "7FD479FE", "871AF804", "8AAE07C2", "A400D82E", "A69C749C", "BC96D751", "C08CC0F9", "C5DEE254", "D1B0D146", "D51BFAE7", "D83AB0C9", "DF3C532A", "EB81A467", "F0E1471C", "F125E044"],
+     "variables": ["1DBF2498", "23CF1D76", "6DAD635B", "970C7DF3", "C0845B36", "CAC08C35"]
+    }
+   }
+  },
+  "libsysmodule.sprx": {
+   "path": "/dev_flash/sys/external/libsysmodule.sprx",
+   "module": "cellSysmodule_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellSysmodule": {
+     "functions": ["002CD0BF", "03D90241", "112A5EE9", "1A267F98", "1EF115EF", "205FE2A0", "32267A31", "3C92BE09", "59521326", "5A59E258", "63FF6FF9", "70E319B5", "96C07ADF", "A193143C", "B498BF77", "C93200DE", "D9B8C0EE", "FD0E1CAC"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil.sprx",
+   "module": "cellSysutil_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellSysutil": {
+     "functions": ["018A1381", "01F04D94", "02FF3C1B", "0633EDC2", "073B89D5", "08269F37", "0B8D63AE", "0BAE8772", "0C316B87", "0E091C36", "0F03CFB0", "0F8A3B6B", "10CABEFF", "134034CE", "15B0B0CD", "15DF71ED", "17DBE8B3", "189A74DA", "1A91874B", "1C5F3492", "1D58430F", "1D99C3EE", "1DFBFDD6", "1DFCCE99", "1E7BFF94", "1E930EEF", "1F6629E4", "20543730", "20957CD4", "21425307", "21FC0C71", "220894E3", "230B2925", "24644561", "248BD1D8", "27AC51E4", "2A8EADA2", "2A95D8BC", "2AAE9EF5", "2BEAC488", "2CD62587", "2D96313F", "2DBC92C7", "2DE0D663", "30D3D12B", "3261A9C8", "340F280B", "35BEADE0", "35F7ED00", "39DD8425", "3D1E1931", "3DBD2314", "3E22CB4B", "4056C932", "40719C8C", "40B34847", "40C7538E", "40E895D3", "41BC2CA1", "41F20828", "425FEF23", "44F288A7", "4692AB35", "46A0285D", "4986187C", "4B6E8560", "4BDEC82A", "4D89A149", "4DD03A4E", "50183B44", "505FA917", "51E7CC21", "523A96C4", "52AAC4FA", "52D9457A", "53E39DF3", "54CC1C3F", "55E425C3", "58B963E5", "58C89C4A", "5E91BC26", "5EC145E2", "5EE3BC26", "60A4DAAB", "6144F033", "619B1427", "62B0F803", "68BC4FF3", "6AF9FD89", "6BA1D72F", "6C1082AA", "6C673F78", "6CFD856F", "6D087930", "6D7444E6", "6DFFF31D", "6E7264ED", "6EEE1B61", "71ACB8D3", "744C1544", "749C9B5F", "75AA7373", "75BBB672", "7603D3DB", "7663E368", "76948BFC", "76FC8FB1", "7871BED4", "79EFF338", "7BC2C8A8", "7D94CA36", "7F21C918", "7F4E4139", "7F881BE1", "7F896A1F", "7FB3C6A5", "7FC8F72C", "7FCFC915", "83668B8E", "886D0747", "887572D5", "8A4CB646", "8A5DBB58", "8AD11D24", "8B7ED64B", "8B8A2F48", "8E8BC444", "9117DF20", "918288FB", "933B103D", "938013A0", "93C523C6", "93CED48D", "94862702", "987D910E", "9949BF82", "9997E6B6", "9C9FE6A4", "9CA9FFA7", "9D6AF72A", "9D98AFA0", "9DFDAD46", "9FB97B10", "A11552F6", "A2720DF2", "A297525E", "A322DB75", "A36335A5", "A4DD11CC", "A4ED7DFE", "A58943F8", "A5F12145", "A971E5A3", "A9A439E0", "A9B0C1D9", "A9B62AC8", "ABC3CD2C", "AC16777E", "AC58AD2B", "ADEF7C02", "AFD605B3", "AFFDADC0", "B2B6CDD0", "B47470E1", "B53B3D42", "B53C54FA", "B59872EF", "B6D84526", "B72BC4E6", "B96F2F5D", "BC00D5EF", "BCCD70DD", "BED85CB8", "C01B4E7C", "C22C79B5", "C427890C", "C8971DB5", "C9645C41", "C96E89E9", "CDC6AEFD", "CED17573", "CFAD36DE", "CFDD8E87", "CFDF24BB", "D3790A86", "D3CDD694", "D526FD70", "D7A617F5", "D9EA5709", "DCE51399", "DFDD302E", "E186F9AC", "E1EC7B6A", "E22ED55D", "E558748D", "E5E2B09D", "E77FAFB5", "E7951DEE", "E7D9F074", "E7FA820B", "E8DEE79C", "EB9D78D8", "ECA938CA", "ED5D96AF", "EDADD797", "EDC34E1A", "EE7528F3", "EF5A353D", "F0EC3CCC", "F1A443E7", "F2C4A425", "F3B4B43E", "F3DBF5A7", "F481967F", "F4AA8B27", "F4E3CAA0", "F8115D69", "F81ECA25", "F82E2EF7", "F8A175EC", "FB1E70A0", "FBD5C856", "FE669845"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_ap.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_ap.sprx",
+   "module": "cellSysutilAp_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellSysutilAp": {
+     "functions": ["3343824C", "90C2BB19", "9E67E0DD"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_authdialog.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_authdialog.sprx",
+   "module": "cellAuthDialogUtility",
+   "version": "1.1",
+   "libraries": {
+    "cellAuthDialogUtility": {
+     "functions": ["395EF8D7", "975D4824", "EB27885B"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_avc2.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_avc2.sprx",
+   "module": "cellSysutilAvc2_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellSysutilAvc2": {
+     "functions": ["02C5417A", "02DC41EE", "04E1E1E4", "07236C83", "0B45CD84", "0F5A2AFB", "103D6B46", "11F071CB", "14937714", "16FF9BA0", "17481336", "178982D9", "1BE2B4E0", "1D73AB8C", "207621A8", "225142BD", "2F280883", "2FC0AB58", "31FC8B92", "3447668A", "38F33624", "3A37E7F1", "3C8C827C", "3EF4F668", "4C4B9665", "55D7BBFD", "5F3811F8", "712D51D6", "74D22119", "7A69ECC1", "82CED772", "89456724", "8A40A618", "8C2F5BE3", "97B2DA6A", "A26AA437", "A8DC0EFA", "A9F5B75C", "AC170042", "AEE75751", "B81B9777", "B856B63F", "BF022284", "C35ED665", "C6C93D62", "CCF0AEFF", "CE6780C9", "D42657DD", "D7D6272F", "DE6AFC37", "DF2ED367", "E40E3DFC", "F3B5FF77", "FC2873A9"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_avc_ext.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_avc_ext.sprx",
+   "module": "cellSysutilAvcExt_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellSysutilAvcExt": {
+     "functions": ["001074D0", "143F46A4", "1B6E8CD2", "22A36B23", "22CA0929", "245FF230", "28F0DC04", "29D5C6A4", "2D9A1997", "2FFF23F0", "326FAB55", "332EE22C", "40BC33C8", "4466C0E2", "51CCBE09", "5A763D0E", "5BA98E47", "61B1CB18", "646C6C5F", "683FE299", "739C2F63", "75F14D18", "8ED310E5", "9E0FAFD3", "AED82C21", "C851A4C0", "CBE0C10A", "CC131B91", "D8685383", "E8B1C18D"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_avconf_ext.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_avconf_ext.sprx",
+   "module": "cellAvconfExt_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellSysutilAvconfExt": {
+     "functions": ["0BDDEF7D", "18D0ADA6", "1A324E03", "1CFA1A11", "21036F4E", "269FFEDD", "341D9459", "3D5730CE", "4EC8C141", "655A0364", "65BF9EA3", "9FAA12BE", "C3273D9B", "C7020F62", "C7087631", "E4645AF8", "EB6C50FB", "EB6FCFF1", "FA6BCC17", "FAA275A4"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_bgdl.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_bgdl.sprx",
+   "module": "cellBGDLUtility",
+   "version": "1.1",
+   "libraries": {
+    "cellBGDLUtility": {
+     "functions": ["2AB0D183", "4E9BB95B", "74E57BDF", "7E134A90"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_dtcp_ip.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_dtcp_ip.sprx",
+   "module": "cellDtcpIpUtility_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellDtcpIpUtility": {
+     "functions": ["0836F1F7", "4659CA92", "48FF0164", "8BD01379", "9413678F", "9ADE62E5", "AC14B8E3", "B2176B06", "B89105CA", "CB1E777F", "E0ACE309", "E31BD1CA", "FB12B7FC"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_game.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_game.sprx",
+   "module": "cellGame_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellGame": {
+     "functions": ["130BF824", "23EC78CE", "2A8E6B92", "3A5D726A", "42A2E133", "47DB7335", "50771F25", "5A067101", "70ACEC67", "78C7CBB5", "87406734", "8DBD9594", "9C79F4F1", "A80BF223", "B0A1F8C6", "B367C6E3", "B7A45CAF", "CE4374F6", "D24E3928", "D7724C0A", "DAA5CD20", "DB9819F3", "E2256137", "EF9D42D5", "F52639EA"],
+     "variables": []
+    },
+    "cellGameStorage": {
+     "functions": ["23EC78CE", "50771F25", "8DBD9594", "A9201831", "D7724C0A"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_game_exec.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_game_exec.sprx",
+   "module": "cellGameExec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellGameExec": {
+     "functions": ["34B74160", "38579EC9", "59B1EDE1", "59BBEBD4", "72CC6CF7", "7767C4E3", "93D4AE69", "94E9F81D", "CA872C41", "F6ACD0BC"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_imejp.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_imejp.sprx",
+   "module": "cellImeJpUtility_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellImeJpUtility": {
+     "functions": ["0E363AE7", "177BD218", "1986F2CD", "1B119958", "1E29103B", "1E411261", "24E9D8FC", "36D38701", "37961CC1", "441A1C2B", "44608862", "46D1234A", "47B43DD4", "5B6ADA55", "5F5B3227", "6298B55A", "6319EDA3", "66C6CC78", "6CCBE3D6", "7189430B", "72257652", "7A18C2B9", "89F8A567", "8BB41F47", "8FF02267", "AA1D1F57", "AA2A3287", "AC6693D8", "BD679CC1", "C1786C81", "C2BB48BC", "C4796A45", "CBBC20B7", "D3FC3606", "E4CC15BA", "E76C9700", "EA2D4881", "EAE879DC", "EEDE898C", "F5992EC8", "F91ABDA3"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_misc.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_misc.sprx",
+   "module": "cellSysutilMisc_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellSysutilMisc": {
+     "functions": ["571DC686"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_music.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_music.sprx",
+   "module": "cellMusicUtility_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellMusicUtility": {
+     "functions": ["0B461648", "2BDC5D6B", "4014C246", "4C188CAA", "5BFF31BF", "61865281", "648B7611", "6674DE2D", "6F2104F3", "72876546", "72EC14B5", "7BE4DC31", "8793EF97", "8AA188E3", "95F7D9D9", "98947A6E", "A0661626", "AD04CDDD", "B2336BA7", "BE50B11E", "E74CE7BD", "F9073A24"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_music_decode.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_music_decode.sprx",
+   "module": "cellMusicDecUtil_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellMusicDecodeUtility": {
+     "functions": ["066BB1CF", "1576E4F2", "25EA7AC0", "2EF701EC", "491D6BA5", "4AEF2877", "58AB1999", "5AF74C50", "84F154B2", "A8615DC8", "A881B744", "B2D054DF", "B641168E", "B84F5C81", "C22563C4", "D55DBC11", "DBF70550", "F24CB963", "F80E31E5", "F91639F9"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_music_export.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_music_export.sprx",
+   "module": "cellMusicExportUtility",
+   "version": "1.1",
+   "libraries": {
+    "cellMusicExportUtility": {
+     "functions": ["92B50EBC", "B202F0E8", "B4C9B4F9", "E0443A44", "E90EFFEA"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_np.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_np.sprx",
+   "module": "sceNp_Library",
+   "version": "1.1",
+   "libraries": {
+    "sceNp": {
+     "functions": ["000E53CC", "01CD9CFD", "01FBBC9B", "03C741A7", "04372385", "04CA5E6A", "0561448B", "05AF1CB8", "05D65DFF", "0968AA36", "14497465", "155DE760", "166DCC11", "1672170E", "168A3117", "168FCECE", "16F88A6F", "1A2704F7", "1A3FCB69", "1AE8A549", "1FA740DB", "1FDB3EC2", "21206642", "227F8763", "259113B8", "25B8BD56", "260CAEDD", "2687A127", "26B3BC94", "26F33146", "2706EAA1", "276C72B2", "27C69EBA", "29DD45DC", "2A76895A", "2AD7837D", "2BE41ECE", "2C5AD7B4", "2CD2A1AF", "2E1C5068", "2ECD48ED", "2F2C6B3E", "2FCCBFE0", "30D1CBDE", "32200389", "32C78A6A", "32CF311F", "32FEBB4C", "34CC0CA4", "34CE82A0", "359642A6", "36D0C2C5", "39A69619", "3B02418D", "3CC8588A", "3D1760DC", "3DB7914D", "3F0808AA", "3F195B3A", "4026EAC5", "417A40E5", "41FFD4F2", "4210C462", "4299A92C", "433FCB30", "43B989F5", "442381F7", "45F8F3AA", "474B7B13", "481CE0E8", "4885AA18", "48B3774F", "4A18A89E", "4B9EFB7A", "4D5E0670", "4D9C615D", "50B86D94", "52A6B523", "58FA4FCD", "5D543BBE", "5DE61626", "5E117ED5", "5E849303", "5F2D9257", "60440C73", "60897C38", "6356082E", "6453B27B", "64A704CC", "64DBB89D", "674BB9FF", "691F429D", "6CB81EB2", "6D4ADC3B", "6E2AB18B", "6EE62ED2", "6F5E8143", "6F8FD267", "71E5AF7E", "7208DC08", "73931BD0", "73A2E36B", "741FBF24", "7508112E", "75EB50CB", "78D7F9AD", "79225AA3", "7B7E9137", "7BE47E61", "7DEB244C", "7E2FEF28", "806960AB", "816C6A5F", "8297F1EC", "8440537C", "860B1756", "8B7BBD73", "8D1D096C", "8D4518A0", "9153BDF4", "91840669", "9281E87A", "936DF4AA", "9452F4F8", "9458F464", "95C7BBA3", "9851F805", "99AC9952", "9AD7FBD1", "9BA3E97F", "9EE9F97E", "A15F35FE", "A1709ABD", "A284BD1D", "A41DDED6", "A7A090E5", "A7BFF757", "A85A4951", "A8AFA7D4", "A8CF8451", "AA16695F", "AC66568C", "ACB9EE8E", "AD12E5C9", "AD218FAF", "ADCC5ADA", "AEE8CF71", "AF3EBA5A", "AF505DEF", "AF57D9C9", "AFEF640D", "B020684E", "B082003B", "B1C02D66", "B1E0718B", "B5CB2D56", "B6017827", "B66D1C46", "B9F93BBB", "BA65DE6D", "BAB91FC9", "BCC09FE7", "BCDBB2AB", "BD28FDBF", "BDC07FD5", "BE07C708", "BE0E3EE2", "BE3AF96E", "BE81C71C", "BEF887E5", "BF607EC6", "BF9EEA93", "C3A991EE", "C4B6CD8F", "C5F4CF82", "CA0A2D04", "CA39C4B2", "CCBE2E69", "CE81C7F0", "CEEEBC7A", "CF51864B", "CFD469E4", "D03CEA35", "D053F113", "D0958814", "D12E40AE", "D208F91D", "D20D7798", "D737FD2D", "D7FB1FA6", "DAE2D351", "DB2E4DC2", "DBDB909F", "DDCE7D15", "DED17C26", "DFD63B62", "E035F7D6", "E1C9F675", "E24EEA19", "E2877BEA", "E36C660E", "E6C8F3F9", "E7DCD3B4", "E853D388", "E8A67160", "EA2E9FFC", "EB5F2544", "EB7A3D84", "EB9DF054", "EC0A1FBF", "ECD503DE", "EE0CC40C", "EE530059", "EE5B20D9", "EE64CF8E", "F042B14F", "F0A9182B", "F0B1E399", "F1B77918", "F283C143", "F2B3338A", "F42C0DF8", "F4E0F607", "F59E1DA8", "F5FF5F31", "F76847C2", "F806C54C", "F9732AC8", "FB87CF5E", "FBC82301", "FCAC355A", "FD0EB5AE", "FD39AE13", "FD61DFF5", "FE37A7F4", "FF0A2378"],
+     "variables": []
+    },
+    "sceNpMatchingInt": {
+     "functions": ["033D5BA0", "170829D3", "31B2B978", "474B7B13", "4A18A89E", "92D5C77B", "B00F408A", "B020684E", "C4100412", "E61F7EE9", "EADCB5CA"],
+     "variables": []
+    },
+    "sceNpBasicLimited": {
+     "functions": ["EB42E2E6"],
+     "variables": []
+    },
+    "sceNpPlus": {
+     "functions": ["9CE5AC0B"],
+     "variables": []
+    },
+    "sceNpManagerInt": {
+     "functions": ["3436C901"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_np2.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_np2.sprx",
+   "module": "sceNp2_Library",
+   "version": "1.1",
+   "libraries": {
+    "sceNp2": {
+     "functions": ["01379FD7", "02065E3D", "03A2F42A", "05BF2FBD", "0884FC95", "0B2218A3", "0D22867F", "0EBE4C6B", "1022E6D6", "12034412", "129663D0", "12D0B0F9", "16B3E5A4", "196A06F9", "1F372697", "215B0D75", "23009D07", "26AE9FF8", "28CAD8B3", "29E78389", "2C5B7FC9", "2ED909DC", "2FE0DA7D", "3457C0DB", "3C00C9D4", "3CC27344", "3F3BD413", "3F62C759", "41251F74", "430CE063", "490124FD", "5721E711", "58A04247", "62D446AC", "66F19527", "6BA4C668", "6FCD84C1", "748029A2", "7BF6E152", "817D1090", "8B209CA2", "8D3F8D49", "8E5CFE9F", "8E930999", "9344D41F", "9CBCE3F2", "A2B01449", "A9E6103E", "AA6C2C43", "AADB7C12", "AC98B03A", "B0C51412", "B851AACF", "BA578D19", "BF014813", "C6B63B7E", "DB87B088", "DCB6B27D", "DE6D308B", "E4AC32CA", "E7A3BC7A", "E9946648", "EFBD9357", "EFFE5A16", "EFFF8779", "F43C647A", "F4BABD3F", "FA0583C6", "FEE11E72"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_np_clans.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_np_clans.sprx",
+   "module": "sceNpClans_Library",
+   "version": "1.1",
+   "libraries": {
+    "sceNpClans": {
+     "functions": ["095E12C6", "09F9E1A9", "0DF25834", "1221A1BF", "20472DA0", "299CCC9B", "38DADF1F", "42332CB7", "4826F6D5", "487DE998", "4D06AEF7", "560F717B", "56BC5A7C", "59743B2B", "5BFF9DA1", "5DA94854", "672399A8", "726DFFD5", "727AA7F8", "83D65529", "856FF5C0", "8E785B97", "942DBDC4", "9A72232D", "9B820047", "9CAC2085", "A6A31A38", "AA7912B5", "ACE0CFBA", "ADA45B84", "BC05EF31", "CA4181B4", "CE6DC0F0", "D3346DC4", "D6551CD1", "DBF300CA", "E2590F60", "E82969E2", "F4A2D52B"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_np_commerce2.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_np_commerce2.sprx",
+   "module": "sceNpCommerce2_Library",
+   "version": "1.1",
+   "libraries": {
+    "sceNpCommerce2": {
+     "functions": ["0300B928", "104551A6", "146618DF", "150FDCA3", "18CE3DE0", "1C153E5C", "1FA1B312", "2A910F05", "330D9C3D", "3539D233", "371A2EDD", "3A42BC5D", "3D627D81", "410D42BE", "4B321A46", "4D4A094C", "542B74CC", "5F1351C8", "62023E98", "6A53FDF9", "6CA9EFD4", "6F67EA80", "7370D8D0", "7A848DA8", "816974F2", "8DF0057F", "8F46325B", "9050617D", "91F8843D", "9684D405", "972AB46C", "9825A0FC", "9CDE07CC", "9D9CB96B", "A5A863FE", "A975EBB4", "A9F945B3", "AC78C1F3", "B23E3BD1", "BD49EAB2", "BF5F58EA", "C1EB3B92", "C7AFC42A", "CA0EA996", "CC18CD2C", "D43A130E", "D4671D30", "D46C9283", "D8871AA8", "D8A473A3", "D9956CE7", "D9FDCEC2", "DA8E322D", "DB19194C", "DE7AB33D", "E0F90E44", "E1E7B5AC", "E51A4944", "EC324C8F", "EEF51BE0", "EF645654", "EF8EAFCD", "F6139B58", "F798F5E3", "FC216890"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_np_eula.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_np_eula.sprx",
+   "module": "cellSysutilNpEula_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellSysutilNpEula": {
+     "functions": ["59D1629A", "5EC05AD8", "6599500D"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_np_installer.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_np_installer.sprx",
+   "module": "sceNpInstaller_Library",
+   "version": "1.1",
+   "libraries": {
+    "sceNpInstaller": {
+     "functions": ["1E909446", "C76449A4", "C9C7A236", "E509DEEB"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_np_sns.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_np_sns.sprx",
+   "module": "sceNpSns_Library",
+   "version": "1.1",
+   "libraries": {
+    "sceNpSns": {
+     "functions": ["021D6C1F", "2C0F3548", "3711833F", "53D03CE1", "6E42C0DD", "702DC876", "8FD1D549", "AA9ED7FF", "AF86C77A", "C05545FD"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_np_trophy.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_np_trophy.sprx",
+   "module": "sceNpTrophy_Library",
+   "version": "1.1",
+   "libraries": {
+    "sceNpTrophy": {
+     "functions": ["014786F2", "079F0E87", "0C941692", "1197B52C", "1C25470D", "27DEDA93", "370136FE", "3741ECC7", "39567781", "48BD97C7", "49D18217", "518CA6C0", "54D014EE", "623CD2DC", "79770E3B", "7FACB0D7", "8CEEDD21", "92E0410E", "9BD1F890", "A7FABF4D", "B3AC3478", "B460AE5B", "B5573004", "BAEDF689", "E3BF9A28", "F0F87A60", "FCE6D30A", "FF299E03"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_np_tus.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_np_tus.sprx",
+   "module": "sceNpTus_Library",
+   "version": "1.1",
+   "libraries": {
+    "sceNpTus": {
+     "functions": ["01711E81", "0423E622", "065B610D", "0835DEB2", "0D15043B", "17DB7AA7", "1904435E", "19BCE18C", "1FA5C87D", "225AED26", "2357BA9E", "2AB21EA9", "2D1B9F1A", "2E162A62", "3175AF23", "325C6284", "348DBCB4", "3602BC80", "368FEC59", "38F364B0", "44ECA8B4", "47E9424A", "5175ABB9", "59432970", "651FD79F", "6C511024", "7CAF58EE", "7D5F0F0E", "8DDD0D85", "8F87A06B", "94989003", "9549D22C", "96A06212", "9CC0CF44", "A3ABFADB", "A7993BF3", "AE4E590E", "AF985783", "B8E8FF22", "BB2877F2", "BBB244B7", "C2E18DA8", "C4E51FBF", "C66BA67E", "C815B219", "C848D425", "CC7A31CD", "CC86A8F6", "E0719847", "E847341F", "F5363608", "F60BE06F", "F819BE91", "FC7D346E"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_np_util.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_np_util.sprx",
+   "module": "sceNpUtil_Library",
+   "version": "1.1",
+   "libraries": {
+    "sceNpUtil": {
+     "functions": ["432B3CBF", "C2CED2B7", "C880F37D", "C99EE313"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_oskdialog_ext.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_oskdialog_ext.sprx",
+   "module": "cellOskExtUtility_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellOskExtUtility": {
+     "functions": ["09565B21", "1E1B4C97", "23A2EDE6", "40187C25", "42439DB5", "4FE14D09", "75370397", "7C95FEB8", "7EB292CD", "8692FCD2", "8B60C469", "9CB12C89", "BDCF8383", "C5447A90", "D3EA496B", "E6C43C58", "E800F586"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_pesm.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_pesm.sprx",
+   "module": "cellPesmUtility_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellPesmUtility": {
+     "functions": ["05C4EE8D", "195716DB", "2821CBAA", "2C43AB76", "6312A6CC", "65F7338B", "8AB3156B", "941F9C4E", "A84FBC36", "A985A03B", "AF41D6C8", "BA39AB02", "CBC06973", "D425AC7D", "D45C3481", "EC2E26B6"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_photo_decode.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_photo_decode.sprx",
+   "module": "cellPhotoDecode_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellPhotoDecodeUtil": {
+     "functions": ["0F424ECB", "28B22E44", "596F0A56", "AD7D8F38"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_photo_export.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_photo_export.sprx",
+   "module": "cellPhotoUtility",
+   "version": "1.1",
+   "libraries": {
+    "cellPhotoUtility": {
+     "functions": ["08CBD8E1", "09CE84AC", "3F7FC0AF", "42A32983", "4357C77F", "55C70783", "8D14D09B", "DE509EAD", "ED4A0148"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_photo_export2.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_photo_export2.sprx",
+   "module": "cellPhotoUtility2",
+   "version": "1.1",
+   "libraries": {
+    "cellPhotoUtility2": {
+     "functions": ["025C3010", "1CD854D6", "4107CEAF", "47A255F8", "7A6ACCA3", "AC77650F"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_photo_import.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_photo_import.sprx",
+   "module": "cellPhotoImport_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellPhotoImportUtil": {
+     "functions": ["0783BCE0", "1AB8DF55"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_photo_network_sharing.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_photo_network_sharing.sprx",
+   "module": "cellPhotoNetSharingUtil",
+   "version": "1.1",
+   "libraries": {
+    "cellPhotoNetSharingUtil": {
+     "functions": ["7173C1E4", "A8895AF5", "B27CB9C5", "B3FBD3DF", "BA754398", "D2FDB4C5", "E3CE14E9"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_print.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_print.sprx",
+   "module": "cellPrintUtility_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellPrintUtility": {
+     "functions": ["0A373522", "0D44F661", "293D9E9C", "6802DFB5", "6D996018", "6E952645", "795B12B3", "865ACF74", "C04A7D42", "C9C3EF14", "CF1AAEFA", "EB51AA38", "F0865182", "F9A53F35"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_rec.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_rec.sprx",
+   "module": "cellRec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellRec": {
+     "functions": ["39651E01", "4AC76585", "5A8A8B0F", "5B45439D", "964CD1B8", "DBF22BD1", "F0958F73"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_remoteplay.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_remoteplay.sprx",
+   "module": "cellRemotePlay_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellRemotePlay": {
+     "functions": ["533F41DF", "743918BD", "A445CD55", "C267987B", "D29FE5E3", "D6F3FC82", "E12C8C19", "FB793F27"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_rtcalarm.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_rtcalarm.sprx",
+   "module": "cellRtcAlarm_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellRtcAlarm": {
+     "functions": ["122D3DB1", "559234A3", "AD8D9839", "B287748C", "DB215455"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_savedata.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_savedata.sprx",
+   "module": "cellSaveData_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellSaveData": {
+     "functions": ["04C06FC2", "273D116A", "27CB8BC2", "39D6EE43", "46A2D878", "491CC554", "52541151", "529231B0", "6B4E0DE6", "7048A9BA", "95AE2CDE", "F6482036"],
+     "variables": []
+    },
+    "cellSaveDataDuplicate": {
+     "functions": ["039511AB", "BBEE1221"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_savedata_psp.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_savedata_psp.sprx",
+   "module": "cellMinisSaveData_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellMinisSaveData": {
+     "functions": ["0A516FFD", "22F2A553", "47BB3BC0", "66515C18", "6EB168B3", "A342A73F", "A931356E", "BA161D45", "E0AFD1E6", "E63EB964", "F3F974B8", "FC3045D9"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_screenshot.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_screenshot.sprx",
+   "module": "cellScreenShotUtility",
+   "version": "1.1",
+   "libraries": {
+    "cellScreenShotUtility": {
+     "functions": ["7A9C2243", "9E33AB8F", "D3AD63E4", "FC6F4E74"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_search.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_search.sprx",
+   "module": "cellSearchUtility",
+   "version": "1.1",
+   "libraries": {
+    "cellSearchUtility": {
+     "functions": ["025CE169", "0591826F", "0A4C8295", "13524FAA", "35CDA406", "37B5BA0C", "3B210319", "540D9068", "64FB0B76", "774033D6", "8FE376A6", "94E21701", "9663A44B", "BFAB7616", "C0ED0522", "C81CCF8A", "D7A7A433", "E73CB0D2", "ED20E079", "FFB28491"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_storagedata.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_storagedata.sprx",
+   "module": "cellStorageData_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellStorageData": {
+     "functions": ["FA87FA54"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_subdisplay.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_subdisplay.sprx",
+   "module": "cellSubDisplay_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellSubDisplay": {
+     "functions": ["5468D6B0", "551D80A5", "6595CE22", "6D85DDB3", "8A264D71", "938AC642", "A5BCCB47", "AEE1E0C2", "E2485F79", "F9A7E8A5"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_syschat.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_syschat.sprx",
+   "module": "cellSysutilSysChat_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellSysutilSysChat": {
+     "functions": ["2DF103C5", "3FB4ECE2", "95F24E90", "A7DBA279", "D0E85432"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_sysconf_ext.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_sysconf_ext.sprx",
+   "module": "cellSysconfExtUtility",
+   "version": "1.1",
+   "libraries": {
+    "cellSysconfExtUtility": {
+     "functions": ["08DB2ADF"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_userinfo.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_userinfo.sprx",
+   "module": "cellUserInfo_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellUserInfo": {
+     "functions": ["2B761140", "3097CC1C", "55123A25", "B3516536", "C55E338B"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_video_export.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_video_export.sprx",
+   "module": "cellVideoExportUtility",
+   "version": "1.1",
+   "libraries": {
+    "cellVideoExportUtility": {
+     "functions": ["1BB79FF4", "2F457571", "6A24CC70", "78946D1F", "81296524", "C15BE817"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_video_player.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_video_player.sprx",
+   "module": "cellVideoPlUtility_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellVideoPlayerUtility": {
+     "functions": ["07EE139A", "09544995", "14358CCC", "4B77752F", "507363CB", "5C1872F1", "5D02B091", "69452CBA", "6BBD3AC3", "72440039", "7C4BA244", "801DB596", "8528C19A", "8CBDCBAC", "A2B8AF7C", "A85AED2E", "AFAFEDB1", "B312E53F", "B5542E5A", "BF1DC25B", "C50303B2", "D2E0318E", "D3B6BDC9", "D763903D", "D9C63AFB", "DC9462C5", "DD3D7EC0", "DF07BE79", "F0C7C488", "F16D10CB"],
+     "variables": []
+    },
+    "cellVideoPlayerUtilityStereoVideo": {
+     "functions": ["14358CCC", "507363CB", "5C1872F1", "5D02B091", "69452CBA", "6BBD3AC3", "72440039", "7C4BA244", "801DB596", "8528C19A", "8CBDCBAC", "A85AED2E", "B312E53F", "B5542E5A", "BF1DC25B", "C50303B2", "D2E0318E", "D763903D", "D9C63AFB", "DC9462C5", "DD3D7EC0", "DF07BE79", "F0C7C488", "F16D10CB"],
+     "variables": []
+    }
+   }
+  },
+  "libsysutil_video_upload.sprx": {
+   "path": "/dev_flash/sys/external/libsysutil_video_upload.sprx",
+   "module": "cellVideoUpload_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellVideoUpload": {
+     "functions": ["122E0D0F"],
+     "variables": []
+    }
+   }
+  },
+  "libusbd.sprx": {
+   "path": "/dev_flash/sys/external/libusbd.sprx",
+   "module": "cellUsbd_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellUsbd": {
+     "functions": ["074DBB39", "0F411262", "11B2155A", "1255A907", "252CE24F", "254289AC", "2FB08E1E", "359BEFBA", "35F22AC3", "4E456E81", "5AB62AF9", "5C832BD7", "5DE3AF36", "63BFDB97", "64951AC7", "7A1B6EAB", "7D220599", "7FE92C54", "850D17ED", "90460081", "9763E962", "97CF128E", "A0ED322E", "A4088179", "AC77EB78", "BD554BCB", "BDBD2428", "C24AF1D7", "C9FFC854", "CE0773CF", "D0E766FE", "D5263DEA", "D87D972D", "D8F3972D", "DB819E03", "DE58C4C2"],
+     "variables": []
+    }
+   }
+  },
+  "libusbpspcm.sprx": {
+   "path": "/dev_flash/sys/external/libusbpspcm.sprx",
+   "module": "cellUsbPspcm_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellUsbPspcm": {
+     "functions": ["01A4CDE0", "02955295", "0F7B3B6D", "17F42197", "3CADDF6C", "3F22403E", "461DC8CC", "4ABE830E", "4AF23EFA", "4EF182DD", "657FCD36", "7277D7C3", "7B249315", "7F0A3EAF", "7FF72B42", "816799DD", "97670A90", "A4A5DDB4", "ABE090E3", "DB864D11", "E3FBF64D", "E68A65AC", "E76E79AB", "E840F449", "F20DF7FC", "F9883D3B", "FA07D320"],
+     "variables": []
+    }
+   }
+  },
+  "libvdec.sprx": {
+   "path": "/dev_flash/sys/external/libvdec.sprx",
+   "module": "libvdec_Library",
+   "version": "1.1",
+   "libraries": {
+    "libvdec": {
+     "functions": ["0053E2D8", "1533C6A9", "16698E83", "17C702B9", "20DA0CFA", "2BF4DDD2", "2CBD9806", "3ACF7FF8", "3CE2E4F8", "652B7BC0", "807C861A", "824433F0", "8F6E2CA0", "A21AA896", "B6BBCD5D", "C757C2AA", "C982A84A", "CFFC42A5", "E13EF6FC", "EBB8E70A", "EF4D8AD7", "FF6F6EBE"],
+     "variables": ["085A7ECB"]
+    }
+   }
+  },
+  "libvoice.sprx": {
+   "path": "/dev_flash/sys/external/libvoice.sprx",
+   "module": "cellVoice_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellVoice": {
+     "functions": ["0A563878", "18D3DF30", "20BAFE31", "2A01013E", "2DE54871", "2F24FEA3", "30F0B5AB", "35D84910", "36472C57", "3DAD26E7", "474609E2", "54AC3519", "762DC193", "7BF17B15", "7E60ADC6", "7F3963F7", "87C71B06", "94D51F92", "9D0F4AF1", "9F70C475", "AE6A21D5", "B1A2C38F", "BEF53A2B", "C4F573B8", "C7CF1182", "D14E784D", "D3A84BE1", "D4D80EA5", "D5AE37D8", "D6811AA7", "DD000886", "DDE35A0C", "E0E1AE12", "F629ED67", "FF0FA43A"],
+     "variables": []
+    }
+   }
+  },
+  "libvpost.sprx": {
+   "path": "/dev_flash/sys/external/libvpost.sprx",
+   "module": "cellVpost_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellVpost": {
+     "functions": ["10EF39F6", "40524325", "95E788C3", "ABB8CC3D", "CD33F3E2"],
+     "variables": []
+    }
+   }
+  },
+  "libvpost2.sprx": {
+   "path": "/dev_flash/sys/external/libvpost2.sprx",
+   "module": "cellVpost2_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellVpost2": {
+     "functions": ["4EF16A92", "78FD9E05", "7BC6E690", "AB609749", "CA3CB5B5"],
+     "variables": []
+    }
+   }
+  },
+  "libwmadec.sprx": {
+   "path": "/dev_flash/sys/external/libwmadec.sprx",
+   "module": "cellWMAdec_Library",
+   "version": "1.1",
+   "libraries": {
+    "cellWMAdec": {
+     "functions": ["46E6C806"],
+     "variables": ["88320B10"]
+    }
+   }
+  }
+ }
+}
